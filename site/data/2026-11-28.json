@@ -1,6 +1,6 @@
 {
   "date": "2026-11-28",
-  "updated": "2026-11-28T19:03:34.877Z",
+  "updated": "2026-11-28T23:28:24.933Z",
   "qid": "Q804",
   "name": "Panama",
   "status": "UN member state",
@@ -15,7 +15,7 @@
     "Population": "4,570,133",
     "Area": "74,177 km²",
     "Languages": "Spanish",
-    "Currency": "Panamanian balboa, United States dollar",
+    "Currency": "United States dollar, Panamanian balboa",
     "Time zones": "America/Panama",
     "Calling code": "+507"
   },
@@ -38,63 +38,63 @@
   },
   "news": {
     "local": {
-      "label": "Last 7 days",
+      "label": "Last 24 hours",
       "items": [
         {
-          "title": "Confirman traspaso del aeropuerto de Colón a la administración de la Zona Libre",
-          "url": "https://www.panamaamerica.com.pa/economia/confirman-traspaso-del-aeropuerto-de-colon-la-administracion-de-la-zona-libre-1282685",
-          "source": "panamaamerica.com.pa",
-          "date": "20261128T051500Z",
+          "title": "Lucho Pérez estalla tras ser víctima de un robo en su casa",
+          "url": "https://www.diaadia.com.pa/fama/lucho-perez-estalla-tras-ser-victima-de-un-robo-en-su-casa-792640",
+          "source": "diaadia.com.pa",
+          "date": "20261128T223000Z",
           "lang": "Spanish"
         },
         {
-          "title": "Un muerto y 3 desaparecidos tras naufragio de buque panameño en Cuba",
-          "url": "https://www.critica.com.pa/nacional/un-muerto-y-3-desaparecidos-tras-naufragio-de-buque-panameno-en-cuba-520675",
+          "title": "Acribillan a hombre cuando se bajaba de un taxi en El Chungal",
+          "url": "https://www.critica.com.pa/sucesos/acribillan-hombre-cuando-se-bajaba-de-un-taxi-en-el-chungal-520692",
           "source": "critica.com.pa",
-          "date": "20261128T023000Z",
+          "date": "20261128T223000Z",
           "lang": "Spanish"
         },
         {
-          "title": "EE . UU . negocia posible acuerdo con Rafael Caro Quintero por cargos de narcotráfico",
-          "url": "https://www.panamaamerica.com.pa/mundo/eeuu-negocia-posible-acuerdo-con-rafael-caro-quintero-por-cargos-de-narcotrafico-1282704",
-          "source": "panamaamerica.com.pa",
-          "date": "20261128T023000Z",
-          "lang": "Spanish"
-        },
-        {
-          "title": "Panamá y Canadá se disputan un billete al Mundial femenino de Brasil 2027",
-          "url": "https://www.critica.com.pa/deportes/panama-y-canada-se-disputan-un-billete-al-mundial-femenino-de-brasil-2027-520661",
+          "title": "Mulino en Boquete: habla de la mina y promete transparencia",
+          "url": "https://www.critica.com.pa/nacional/mulino-en-boquete-habla-de-la-mina-y-promete-transparencia-520691",
           "source": "critica.com.pa",
-          "date": "20261127T224500Z",
+          "date": "20261128T223000Z",
           "lang": "Spanish"
         },
         {
-          "title": "Lionel Messi jugará en Argentina partido de despedida de Carlos Tevez",
-          "url": "https://www.rpctv.com/futbol-internacional/futbol/lionel-messi-jugara-argentina-partido-despedida-carlos-tevez-n6099708",
-          "source": "rpctv.com",
-          "date": "20261127T014500Z",
-          "lang": "Spanish"
-        },
-        {
-          "title": "Delegación equina supera la cuarentena",
-          "url": "https://www.midiario.com/deportivas/delegacion-equina-supera-la-cuarentena/",
-          "source": "midiario.com",
-          "date": "20261127T011500Z",
-          "lang": "Spanish"
-        },
-        {
-          "title": "Ministro promete cumplir fallos a favor de docentes",
-          "url": "https://www.midiario.com/nacionales/ministro-promete-cumplir-fallos-a-favor-de-docentes/",
-          "source": "midiario.com",
-          "date": "20261127T011500Z",
-          "lang": "Spanish"
-        },
-        {
-          "title": "Black Friday in Panama! - Newsroom Panama",
-          "url": "https://newsroompanama.com/2026/11/26/black-friday-in-panama/",
+          "title": "The Integration of Yellow Taxis into Digital Platforms in Panama is Being Bet on by VOY and Uber Taxi .",
+          "url": "https://newsroompanama.com/2026/11/28/the-integration-of-yellow-taxis-into-digital-platforms-in-panama-is-being-bet-on-by-voy-and-uber-taxi/",
           "source": "newsroompanama.com",
-          "date": "20261127T004500Z",
+          "date": "20261128T203000Z",
           "lang": "English"
+        },
+        {
+          "title": "Concacaf W Championship 2026: Partidos para hoy con acción de Panamá",
+          "url": "https://www.rpctv.com/marea-roja/concacaf-w-championship-2026-partidos-hoy-accion-panama-n6099844",
+          "source": "rpctv.com",
+          "date": "20261128T194500Z",
+          "lang": "Spanish"
+        },
+        {
+          "title": "MLS: Inter Miami de Lionel Messi cayó ante Columbus Crew y es eliminado",
+          "url": "https://www.rpctv.com/futbol-internacional/futbol/mls-inter-miami-lionel-messi-cayo-columbus-crew-y-es-eliminado-n6099843",
+          "source": "rpctv.com",
+          "date": "20261128T194500Z",
+          "lang": "Spanish"
+        },
+        {
+          "title": "Bomberos celebran 139 años de historia con su tradicional Paseo de Antorchas",
+          "url": "https://www.diaadia.com.pa/el-pais/bomberos-celebran-139-anos-de-historia-con-su-tradicional-paseo-de-antorchas-792634",
+          "source": "diaadia.com.pa",
+          "date": "20261128T173000Z",
+          "lang": "Spanish"
+        },
+        {
+          "title": "¡ Fiesta patria en La Chorrera! 82 agrupaciones escolares, 20 bandas independientes y 400 policías en desfiles del 28 de noviembre",
+          "url": "https://www.panamaamerica.com.pa/provincias/fiesta-patria-en-la-chorrera-82-agrupaciones-escolares-20-bandas-independientes-y-400-policias-en-desfiles-del-28-de-noviembre-1282711",
+          "source": "panamaamerica.com.pa",
+          "date": "20261128T171500Z",
+          "lang": "Spanish"
         }
       ]
     },
@@ -103,9 +103,44 @@
       "items": [
         {
           "title": "Armed men hijack UAE - owned cargo ship off Somali coast heightening diplomatic tensions",
-          "url": "https://toronto.citynews.ca/2026/11/28/armed-men-hijack-uae-owned-cargo-ship-off-somali-coast-heightening-diplomatic-tensions/",
-          "source": "toronto.citynews.ca",
-          "date": "20261128T183000Z",
+          "url": "https://wardheernews.com/armed-men-hijack-uae-owned-cargo-ship-off-somali-coast-heightening-diplomatic-tensions/",
+          "source": "wardheernews.com",
+          "date": "20261128T221500Z",
+          "lang": "English"
+        },
+        {
+          "title": "America rarest fish makes stunning comeback in Southern Nevada – Fort Bragg Advocate - News",
+          "url": "https://www.advocate-news.com/2026/11/28/americas-rarest-fish-makes-stunning-comeback-in-southern-nevada/",
+          "source": "advocate-news.com",
+          "date": "20261128T194500Z",
+          "lang": "English"
+        },
+        {
+          "title": "PREMIUM TIMES Editor - in - Chief, 23 others earn PhDs as Baze University graduates 1, 079 students",
+          "url": "https://www.premiumtimesng.com/news/top-news/928633-premium-times-editor-in-chief-23-others-earn-phds-as-baze-university-graduates-1079-students.html",
+          "source": "premiumtimesng.com",
+          "date": "20261128T194500Z",
+          "lang": "English"
+        },
+        {
+          "title": "Armed men hijack UAE - owned cargo ship off Somali coast heightening tensions",
+          "url": "https://abcnews.com/International/wireStory/armed-men-hijack-uae-owned-cargo-ship-off-138500176",
+          "source": "abcnews.com",
+          "date": "20261128T193000Z",
+          "lang": "English"
+        },
+        {
+          "title": "America rarest fish makes stunning comeback in Southern Nevada – Daily Herald",
+          "url": "https://www.dailyherald.com/2026/11/28/americas-rarest-fish-makes-stunning-comeback-in-southern-nevada/",
+          "source": "dailyherald.com",
+          "date": "20261128T191500Z",
+          "lang": "English"
+        },
+        {
+          "title": "America rarest fish makes stunning comeback in Southern Nevada – Sterling Journal - Advocate",
+          "url": "https://www.journal-advocate.com/2026/11/28/americas-rarest-fish-makes-stunning-comeback-in-southern-nevada/",
+          "source": "journal-advocate.com",
+          "date": "20261128T190000Z",
           "lang": "English"
         },
         {
@@ -120,41 +155,6 @@
           "url": "https://www.fox5ny.com/news/cdc-details-why-hundreds-got-sick-caribbean-cruise",
           "source": "fox5ny.com",
           "date": "20261128T181500Z",
-          "lang": "English"
-        },
-        {
-          "title": "Dominican Republic Has No Count of War Dead",
-          "url": "https://www.riotimesonline.com/dominican-republic-russia-war-casualty-count/",
-          "source": "riotimesonline.com",
-          "date": "20261128T181500Z",
-          "lang": "English"
-        },
-        {
-          "title": "US military disables merchant ship trying to run blockade of Iranian ports",
-          "url": "https://www.kztv10.com/us-news/iran-war/us-military-disables-merchant-ship-trying-to-run-blockade-of-iranian-ports",
-          "source": "kztv10.com",
-          "date": "20261128T174500Z",
-          "lang": "English"
-        },
-        {
-          "title": "America rarest fish makes stunning comeback in Southern Nevada – Mainline Media News",
-          "url": "https://www.mainlinemedianews.com/2026/11/28/americas-rarest-fish-makes-stunning-comeback-in-southern-nevada/",
-          "source": "mainlinemedianews.com",
-          "date": "20261128T173000Z",
-          "lang": "English"
-        },
-        {
-          "title": "Armed men hijack UAE - owned cargo ship off Somali coast heightening diplomatic tensions – Winnipeg Free Press",
-          "url": "https://www.winnipegfreepress.com/world/2026/11/28/armed-men-hijack-uae-owned-cargo-ship-off-somali-coast-heightening-diplomatic-tensions",
-          "source": "winnipegfreepress.com",
-          "date": "20261128T173000Z",
-          "lang": "English"
-        },
-        {
-          "title": "Credicorp ( BAP ) Stock Price, News & Analysis",
-          "url": "https://247wallst.com/companies/bap/",
-          "source": "247wallst.com",
-          "date": "20261128T173000Z",
           "lang": "English"
         }
       ]
