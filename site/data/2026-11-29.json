@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updated": "2026-11-29T18:59:32.503Z",
+  "updated": "2026-11-29T23:36:46.320Z",
   "qid": "Q974",
   "name": "Democratic Republic of the Congo",
   "status": "UN member state",
@@ -39,6 +39,13 @@
       "label": "Last 24 hours",
       "items": [
         {
+          "title": "Promulgation de la loi référendaire: la LUCHA annonce des actions de désobéissance civique",
+          "url": "https://www.mediacongo.net/article-actualite-169380_promulgation_de_la_loi_referendaire_la_lucha_annonce_des_actions_de_desobeissance_civique.html",
+          "source": "mediacongo.net",
+          "date": "20261129T193000Z",
+          "lang": "French"
+        },
+        {
           "title": "Haut - Katanga: plus de 113 000 personnes vivent avec le VIH / Sida, les jeunes au cœur de la riposte",
           "url": "https://www.radiookapi.net/2026/11/29/actualite/sante/haut-katanga-plus-de-113-000-personnes-vivent-avec-le-vihsida-les-jeunes",
           "source": "radiookapi.net",
@@ -58,13 +65,6 @@
           "source": "mediacongo.net",
           "date": "20261129T104500Z",
           "lang": "French"
-        },
-        {
-          "title": "Hydrocarbures: la RDC conclut un accord avec la raffinerie Dangote pour diversifier son approvisionnement",
-          "url": "https://www.mediacongo.net/article-actualite-170044_hydrocarbures_la_rdc_conclut_un_accord_avec_la_raffinerie_dangote_pour_diversifier_son_approvisionnement.html",
-          "source": "mediacongo.net",
-          "date": "20261129T104500Z",
-          "lang": "French"
         }
       ]
     },
@@ -72,10 +72,17 @@
       "label": "Last 24 hours",
       "items": [
         {
+          "title": "China foreign policy and geo - strategic interests in Africa",
+          "url": "https://www.graphic.com.gh/features/opinion/chinas-foreign-policy-and-geo-strategic-interests-in-africa.html",
+          "source": "graphic.com.gh",
+          "date": "20261129T213000Z",
+          "lang": "English"
+        },
+        {
           "title": "Ebola deaths in Congo exceed 6, 000, government data show",
-          "url": "http://www.nigeriasun.com/news/279473006/ebola-deaths-in-congo-exceed-6000-government-data-show",
-          "source": "nigeriasun.com",
-          "date": "20261129T183000Z",
+          "url": "http://www.kenyastar.com/news/279473006/ebola-deaths-in-congo-exceed-6000-government-data-show",
+          "source": "kenyastar.com",
+          "date": "20261129T184500Z",
           "lang": "English"
         },
         {
@@ -118,13 +125,6 @@
           "url": "https://www.newdelhitimes.com/drc-ituri-ebola-women-girls-violence-survey-november-2026/",
           "source": "newdelhitimes.com",
           "date": "20261129T011500Z",
-          "lang": "English"
-        },
-        {
-          "title": "African countries mark 1st intl day against child marriage",
-          "url": "http://www.bignewsnetwork.com/news/279471507/african-countries-mark-1st-intl-day-against-child-marriage",
-          "source": "bignewsnetwork.com",
-          "date": "20261128T194500Z",
           "lang": "English"
         }
       ]

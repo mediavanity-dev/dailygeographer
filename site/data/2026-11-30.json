@@ -1,0 +1,101 @@
+{
+  "date": "2026-11-30",
+  "updated": "2026-11-29T23:43:57.651Z",
+  "qid": "Q697",
+  "name": "Nauru",
+  "status": "UN member state",
+  "officialName": "Republic of Naoero",
+  "flag": {
+    "svg": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag%20of%20Nauru.svg",
+    "alt": "Flag of Nauru"
+  },
+  "facts": {
+    "Capital": "Yaren District",
+    "Continent": "Oceania",
+    "Population": "13,650",
+    "Area": "21 km²",
+    "Languages": "Nauruan, English",
+    "Currency": "Australian dollar",
+    "Time zones": "UTC+12:00, Pacific/Nauru",
+    "Calling code": "+674"
+  },
+  "map": "https://www.openstreetmap.org/?mlat=-0.5275&mlon=166.935#map=5/-0.5275/166.935",
+  "summary": {
+    "extract": "Nauru, also known by its native name Naoero and officially as the Republic of Naoero, is an island country in Oceania, in the South Pacific Ocean. It lies within the Micronesia region; its nearest neighbour, about 300 kilometres (190 mi) to the east, is Banaba, part of Kiribati. Yaren is its de facto capital.",
+    "url": "https://en.wikipedia.org/wiki/Nauru"
+  },
+  "history": {
+    "title": "History of Nauru",
+    "paragraphs": [
+      "Human activity is thought to have begun roughly 3,000 years ago when clans first settled Nauru. It was first discovered by the British in 1798. The German Empire annexed the island in 1888, ending the Nauruan Civil War which had started a decade prior. At the end of World War I, Nauru became a protectorate of Australia. During World War II, the Empire of Japan invaded the island for a few years before surrendering. Nauru gained independence from Australia in 1968."
+    ],
+    "url": "https://en.wikipedia.org/wiki/History_of_Nauru"
+  },
+  "news": {
+    "local": {
+      "label": "No recent headlines found",
+      "items": []
+    },
+    "international": {
+      "label": "Last 7 days",
+      "items": [
+        {
+          "title": "International Criminal Court fights for its survival",
+          "url": "https://www.swissinfo.ch/eng/swiss-politics/international-criminal-court-fights-for-its-survival/92458084",
+          "source": "swissinfo.ch",
+          "date": "20261129T181500Z",
+          "lang": "English"
+        },
+        {
+          "title": "Trump tariffs and the Pacific – Islands Business",
+          "url": "https://islandsbusiness.com/features/trumps-tariffs-and-the-pacific/",
+          "source": "islandsbusiness.com",
+          "date": "20261129T041500Z",
+          "lang": "English"
+        },
+        {
+          "title": "When El Niño Moves the Fish, Jobs, and Revenue Move with Them",
+          "url": "https://blogs.adb.org/blog/when-el-nino-moves-fish-jobs-and-revenue-move-them",
+          "source": "blogs.adb.org",
+          "date": "20261127T011500Z",
+          "lang": "English"
+        },
+        {
+          "title": "Crackdown on trans - Pacific drug smuggling intensifies",
+          "url": "https://www.rnz.co.nz/news/pacific/2817475/crackdown-on-trans-pacific-drug-smuggling-intensifies",
+          "source": "rnz.co.nz",
+          "date": "20261127T003000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Can the International Criminal Court survive Trump attacks – and hold world leaders to account?",
+          "url": "https://theconversation.com/can-the-international-criminal-court-survive-trumps-attacks-and-hold-world-leaders-to-account-297530",
+          "source": "theconversation.com",
+          "date": "20261126T124500Z",
+          "lang": "English"
+        },
+        {
+          "title": "PACNEWS THREE, 26 NOVEMBER 2026 - Islands Business",
+          "url": "https://islandsbusiness.com/pacnews/pacnews-three-26-november-2026/",
+          "source": "islandsbusiness.com",
+          "date": "20261126T043000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Solomon Islands Treaty Locks in a Shift to the West, Away From China",
+          "url": "https://maritime-executive.com/editorials/solomons-treaty-locks-in-strategic-shift-toward-australia-away-from-china",
+          "source": "maritime-executive.com",
+          "date": "20261126T043000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Oceania Rugby suspended from World Rugby Council as Fiji questions regional body relevance",
+          "url": "https://www.rnz.co.nz/news/pacific/2793021/oceania-rugby-suspended-from-world-rugby-council-as-fiji-questions-regional-body-s-relevance",
+          "source": "rnz.co.nz",
+          "date": "20261126T004500Z",
+          "lang": "English"
+        }
+      ]
+    }
+  }
+}
