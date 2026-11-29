@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updated": "2026-11-29T07:22:07.365Z",
+  "updated": "2026-11-29T13:07:41.123Z",
   "qid": "Q974",
   "name": "Democratic Republic of the Congo",
   "status": "UN member state",
@@ -39,38 +39,52 @@
       "label": "Last 24 hours",
       "items": [
         {
-          "title": "Équateur: la Division provinciale de la santé reçoit des intrants pour renforcer la lutte contre le choléra",
-          "url": "https://www.radiookapi.net/2026/11/29/actualite/sante/equateur-la-division-provinciale-de-la-sante-recoit-des-intrants-pour",
-          "source": "radiookapi.net",
-          "date": "20261129T014500Z",
-          "lang": "French"
-        },
-        {
-          "title": "RDC: le Fonds de promotion de la santé mobilise près de 4 millions USD pour lachat de médicaments anticancéreux",
-          "url": "https://www.radiookapi.net/2026/11/28/actualite/sante/rdc-le-fonds-de-promotion-de-la-sante-mobilise-pres-de-4-millions-usd",
-          "source": "radiookapi.net",
-          "date": "20261128T224500Z",
-          "lang": "French"
-        },
-        {
-          "title": "CEEAC: les pays dAfrique centrale appellent à un soutien accru à la RDC face à la crise dans lEst",
-          "url": "https://www.mediacongo.net/article-actualite-170031_ceeac_les_pays_d_afrique_centrale_appellent_a_un_soutien_accru_a_la_rdc_face_a_la_crise_dans_l_est.html",
+          "title": "Hydrocarbures: la RDC conclut un accord avec la raffinerie Dangote pour diversifier son approvisionnement",
+          "url": "https://www.mediacongo.net/article-actualite-170044_hydrocarbures_la_rdc_conclut_un_accord_avec_la_raffinerie_dangote_pour_diversifier_son_approvisionnement.html",
           "source": "mediacongo.net",
-          "date": "20261128T083000Z",
+          "date": "20261129T104500Z",
           "lang": "French"
         },
         {
-          "title": "Kasaï: un opérateur économique tué par des hommes armés à Tshikapa",
-          "url": "https://www.mediacongo.net/article-actualite-170033_kasai_un_operateur_economique_tue_par_des_hommes_armes_a_tshikapa.html",
+          "title": "Tensions entre lUDPS et l  Église catholique: Augustin Kabuya sen prend au cardinal Ambongo et dénonce une « opposition en soutane »",
+          "url": "https://www.mediacongo.net/article-actualite-170043_tensions_entre_l_udps_et_l_eglise_catholique_augustin_kabuya_s_en_prend_au_cardinal_ambongo_et_denonce_une_opposition_en_soutane.html",
           "source": "mediacongo.net",
-          "date": "20261128T083000Z",
+          "date": "20261129T104500Z",
+          "lang": "French"
+        },
+        {
+          "title": "Un nouvel ouvrage met en lumière le potentiel du tourisme durable pour diversifier l  économie du Maniema",
+          "url": "https://www.radiookapi.net/2026/11/29/actualite/culture/un-nouvel-ouvrage-met-en-lumiere-le-potentiel-du-tourisme-durable-pour",
+          "source": "radiookapi.net",
+          "date": "20261129T091500Z",
+          "lang": "French"
+        },
+        {
+          "title": "Kasaï - Central: les enseignants de Demba 2 réclament leur salaire de juin",
+          "url": "https://www.radiookapi.net/2026/11/29/actualite/societe/kasai-central-les-enseignants-de-demba-2-reclament-leur-salaire-de-juin",
+          "source": "radiookapi.net",
+          "date": "20261129T071500Z",
           "lang": "French"
         }
       ]
     },
     "international": {
-      "label": "Last 24 hours",
+      "label": "Last 7 days",
       "items": [
+        {
+          "title": "Women Human Rights Defenders Call for Greater Protection on International Day",
+          "url": "https://kenya-today.com/report-women-human-rights-defenders-call-for-greater-protection-on-international-day-35132/",
+          "source": "kenya-today.com",
+          "date": "20261129T124500Z",
+          "lang": "English"
+        },
+        {
+          "title": "UNICEF identifies growing safety concerns for women and girls in Ebola - affected Ituri",
+          "url": "https://www.newdelhitimes.com/drc-ituri-ebola-women-girls-violence-survey-november-2026/",
+          "source": "newdelhitimes.com",
+          "date": "20261129T011500Z",
+          "lang": "English"
+        },
         {
           "title": "African countries mark 1st intl day against child marriage",
           "url": "http://www.bignewsnetwork.com/news/279471507/african-countries-mark-1st-intl-day-against-child-marriage",
@@ -111,20 +125,6 @@
           "url": "https://www.aljazeera.com/news/2026/11/28/uganda-starts-mrna-ebola-vaccine-trial-in-first-for-africa",
           "source": "aljazeera.com",
           "date": "20261128T081500Z",
-          "lang": "English"
-        },
-        {
-          "title": "Tensions arise the Democratic Republic of Congo over barred public Mass for youth",
-          "url": "https://www.catholicworldreport.com/2026/11/27/drc-church-state-in-fresh-tug-of-war/",
-          "source": "catholicworldreport.com",
-          "date": "20261128T071500Z",
-          "lang": "English"
-        },
-        {
-          "title": "WHO Urges Better Security, Faster Ebola Research",
-          "url": "https://www.miragenews.com/who-urges-better-security-faster-ebola-research-1785076/",
-          "source": "miragenews.com",
-          "date": "20261128T014500Z",
           "lang": "English"
         }
       ]
