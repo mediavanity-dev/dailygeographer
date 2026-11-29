@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updated": "2026-11-29T13:07:41.123Z",
+  "updated": "2026-11-29T18:59:32.503Z",
   "qid": "Q974",
   "name": "Democratic Republic of the Congo",
   "status": "UN member state",
@@ -39,38 +39,73 @@
       "label": "Last 24 hours",
       "items": [
         {
+          "title": "Haut - Katanga: plus de 113 000 personnes vivent avec le VIH / Sida, les jeunes au cœur de la riposte",
+          "url": "https://www.radiookapi.net/2026/11/29/actualite/sante/haut-katanga-plus-de-113-000-personnes-vivent-avec-le-vihsida-les-jeunes",
+          "source": "radiookapi.net",
+          "date": "20261129T151500Z",
+          "lang": "French"
+        },
+        {
+          "title": "Les évêques catholiques de lACEAC réaffirment leur engagement pour la paix dans la région des Grands Lacs",
+          "url": "https://www.radiookapi.net/2026/11/29/actualite/societe/les-eveques-catholiques-de-laceac-reaffirment-leur-engagement-pour-la",
+          "source": "radiookapi.net",
+          "date": "20261129T151500Z",
+          "lang": "French"
+        },
+        {
+          "title": "La BCC plaide pour lintégration de l  éducation financière dans les écoles dès la rentrée 2027 - 2028",
+          "url": "https://www.mediacongo.net/article-actualite-170045_la_bcc_plaide_pour_l_integration_de_l_education_financiere_dans_les_ecoles_des_la_rentree_2027_2028.html",
+          "source": "mediacongo.net",
+          "date": "20261129T104500Z",
+          "lang": "French"
+        },
+        {
           "title": "Hydrocarbures: la RDC conclut un accord avec la raffinerie Dangote pour diversifier son approvisionnement",
           "url": "https://www.mediacongo.net/article-actualite-170044_hydrocarbures_la_rdc_conclut_un_accord_avec_la_raffinerie_dangote_pour_diversifier_son_approvisionnement.html",
           "source": "mediacongo.net",
           "date": "20261129T104500Z",
           "lang": "French"
-        },
-        {
-          "title": "Tensions entre lUDPS et l  Église catholique: Augustin Kabuya sen prend au cardinal Ambongo et dénonce une « opposition en soutane »",
-          "url": "https://www.mediacongo.net/article-actualite-170043_tensions_entre_l_udps_et_l_eglise_catholique_augustin_kabuya_s_en_prend_au_cardinal_ambongo_et_denonce_une_opposition_en_soutane.html",
-          "source": "mediacongo.net",
-          "date": "20261129T104500Z",
-          "lang": "French"
-        },
-        {
-          "title": "Un nouvel ouvrage met en lumière le potentiel du tourisme durable pour diversifier l  économie du Maniema",
-          "url": "https://www.radiookapi.net/2026/11/29/actualite/culture/un-nouvel-ouvrage-met-en-lumiere-le-potentiel-du-tourisme-durable-pour",
-          "source": "radiookapi.net",
-          "date": "20261129T091500Z",
-          "lang": "French"
-        },
-        {
-          "title": "Kasaï - Central: les enseignants de Demba 2 réclament leur salaire de juin",
-          "url": "https://www.radiookapi.net/2026/11/29/actualite/societe/kasai-central-les-enseignants-de-demba-2-reclament-leur-salaire-de-juin",
-          "source": "radiookapi.net",
-          "date": "20261129T071500Z",
-          "lang": "French"
         }
       ]
     },
     "international": {
-      "label": "Last 7 days",
+      "label": "Last 24 hours",
       "items": [
+        {
+          "title": "Ebola deaths in Congo exceed 6, 000, government data show",
+          "url": "http://www.nigeriasun.com/news/279473006/ebola-deaths-in-congo-exceed-6000-government-data-show",
+          "source": "nigeriasun.com",
+          "date": "20261129T183000Z",
+          "lang": "English"
+        },
+        {
+          "title": "DR Congo Ebola Death Toll Surpasses 6, 000, Government Figures Show: how 14 outlets framed it",
+          "url": "https://cedarnews.net/newstasks/1212805/dr-congo-ebola-death-toll-surpasses-6/",
+          "source": "cedarnews.net",
+          "date": "20261129T181500Z",
+          "lang": "English"
+        },
+        {
+          "title": "Ebola deaths in DRC exceed 6, 000: government data",
+          "url": "https://www.sowetan.co.za/news/africa/2026-11-29-ebola-deaths-in-drc-exceed-6000-government-data/",
+          "source": "sowetan.co.za",
+          "date": "20261129T151500Z",
+          "lang": "English"
+        },
+        {
+          "title": "Kidnapped by Islamic State as a child, Katrina survived and built a life in Australia . Will the nation turn its back on refugees like her?",
+          "url": "https://www.theguardian.com/australia-news/2026/nov/30/kristina-escaped-isis-australia-one-nation-refugee-policy-ntwnfb",
+          "source": "theguardian.com",
+          "date": "20261129T144500Z",
+          "lang": "English"
+        },
+        {
+          "title": "Poverty, abject poverty and statistics",
+          "url": "https://www.dw.com/en/why-are-there-so-many-systems-for-tracking-inequality-and-deprivation/a-80027986",
+          "source": "dw.com",
+          "date": "20261129T141500Z",
+          "lang": "English"
+        },
         {
           "title": "Women Human Rights Defenders Call for Greater Protection on International Day",
           "url": "https://kenya-today.com/report-women-human-rights-defenders-call-for-greater-protection-on-international-day-35132/",
@@ -90,41 +125,6 @@
           "url": "http://www.bignewsnetwork.com/news/279471507/african-countries-mark-1st-intl-day-against-child-marriage",
           "source": "bignewsnetwork.com",
           "date": "20261128T194500Z",
-          "lang": "English"
-        },
-        {
-          "title": "Canada Extends Immigration Restrictions On Three African Countries Over Ebola Outbreak",
-          "url": "https://saharareporters.com/2026/11/27/canada-extends-immigration-restrictions-three-african-countries-over-ebola-outbreak",
-          "source": "saharareporters.com",
-          "date": "20261128T173000Z",
-          "lang": "English"
-        },
-        {
-          "title": "WHO Reports 5900 Ebola Deaths In DR Congo, 94 Attacks On Health Facilities",
-          "url": "https://saharareporters.com/2026/11/27/who-reports-5900-ebola-deaths-dr-congo-94-attacks-health-facilities",
-          "source": "saharareporters.com",
-          "date": "20261128T173000Z",
-          "lang": "English"
-        },
-        {
-          "title": "WHO urges accelerated Ebola vaccine trials as DRC outbreak persists",
-          "url": "https://kenya-today.com/report-who-urges-accelerated-ebola-vaccine-trials-as-drc-outbreak-persists-34698/",
-          "source": "kenya-today.com",
-          "date": "20261128T094500Z",
-          "lang": "English"
-        },
-        {
-          "title": "Uganda launches first - ever clinical trial of mRNA vaccine against Bundibugyo Ebola Virus",
-          "url": "https://www.azernews.az/region/268266.html",
-          "source": "azernews.az",
-          "date": "20261128T083000Z",
-          "lang": "English"
-        },
-        {
-          "title": "Uganda starts mRNA Ebola vaccine trial in first for Africa",
-          "url": "https://www.aljazeera.com/news/2026/11/28/uganda-starts-mrna-ebola-vaccine-trial-in-first-for-africa",
-          "source": "aljazeera.com",
-          "date": "20261128T081500Z",
           "lang": "English"
         }
       ]
