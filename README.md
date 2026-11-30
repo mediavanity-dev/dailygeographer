@@ -6,7 +6,7 @@ A new country or territory every day at **https://dailygeographer.com**.
 
 | What | Where |
 |---|---|
-| Code (local) | `C:\Users\media\Desktop\dans stuff\Development\DailyGeographer` |
+| Code (local) | `C:\Users\media\Desktop\dans stuff\Development\WEB_DailyGeographer` |
 | Code (GitHub) | https://github.com/mediavanity-dev/dailygeographer (public, account `mediavanity-dev`) |
 | Hosting | GitHub Pages, deployed by GitHub Actions |
 | Domain | `dailygeographer.com`, registered at GoDaddy (GoDaddy only provides DNS) |
