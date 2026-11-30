@@ -1,0 +1,162 @@
+{
+  "date": "2026-12-01",
+  "updated": "2026-11-30T23:54:56.674Z",
+  "qid": "Q43",
+  "name": "Turkey",
+  "status": "UN member state",
+  "officialName": "Turkey",
+  "flag": {
+    "svg": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag%20of%20Turkey.svg",
+    "alt": "Flag of Turkey"
+  },
+  "facts": {
+    "Capital": "Ankara",
+    "Continent": "Asia, Europe",
+    "Population": "85,372,377",
+    "Area": "783,562 km²",
+    "Languages": "Turkish",
+    "Currency": "Turkish lira",
+    "Time zones": "Europe/Istanbul, Asia/Istanbul, UTC+03:00",
+    "Calling code": "+90"
+  },
+  "map": "https://www.openstreetmap.org/?mlat=39.0&mlon=36.0#map=5/39.0/36.0",
+  "summary": {
+    "extract": "Turkey, officially the Republic of Türkiye, is a country mainly located in Anatolia in West Asia, with a smaller part called East Thrace in Southeast Europe. It borders the Black Sea to the north; Georgia, Armenia, Azerbaijan, and Iran to the east; Iraq, Syria, and the Mediterranean Sea to the south; and the Aegean Sea, Greece, and Bulgaria to the west. Turkey is home to over 86 million people; most are ethnic Turks, while Kurds are the largest ethnic minority. Officially a secular state, Turkey has a Muslim-majority population. Ankara is Turkey's capital and second-largest city. Istanbul is its largest city and economic center. Other major cities include İzmir, Bursa, and Antalya.",
+    "url": "https://en.wikipedia.org/wiki/Turkey"
+  },
+  "history": {
+    "title": "History of Turkey",
+    "paragraphs": [
+      "The history of Turkey, understood as the history of the area now forming the territory of the Republic of Turkey, includes the history of both Anatolia (the Asian part of Turkey) and Eastern Thrace (the European part of Turkey). These two previously politically distinct regions came under control of the Roman Empire in the second century BC, eventually becoming the core of the Roman Byzantine Empire. For times predating the Ottoman period, a distinction should also be made between the history of the Turkic peoples, and the history of the territories now forming the Republic of Turkey. From the time when parts of what is now Turkey were conquered by the Seljuk dynasty, the history of Turkey spans the medieval history of the Seljuk Empire, the medieval to modern history of the Ottoman Empire, and the history of the Republic of Turkey since the 1920s."
+    ],
+    "url": "https://en.wikipedia.org/wiki/History_of_Turkey"
+  },
+  "news": {
+    "local": {
+      "label": "Last 24 hours",
+      "items": [
+        {
+          "title": "Kağıthanede 3 Çocuğun Şüpheli Ölümüne İlişkin Soruşturmada Ayşe Akyolun İfadesi Ortaya Çıktı",
+          "url": "https://www.mersinhaber.com/haber-kagithanede-3-cocugun-supheli-olumune-iliskin-sorusturmada-ayse-akyolun-ifadesi-ortaya-cikti/864010",
+          "source": "mersinhaber.com",
+          "date": "20261130T223000Z",
+          "lang": "Turkish"
+        },
+        {
+          "title": "Ceza ve Tevkifevleri Müdürlüğü: Ekrem İmamoğlu üniversiteye kayıt yaptırmadı",
+          "url": "https://www.bursahakimiyet.com.tr/gundem/ceza-ve-tevkifevleri-mudurlugu-ekrem-imamoglu-universiteye-kayit-yaptirmadi-1762709",
+          "source": "bursahakimiyet.com.tr",
+          "date": "20261130T223000Z",
+          "lang": "Turkish"
+        },
+        {
+          "title": "Husilerden Suudi Arabistanda gaz tesisine İHAlı saldırı",
+          "url": "https://www.bursadabugun.com/haber/husilerden-suudi-arabistan-da-gaz-tesisine-iha-li-saldiri-1967416.html",
+          "source": "bursadabugun.com",
+          "date": "20261130T223000Z",
+          "lang": "Turkish"
+        },
+        {
+          "title": "Rizede 40 metreden düşen kamyonette hayatını kaybeden sürücünün ailesi adalet arıyor",
+          "url": "https://www.bursahakimiyet.com.tr/gundem/rize-de-40-metreden-dusen-kamyonette-hayatini-kaybeden-surucunun-ailesi-adalet-ariyor-1762778",
+          "source": "bursahakimiyet.com.tr",
+          "date": "20261130T223000Z",
+          "lang": "Turkish"
+        },
+        {
+          "title": "İstanbulda Fon Soruşturması Kapsamında İki Şüpheli Tutuklandı",
+          "url": "https://www.mersinhaber.com/haber-istanbulda-fon-sorusturmasi-kapsaminda-iki-supheli-tutuklandi/863998",
+          "source": "mersinhaber.com",
+          "date": "20261130T223000Z",
+          "lang": "Turkish"
+        },
+        {
+          "title": "Beşiktaş Teknik Direktörü Vincenzo Italiano: Değişen bir şey yok, yarışmaya devam - Fanatik Gazetesi Beşiktaş ( BJK ) Haberleri",
+          "url": "https://www.fanatik.com.tr/besiktas/besiktas-teknik-direktoru-vincenzo-italiano-degisen-bir-sey-yok-yarismaya-devam-2646463",
+          "source": "fanatik.com.tr",
+          "date": "20261130T223000Z",
+          "lang": "Turkish"
+        },
+        {
+          "title": "Beşiktaş bu sezon evinde ilk kez puan kaybetti - Fanatik Gazetesi Beşiktaş ( BJK ) Haberleri",
+          "url": "https://www.fanatik.com.tr/besiktas/besiktas-bu-sezon-evinde-ilk-kez-puan-kaybetti-2646388",
+          "source": "fanatik.com.tr",
+          "date": "20261130T223000Z",
+          "lang": "Turkish"
+        },
+        {
+          "title": "Aslan tahtýný kaptýrmadý",
+          "url": "https://www.aksam.com.tr/spor/aslan-tahtini-kaptirmadi/haber-1718731",
+          "source": "aksam.com.tr",
+          "date": "20261130T223000Z",
+          "lang": "Turkish"
+        }
+      ]
+    },
+    "international": {
+      "label": "No recent headlines found",
+      "items": []
+    },
+    "google": {
+      "label": "Top stories, TR:tr edition",
+      "items": [
+        {
+          "title": "Ceza ve Tevkifevleri'nden 'İmamoğlu'nun diploması' açıklaması",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWnI3ZFZSZXZkTnVSRllNalhJMHBQTDgzODFtVHNhUVU3QV9OMkUyMDhXTHBxaXdvbHVHUlpWVVNQNm5lTTd4VG5sbTRNZlR4NnRZVnlKYnE5MDBiNG5VOTNxLUF6MjJDc1JIeHMwc1Jsb2d0TTR4UnZmWlZiTWVfM25kWG1QMEd6YVBnZmNPNDBic20zV19ObmI4Vnl0U211WDhMdUtJSEs?oc=5",
+          "source": "cumhuriyet.com.tr",
+          "date": "2026-11-30T19:26:00.000Z",
+          "lang": "Turkish"
+        },
+        {
+          "title": "Fon soruşturmasında 14 yeni gözaltı",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE80XzUzLW92UUhnOVZPZy04c3FNMU1ub1NmdzRQLXhJd0dpSW82NXdYNk9Ha2tSamVvanoxZlJsQ0FQMFVQd0FoTE52cVdpdDNoTTNfRWJOTmZHQXhxbDctYWNRVlh2NC05WHlRcXZrdzJnRTZ3YWYwNHJYZWdydmPSAYQBQVVfeXFMTl9WNGU4ajB1SzVTYmYyODRTQURBMTlNQmx3bURMb3ozU1BlcnJGUmVXei1pWTBTVEVHeHd2ZGV5anNTcFZrblJuQXRJNGt6OERzS2Jnc0c1SFdwMEtzcXlDMk8yRkUwbUNVZHRxblZoZHJwLWtoeGlUUV9zaV9JWUFJXzdH?oc=5",
+          "source": "ntv.com.tr",
+          "date": "2026-11-30T06:35:15.000Z",
+          "lang": "Turkish"
+        },
+        {
+          "title": "Ece Üner'in ifadesi: Elden 850 bin lira telif alıyordum",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSTFpM3NZU2tnUzZDcGZnUVQ3YTY5YzdjUEFOSXhlSFdTS0Q5MHFWZVJrbGVKTE56N2NiZXAtNTJ3Nms4ZkJKTUlOaGNpUGQxbVN3dFhBWllEcFF4Z0I3S2tXeERGalcxMDlwV3liNUkzS2tqSm1wTXBRenAxdVZJMzkyZlV4Zw?oc=5",
+          "source": "diken.com.tr",
+          "date": "2026-11-30T20:46:55.000Z",
+          "lang": "Turkish"
+        },
+        {
+          "title": "14 il için kar ve fırtına uyarısı",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPR1pCa3B1cjYtQ2xrTjhnak1ib1UzU2g1RjZ2YkFYdXN6SjZLQnhQNHZIZzQ4Rjd4VmRFWHpJbUF2YU1HWlZycFFjUFVfd2tDeHVPZHNJb2lQNFA2VmlROTNuNDVfcC0yTHBOTldNQ3R0aUk3WHh3czFVY3V6NFo2WjJENnNkSHU3ZWQ2cQ?oc=5",
+          "source": "trthaber.com",
+          "date": "2026-11-30T03:18:00.000Z",
+          "lang": "Turkish"
+        },
+        {
+          "title": "İstanbul trafiğine nefes aldıracak dev projede sona gelindi. 35 dakikalık yol 5 dakikaya iniyor",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPS1lfSmduUUEzSWgxX2tHWVNYekU2Y3N0RnJSYk1HZE5oRnk2aG43UGwtR3Y0QXM5ZGFTWXdtT3BpdWQ1bktKbTgzWFNoVXFYekIyTkRCeFFCd3d0aVh0ZHRFRHoxby1XOWFzQjlVVEkyaEhEc1k5cFBGTTdCMElGcGlzd0lNNWJ0X3Mxdy05TFh5NUxMTnhIclAtdWxKSE80d3M5bmFKazdFZ3FOczRxSlhvMVpmMjFpNlNUQzFuc29qQmU1Z0NjR1dRdEtNZXA5UFFsWDN0Yw?oc=5",
+          "source": "ntv.com.tr",
+          "date": "2026-11-30T08:00:18.000Z",
+          "lang": "Turkish"
+        },
+        {
+          "title": "Yeniden adaylık sorusuna Kemal Kılıçdaroğlu'ndan yanıt: Gemi henüz güvende değil",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOS0hzbldNQ3ZzSnA4cVVtVUZFTzd6MHhtejVmUjBCcjdRNEZQX0EyR29tQ3N4cl95a3NLc1dpeTR4cWlQck4tbGNSVTJVa1F1dFFiMzZQZ291bUZUMFNBNjlpSUs5cUUzUzNaeGhoVzBPVE15cHNmTWJibE5GRDBBeEJ0SzdTQlFveVgyczFsM2VMY29STDVWNzhTaUxmaDU1aWtNZjktSXU1MC1tcWQyQUEzdHZfcFJFOEZIckxR?oc=5",
+          "source": "internethaber.com",
+          "date": "2026-11-30T12:33:00.000Z",
+          "lang": "Turkish"
+        },
+        {
+          "title": "2027 asgari ücret görüşmelerinde yeni gelişme: TÜRK-İŞ'te eğilim belli oldu",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSFFoblNhZkU2TFZpTFNKUXREWTVHMjVNbXlTdm5LQnoyOGU2Z2FBcExzRzlrS3pzOUthRVB4allNcS1XZWZyc2w4UVQxSW4yclJ5Vk1VNWJENWlYSzlCUkw3Y00xcGU2djFrZ01lMXc1aTRtdk5odnAtVTVWOS1XN1JhNENhQ0ptSjFlS3BtRi1ZSFFvSjZtOWZseVI1MnBWRm1GbFBpa2RWSUtxRy1ldVhSRktQLWRv?oc=5",
+          "source": "dunya.com",
+          "date": "2026-11-30T09:37:00.000Z",
+          "lang": "Turkish"
+        },
+        {
+          "title": "Sarıgül soruşturmasında ‘Özel’ ayrıntısı… Gizli tanık: Özel'in tüm gizli finans işlerini Umut Akdoğan yapar",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxONFNuVzNSWjRvY2phUjR5aExDNTN0NWdoSGRhakotNnowRzhHamRKY3NxQ0RwSUJHNXZMVldkOTdCYzAtaS1xNEVkZEc0U3VSNWFiMXR4dWlrc0VyNEp6VmlIRUpCX2pNaEljNVNDNTBTekFFMzRJZm1QRFY0ZEJYeDRSalhvSXdEUFdKTHJvTmFiaHBhU0V6SVpOczJqXzlJREdoejhYbTVxN0hSSW00UDNFaXdBVUZFYnBfM01HcXBmN0xyTGxsWE40S3Mwb0hpVUlJN0U1Yy1PaHRYZHlv?oc=5",
+          "source": "hurriyet.com.tr",
+          "date": "2026-11-30T09:51:30.000Z",
+          "lang": "Turkish"
+        }
+      ]
+    }
+  }
+}
