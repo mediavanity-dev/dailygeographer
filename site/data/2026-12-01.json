@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated": "2026-11-30T23:54:56.674Z",
+  "updated": "2026-12-01T16:07:12.746Z",
   "qid": "Q43",
   "name": "Turkey",
   "status": "UN member state",
@@ -16,7 +16,7 @@
     "Area": "783,562 km²",
     "Languages": "Turkish",
     "Currency": "Turkish lira",
-    "Time zones": "Europe/Istanbul, Asia/Istanbul, UTC+03:00",
+    "Time zones": "UTC+03:00, Europe/Istanbul, Asia/Istanbul",
     "Calling code": "+90"
   },
   "map": "https://www.openstreetmap.org/?mlat=39.0&mlon=36.0#map=5/39.0/36.0",
@@ -94,66 +94,123 @@
       ]
     },
     "international": {
-      "label": "No recent headlines found",
-      "items": []
+      "label": "Last 24 hours",
+      "items": [
+        {
+          "title": "Trump speaks with Israeli opposition leader Gadi Eisenkot, and other Mideast news",
+          "url": "http://www.idahostatejournal.com/news/national/trump-speaks-with-israeli-opposition-leader-gadi-eisenkot-and-other-mideast-news/article_10c51b40-a12e-570a-aca5-51e6d78f7d84.html",
+          "source": "idahostatejournal.com",
+          "date": "20261201T113000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Today in History: December 1, Rosa Parks refuses to give up bus seat",
+          "url": "http://www.idahostatejournal.com/news/national/today-in-history-december-1-rosa-parks-refuses-to-give-up-bus-seat/article_4fb94193-d9ee-5333-b444-659d97246f3d.html",
+          "source": "idahostatejournal.com",
+          "date": "20261201T113000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Greece faces largest wave of migrants this year",
+          "url": "https://bnn-news.com/world/greece-faces-largest-wave-of-migrants-this-year-hns622g",
+          "source": "bnn-news.com",
+          "date": "20261201T113000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Wider Europe Briefing: Why Expectations Are Low For NATO And OSCE Talks",
+          "url": "https://www.rferl.org/a/nato-osce-ministerial-meetings-brussels-lugano/33909090.html",
+          "source": "rferl.org",
+          "date": "20261201T113000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Tracy Lawrence Raises $285, 000 and Provides Over 40, 000 Meals Through Annual Turkey Fry",
+          "url": "https://www.wivk.com/2026/12/01/tracy-lawrence-raises-285000-and-provides-over-40000-meals-through-annual-turkey-fry/",
+          "source": "wivk.com",
+          "date": "20261201T113000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Episode 1328: Sadie Robertson Huff, N . T . Wright on Isaiah, Plus Riding Coasters With Nate Bargatze",
+          "url": "https://relevantmagazine.com/podcast/episode-1328-sadie-robertson-huff-n-t-wright-on-isaiah-plus-riding-coasters-with-nate-bargatze/",
+          "source": "relevantmagazine.com",
+          "date": "20261201T113000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Nine people linked to Halk TV arrested in Turkey",
+          "url": "http://www.iraqsun.com/news/279471381/nine-people-linked-to-halk-tv-arrested-in-turkey",
+          "source": "iraqsun.com",
+          "date": "20261201T113000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Turkey signals it is ready to give up S - 400s in bid for F - 35 deal before New Year",
+          "url": "https://www.inewsgr.com/330/Turkey-signals-it-is-ready-to-give-up-S-400s-in-bid-for-F-35-deal-before-New-Year.htm",
+          "source": "inewsgr.com",
+          "date": "20261201T113000Z",
+          "lang": "English"
+        }
+      ]
     },
     "google": {
       "label": "Top stories, TR:tr edition",
       "items": [
         {
-          "title": "Ceza ve Tevkifevleri'nden 'İmamoğlu'nun diploması' açıklaması",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWnI3ZFZSZXZkTnVSRllNalhJMHBQTDgzODFtVHNhUVU3QV9OMkUyMDhXTHBxaXdvbHVHUlpWVVNQNm5lTTd4VG5sbTRNZlR4NnRZVnlKYnE5MDBiNG5VOTNxLUF6MjJDc1JIeHMwc1Jsb2d0TTR4UnZmWlZiTWVfM25kWG1QMEd6YVBnZmNPNDBic20zV19ObmI4Vnl0U211WDhMdUtJSEs?oc=5",
-          "source": "cumhuriyet.com.tr",
-          "date": "2026-11-30T19:26:00.000Z",
+          "title": "Brüksel Özgür Üniversitesi’nden açıklama: “İmamoğlu cezaevinden ilk öğrencimiz değil”",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOa2RYdlZBcmRFRUV5R2xaLTRkWE05dThGTkhfT2xRbnoxeWxFOHo5eFN0cXI1Qk5lZVBCSzZhM0RHcnFfb1RVanpMZk9lbm9oZzE1UUdTLXBvRzNxY2VLT2FXTXdncEZfZEhyOFVULXJrbHFfdlp4VWRlM2I3V2JDUkkxcTgzNWg2SnZONE5BaGdybFJNVGxlV3BYOXk4V1JseGp1TA?oc=5",
+          "source": "medyascope.tv",
+          "date": "2026-12-01T08:17:14.000Z",
           "lang": "Turkish"
         },
         {
-          "title": "Fon soruşturmasında 14 yeni gözaltı",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE80XzUzLW92UUhnOVZPZy04c3FNMU1ub1NmdzRQLXhJd0dpSW82NXdYNk9Ha2tSamVvanoxZlJsQ0FQMFVQd0FoTE52cVdpdDNoTTNfRWJOTmZHQXhxbDctYWNRVlh2NC05WHlRcXZrdzJnRTZ3YWYwNHJYZWdydmPSAYQBQVVfeXFMTl9WNGU4ajB1SzVTYmYyODRTQURBMTlNQmx3bURMb3ozU1BlcnJGUmVXei1pWTBTVEVHeHd2ZGV5anNTcFZrblJuQXRJNGt6OERzS2Jnc0c1SFdwMEtzcXlDMk8yRkUwbUNVZHRxblZoZHJwLWtoeGlUUV9zaV9JWUFJXzdH?oc=5",
-          "source": "ntv.com.tr",
-          "date": "2026-11-30T06:35:15.000Z",
-          "lang": "Turkish"
-        },
-        {
-          "title": "Ece Üner'in ifadesi: Elden 850 bin lira telif alıyordum",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSTFpM3NZU2tnUzZDcGZnUVQ3YTY5YzdjUEFOSXhlSFdTS0Q5MHFWZVJrbGVKTE56N2NiZXAtNTJ3Nms4ZkJKTUlOaGNpUGQxbVN3dFhBWllEcFF4Z0I3S2tXeERGalcxMDlwV3liNUkzS2tqSm1wTXBRenAxdVZJMzkyZlV4Zw?oc=5",
+          "title": "AKOM tarih verdi: İstanbul'a kar geliyor",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA3d0E0dnhOekxKNWFsWVZqc2dGalBEMVlTX3V5VnJWNU45dUtIbDgtVGxWa1BaTEJlWWJEVmJDWmFfVHhrN0w5NnhVQWx1VEtMeHd3SGhRUmI5MGNsSjNZVG5KNUp5dHozLWNjVm9sTjdfSVRB?oc=5",
           "source": "diken.com.tr",
-          "date": "2026-11-30T20:46:55.000Z",
+          "date": "2026-12-01T07:50:58.000Z",
           "lang": "Turkish"
         },
         {
-          "title": "14 il için kar ve fırtına uyarısı",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPR1pCa3B1cjYtQ2xrTjhnak1ib1UzU2g1RjZ2YkFYdXN6SjZLQnhQNHZIZzQ4Rjd4VmRFWHpJbUF2YU1HWlZycFFjUFVfd2tDeHVPZHNJb2lQNFA2VmlROTNuNDVfcC0yTHBOTldNQ3R0aUk3WHh3czFVY3V6NFo2WjJENnNkSHU3ZWQ2cQ?oc=5",
-          "source": "trthaber.com",
-          "date": "2026-11-30T03:18:00.000Z",
+          "title": "Gökmen Çiçek Kayseri’ye veda etti! Binlerce vatandaş gözyaşlarıyla uğurladı",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9iWUJxbS1TTGpCVkZoQzlnMVBBRDZpYURWRFRGWk84ZEY4V1ZBTVhvUlpOUFZqM0JfRl92bGdUN2pxTUVraHh2cGdVR0JVeGpwZlRBQjlBem9NXzFfU2hILVQybmtJY3dweGJoWWNzcWtVQ1A5V09fNXNTTm84UdIBgwFBVV95cUxNYnZmdjVQbk1fem9GeVlZQmdrYno0Z0hEWGJZUGJQUkU5OHZDMjZmQkhvQkI4bTJRU3U3N3BBSXVQVjc1aks2U0JTblRpTHZoUVVSX2xZMkM3OENMQWhNTE9YLTlWbzFEaVhkOUZ4YlJybTZkazVQcTNuMktVNmdTOTBzQQ?oc=5",
+          "source": "sozcu.com.tr",
+          "date": "2026-12-01T10:11:00.000Z",
           "lang": "Turkish"
         },
         {
-          "title": "İstanbul trafiğine nefes aldıracak dev projede sona gelindi. 35 dakikalık yol 5 dakikaya iniyor",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPS1lfSmduUUEzSWgxX2tHWVNYekU2Y3N0RnJSYk1HZE5oRnk2aG43UGwtR3Y0QXM5ZGFTWXdtT3BpdWQ1bktKbTgzWFNoVXFYekIyTkRCeFFCd3d0aVh0ZHRFRHoxby1XOWFzQjlVVEkyaEhEc1k5cFBGTTdCMElGcGlzd0lNNWJ0X3Mxdy05TFh5NUxMTnhIclAtdWxKSE80d3M5bmFKazdFZ3FOczRxSlhvMVpmMjFpNlNUQzFuc29qQmU1Z0NjR1dRdEtNZXA5UFFsWDN0Yw?oc=5",
-          "source": "ntv.com.tr",
-          "date": "2026-11-30T08:00:18.000Z",
+          "title": "Maaşı tartışma yarattı: Ece Üner ev hapsiyle serbet",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMVdSNWllelp6S1dIbXZVQUNFbDRNZk5pOExaTUp4Sl8zajVRdE9HNmlNUWkteWJzRkdfajd2bHVtVTlnRG81T3lzVy1Ia1NEdjBoVWVhUjJ2UkVkQjNEdlJQXzRJT2lFQnBxWjQtMkFQME9uYlA3SXhhZWtKbkhJY1hHTGlrb0QyaGNCaU5YSzl2TURJaXhMaDZ3OXpCd0trclFEdVFOWk1wQ0VDNTBac1pjX2lfODZIVnBn0gG7AUFVX3lxTE5DbjB2MDdHYkFhTl9NOTFqVEM5dGFBREdON2djcXZDcjZva3FlSnJ0c1NSRkZScy13QWJBT0Y5OFprM3VZcDA3bW1FLU5FQVFDcGhTRjVQVHZpWHhQQVpZb0NKclBZN1Z4TjdBNzVxcFRKZUVSQ01GTkc0OE8ycUFfXzVTRDJMMFhRUll0WnhYSHVrS29pWmswSGhOaUdsMWtKLUFvYUxDUHM4dHZua3lMY2oza2J6Ry10ems?oc=5",
+          "source": "dw.com",
+          "date": "2026-12-01T06:25:24.000Z",
           "lang": "Turkish"
         },
         {
-          "title": "Yeniden adaylık sorusuna Kemal Kılıçdaroğlu'ndan yanıt: Gemi henüz güvende değil",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOS0hzbldNQ3ZzSnA4cVVtVUZFTzd6MHhtejVmUjBCcjdRNEZQX0EyR29tQ3N4cl95a3NLc1dpeTR4cWlQck4tbGNSVTJVa1F1dFFiMzZQZ291bUZUMFNBNjlpSUs5cUUzUzNaeGhoVzBPVE15cHNmTWJibE5GRDBBeEJ0SzdTQlFveVgyczFsM2VMY29STDVWNzhTaUxmaDU1aWtNZjktSXU1MC1tcWQyQUEzdHZfcFJFOEZIckxR?oc=5",
-          "source": "internethaber.com",
-          "date": "2026-11-30T12:33:00.000Z",
+          "title": "Asgari ücret kulisi: \"Tablo büyük ölçüde netleşti\" dedi, rakam paylaştı",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeE9JOVc0WUVfX0VONjBReUZWX05LczYxdWpNLURQeFo2NnVIa2JfcXhYdzMzbjJJY05zdUFBSElsVXFnaXVldUJhRHE4SEQ2SFhNUXlIQktYc3J5Y0dkYVdsaDdvUFBhT1ZVU19FVC1PbUd1eGZGc1I2TWVSRUVMR0xRWFZIUGlVN2ViVTlOTmJEMTJRTEdJcnBLTmlRUGpoa2VqZVZ3?oc=5",
+          "source": "birgun.net",
+          "date": "2026-12-01T08:26:00.000Z",
           "lang": "Turkish"
         },
         {
-          "title": "2027 asgari ücret görüşmelerinde yeni gelişme: TÜRK-İŞ'te eğilim belli oldu",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSFFoblNhZkU2TFZpTFNKUXREWTVHMjVNbXlTdm5LQnoyOGU2Z2FBcExzRzlrS3pzOUthRVB4allNcS1XZWZyc2w4UVQxSW4yclJ5Vk1VNWJENWlYSzlCUkw3Y00xcGU2djFrZ01lMXc1aTRtdk5odnAtVTVWOS1XN1JhNENhQ0ptSjFlS3BtRi1ZSFFvSjZtOWZseVI1MnBWRm1GbFBpa2RWSUtxRy1ldVhSRktQLWRv?oc=5",
-          "source": "dunya.com",
-          "date": "2026-11-30T09:37:00.000Z",
+          "title": "Oxford yılın kelimesini duyurdu: Slopaganda",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE95U2xNOXBoZWVxVnMzbmdZdk43Um1UQmw4T1JvWEFCN0Q5SUVnNFEtME91R21MTHNocC1iQjBSMWk5MHBzRVNKdzQ2MUV3U2U1RXBqRWNKN2t5eFIzUUtJeG0yWXNYQUpNQ2tGSEp5cnpqdnVHdW5F?oc=5",
+          "source": "diken.com.tr",
+          "date": "2026-12-01T06:45:05.000Z",
           "lang": "Turkish"
         },
         {
-          "title": "Sarıgül soruşturmasında ‘Özel’ ayrıntısı… Gizli tanık: Özel'in tüm gizli finans işlerini Umut Akdoğan yapar",
-          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxONFNuVzNSWjRvY2phUjR5aExDNTN0NWdoSGRhakotNnowRzhHamRKY3NxQ0RwSUJHNXZMVldkOTdCYzAtaS1xNEVkZEc0U3VSNWFiMXR4dWlrc0VyNEp6VmlIRUpCX2pNaEljNVNDNTBTekFFMzRJZm1QRFY0ZEJYeDRSalhvSXdEUFdKTHJvTmFiaHBhU0V6SVpOczJqXzlJREdoejhYbTVxN0hSSW00UDNFaXdBVUZFYnBfM01HcXBmN0xyTGxsWE40S3Mwb0hpVUlJN0U1Yy1PaHRYZHlv?oc=5",
+          "title": "Türkiye-ABD ilişkileri: Güler'in Hegseth'le görüșmesinden ne çıktı?",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8yd0k1aVppUFlNMUVrRFJrclpweDFiNnlTR0hZN1V5eHpjenpFUUNldkY0Y0ZMbGhBcEpqYTdnWEhOY2FDWUM5RUZ5bGRnUXJsLTQ1Y28xZHVEOTZuUUHSAWNBVV95cUxQTDlraWdmS1JZUmxxU0dhdVBnNzVQVGtNSmxqX2lhcmtSanBoTVk1TnVVRWZDVzFNcGp3d3pIZm9tQmR0U2cwcTRCSXo4UmtoMnZmTDJBRFo4X3dNN1MxTG5vZmM?oc=5",
+          "source": "bbc.com",
+          "date": "2026-12-01T11:59:40.000Z",
+          "lang": "Turkish"
+        },
+        {
+          "title": "Sermaye piyasası soruşturması: 3 şüpheliye tutuklama talebi",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNXhWTjBYcDNlYzQxNTMtVDdad0pocFRFMDd3MWQ3V0hWekw1RkNyWldKNV9rSmkyczRDSDh3X0RycVlsbTltVTF1WW4zVzdZeVJyRWxFWTY1T2xpNnR6ckpoNEF3M0prb1Z5QktpRkhlRDdUeG1tTC12YjZQUEhNOU9VaklKb0ZpcWFKbmVBNFFuMEt4TFhTZGRHY2swV2JSdVNOYg?oc=5",
           "source": "hurriyet.com.tr",
-          "date": "2026-11-30T09:51:30.000Z",
+          "date": "2026-12-01T15:29:16.000Z",
           "lang": "Turkish"
         }
       ]
