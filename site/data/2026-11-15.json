@@ -14,10 +14,20 @@
     "Area": "322 km²",
     "Languages": "Dutch, English, Papiamento",
     "Currency": "United States dollar",
-    "Time zones": "Atlantic Time Zone, America/Curacao",
+    "Time zones": "America/Curacao, Atlantic Time Zone",
     "Calling code": "+599"
   },
   "map": "https://www.openstreetmap.org/?mlat=12.183333333&mlon=-68.233333333#map=5/12.183333333/-68.233333333",
+  "code": "BQ",
+  "center": [
+    12.183333333,
+    -68.233333333
+  ],
+  "neighbours": [],
+  "hello": {
+    "text": "Bon dia",
+    "lang": "Papiamento"
+  },
   "summary": {
     "extract": "The Caribbean Netherlands is a geographic region of the Netherlands located outside Europe, in the Caribbean, consisting of three special municipalities. These are the islands of Bonaire, Sint Eustatius, and Saba, as they are also known in legislation, or the BES islands for short. The islands are officially classified as public bodies in the Netherlands and as overseas territories of the European Union; as such, European Union law does not automatically apply to them.",
     "url": "https://en.wikipedia.org/wiki/Caribbean_Netherlands"

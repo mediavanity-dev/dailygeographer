@@ -10,16 +10,53 @@
     "alt": "Flag of Bolivia"
   },
   "facts": {
-    "Capital": "La Paz, Sucre",
+    "Capital": "Sucre, La Paz",
     "Continent": "South America",
     "Population": "12,244,159",
     "Area": "1,098,581 km²",
-    "Languages": "Quechua, Spanish, Aymara, Guarani",
+    "Languages": "Aymara, Guarani, Quechua, Spanish",
     "Currency": "boliviano",
-    "Time zones": "UTC−04:00, America/La_Paz",
+    "Time zones": "America/La_Paz, UTC−04:00",
     "Calling code": "+591"
   },
   "map": "https://www.openstreetmap.org/?mlat=-17.056869611&mlon=-64.991228611#map=5/-17.056869611/-64.991228611",
+  "code": "BO",
+  "center": [
+    -17.056869611,
+    -64.991228611
+  ],
+  "neighbours": [
+    {
+      "code": "AR",
+      "name": "Argentina"
+    },
+    {
+      "code": "BR",
+      "name": "Brazil"
+    },
+    {
+      "code": "CL",
+      "name": "Chile"
+    },
+    {
+      "code": "PY",
+      "name": "Paraguay"
+    },
+    {
+      "code": "PE",
+      "name": "Peru"
+    }
+  ],
+  "capital": {
+    "name": "Sucre",
+    "lat": -19.0475,
+    "lon": -65.26,
+    "tz": "America/La_Paz"
+  },
+  "hello": {
+    "text": "Hola",
+    "lang": "Spanish"
+  },
   "summary": {
     "extract": "Bolivia, officially the Plurinational State of Bolivia, is a landlocked country located in central South America. Its geography primarily consists of an Andean region to the west and tropical lowlands to the east and north. The country has a diverse environment, including the vast Amazonian plain, the Gran Chaco, temperate valleys, the high-altitude Altiplano plateau, snow-capped peaks, and mountains, encompassing a wide range of climates and biomes across its regions and cities. It includes part of the Pantanal, the largest tropical wetland in the world, along its eastern border. Bolivia is bordered by Brazil to the north and east, Paraguay to the southeast, Argentina to the south, Chile to the southwest, and Peru to the west. The seat of government is La Paz, which contains the executive, legislative, and electoral branches of government, while the constitutional capital is Sucre, the seat of the judiciary. While most population and urban centers lie in the Andean region, the largest city and principal industrial center is Santa Cruz de la Sierra, located in the eastern tropical lowlands.",
     "url": "https://en.wikipedia.org/wiki/Bolivia"

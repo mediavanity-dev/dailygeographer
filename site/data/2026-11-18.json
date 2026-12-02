@@ -16,10 +16,63 @@
     "Area": "947,303 km²",
     "Languages": "English, Swahili",
     "Currency": "Tanzanian shilling",
-    "Time zones": "East Africa Time, Africa/Dar_es_Salaam, UTC+03:00",
+    "Time zones": "Africa/Dar_es_Salaam, East Africa Time, UTC+03:00",
     "Calling code": "+255"
   },
   "map": "https://www.openstreetmap.org/?mlat=-6.306944444&mlon=34.853888888#map=5/-6.306944444/34.853888888",
+  "code": "TZ",
+  "center": [
+    -6.306944444,
+    34.853888888
+  ],
+  "neighbours": [
+    {
+      "code": "BI",
+      "name": "Burundi"
+    },
+    {
+      "code": "CD",
+      "name": "Democratic Republic of the Congo"
+    },
+    {
+      "code": "KE",
+      "name": "Kenya"
+    },
+    {
+      "code": "MW",
+      "name": "Malawi"
+    },
+    {
+      "code": "MZ",
+      "name": "Mozambique"
+    },
+    {
+      "code": "RW",
+      "name": "Rwanda"
+    },
+    {
+      "code": "SC",
+      "name": "Seychelles"
+    },
+    {
+      "code": "UG",
+      "name": "Uganda"
+    },
+    {
+      "code": "ZM",
+      "name": "Zambia"
+    }
+  ],
+  "capital": {
+    "name": "Dodoma",
+    "lat": -6.1835,
+    "lon": 35.746,
+    "tz": "Africa/Dar_es_Salaam"
+  },
+  "hello": {
+    "text": "Habari",
+    "lang": "Swahili"
+  },
   "summary": {
     "extract": "Tanzania, officially the United Republic of Tanzania, is a country in East Africa within the African Great Lakes region. It is bordered by Uganda to the northwest, Kenya to the northeast, the Indian Ocean to the east, Mozambique and Malawi to the south, Zambia to the southwest, and Rwanda, Burundi, and the Democratic Republic of the Congo to the west. According to a 2024 estimate, Tanzania has a population of around 67.5 million, making it the most populous country located entirely south of the equator.",
     "url": "https://en.wikipedia.org/wiki/Tanzania"

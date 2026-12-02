@@ -15,11 +15,48 @@
     "Population": "2,860,002",
     "Area": "65,300 km²",
     "Languages": "Lithuanian",
-    "Currency": "euro",
+    "Currency": "euro, Lithuanian talonas",
     "Time zones": "UTC+02:00, UTC+03:00",
     "Calling code": "+370"
   },
   "map": "https://www.openstreetmap.org/?mlat=55.2&mlon=24.0#map=5/55.2/24.0",
+  "code": "LT",
+  "center": [
+    55.2,
+    24
+  ],
+  "neighbours": [
+    {
+      "code": "BY",
+      "name": "Belarus"
+    },
+    {
+      "code": "LV",
+      "name": "Latvia"
+    },
+    {
+      "code": "PL",
+      "name": "Poland"
+    },
+    {
+      "code": "RU",
+      "name": "Russia"
+    },
+    {
+      "code": "SE",
+      "name": "Sweden"
+    }
+  ],
+  "capital": {
+    "name": "Vilnius",
+    "lat": 54.687222222,
+    "lon": 25.28,
+    "tz": "Europe/Vilnius"
+  },
+  "hello": {
+    "text": "Labas",
+    "lang": "Lithuanian"
+  },
   "summary": {
     "extract": "Lithuania, officially the Republic of Lithuania, is a country in the Baltic region of Europe. It is one of three Baltic states and lies on the eastern shore of the Baltic Sea, bordered by Latvia to the north, Belarus to the east and south, Poland to the south, and the Russian semi-exclave of Kaliningrad Oblast to the southwest, with a maritime border with Sweden to the west. Lithuania covers an area of 65,300 km2 (25,200 sq mi), and has a population of 2.9 million. Its capital and largest city is Vilnius; other major cities include Kaunas, Klaipėda, Šiauliai and Panevėžys. Lithuanians are the titular nation, belong to the ethnolinguistic group of Balts, and speak Lithuanian.",
     "url": "https://en.wikipedia.org/wiki/Lithuania"

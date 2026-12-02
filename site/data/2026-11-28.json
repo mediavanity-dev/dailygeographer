@@ -15,11 +15,40 @@
     "Population": "4,570,133",
     "Area": "74,177 km²",
     "Languages": "Spanish",
-    "Currency": "United States dollar, Panamanian balboa",
+    "Currency": "Panamanian balboa, United States dollar",
     "Time zones": "America/Panama",
     "Calling code": "+507"
   },
   "map": "https://www.openstreetmap.org/?mlat=8.616667&mlon=-80.366667#map=5/8.616667/-80.366667",
+  "code": "PA",
+  "center": [
+    8.616667,
+    -80.366667
+  ],
+  "neighbours": [
+    {
+      "code": "CO",
+      "name": "Colombia"
+    },
+    {
+      "code": "CR",
+      "name": "Costa Rica"
+    },
+    {
+      "code": "US",
+      "name": "United States"
+    }
+  ],
+  "capital": {
+    "name": "Panama City",
+    "lat": 8.971111111,
+    "lon": -79.534722222,
+    "tz": "America/Panama"
+  },
+  "hello": {
+    "text": "Hola",
+    "lang": "Spanish"
+  },
   "summary": {
     "extract": "Panama, officially the Republic of Panama, is a country located at the southern end of Central America in North America, bordering South America. It is bordered by Costa Rica to the west, Colombia to the southeast, the Caribbean Sea to the north, and the Pacific Ocean to the south. Its capital and largest city is Panama City, whose metropolitan area is home to nearly half of the country's over 4 million inhabitants. Located on a narrow isthmus between two oceans, Panama is the site of the Panama Canal, a major route for maritime trade.",
     "url": "https://en.wikipedia.org/wiki/Panama"

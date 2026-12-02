@@ -10,7 +10,7 @@
     "alt": "Flag of Yemen"
   },
   "facts": {
-    "Capital": "Aden, Sanaa",
+    "Capital": "Sanaa, Aden",
     "Continent": "Asia",
     "Population": "28,250,420",
     "Area": "455,503 km²",
@@ -20,6 +20,32 @@
     "Calling code": "+967"
   },
   "map": "https://www.openstreetmap.org/?mlat=15.5&mlon=48.0#map=5/15.5/48.0",
+  "code": "YE",
+  "center": [
+    15.5,
+    48
+  ],
+  "neighbours": [
+    {
+      "code": "OM",
+      "name": "Oman"
+    },
+    {
+      "code": "SA",
+      "name": "Saudi Arabia"
+    }
+  ],
+  "capital": {
+    "name": "Sanaa",
+    "lat": 15.35,
+    "lon": 44.2,
+    "tz": "Asia/Aden"
+  },
+  "hello": {
+    "text": "مرحبا",
+    "say": "Marhaban",
+    "lang": "Arabic"
+  },
   "summary": {
     "extract": "Yemen, officially the Republic of Yemen, is a country in West Asia. Located in southern Arabia, the country includes the Socotra Archipelago and borders Saudi Arabia to the north, Oman to the northeast, the Arabian Sea to the east, the Gulf of Aden to the south, and the Red Sea to the west. It also shares maritime borders with Djibouti, Eritrea, and Somalia across the Horn of Africa. Covering 455,503 square kilometres (175,871 sq mi), with a coastline of approximately 2,000 kilometres (1,200 mi), Yemen is the second-largest country on the Arabian Peninsula by both area and population. Sanaa is its constitutional capital and largest city. Yemen's population is estimated at 34.7 million, predominantly Muslim Arabs.",
     "url": "https://en.wikipedia.org/wiki/Yemen"

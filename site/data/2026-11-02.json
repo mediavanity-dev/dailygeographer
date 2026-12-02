@@ -4,7 +4,7 @@
   "qid": "Q155",
   "name": "Brazil",
   "status": "UN member state",
-  "officialName": "Brazil",
+  "officialName": "Federative Republic of Brazil",
   "flag": {
     "svg": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag%20of%20Brazil.svg",
     "alt": "Flag of Brazil"
@@ -13,13 +13,74 @@
     "Capital": "Brasília",
     "Continent": "South America",
     "Population": "214,211,951",
-    "Area": "8,515,767 km²",
-    "Languages": "Portuguese",
+    "Area": "8,509,361 km²",
+    "Languages": "Brazilian Sign Language, Portuguese",
     "Currency": "Brazilian real",
     "Time zones": "UTC−02:00, UTC−03:00, UTC−04:00",
     "Calling code": "+55"
   },
   "map": "https://www.openstreetmap.org/?mlat=-14.0&mlon=-53.0#map=5/-14.0/-53.0",
+  "code": "BR",
+  "center": [
+    -14,
+    -53
+  ],
+  "neighbours": [
+    {
+      "code": "AR",
+      "name": "Argentina"
+    },
+    {
+      "code": "BO",
+      "name": "Bolivia"
+    },
+    {
+      "code": "CO",
+      "name": "Colombia"
+    },
+    {
+      "code": "FR",
+      "name": "France"
+    },
+    {
+      "code": "GF",
+      "name": "French Guiana"
+    },
+    {
+      "code": "GY",
+      "name": "Guyana"
+    },
+    {
+      "code": "PY",
+      "name": "Paraguay"
+    },
+    {
+      "code": "PE",
+      "name": "Peru"
+    },
+    {
+      "code": "SR",
+      "name": "Suriname"
+    },
+    {
+      "code": "UY",
+      "name": "Uruguay"
+    },
+    {
+      "code": "VE",
+      "name": "Venezuela"
+    }
+  ],
+  "capital": {
+    "name": "Brasília",
+    "lat": -15.793888888,
+    "lon": -47.882777777,
+    "tz": "America/Sao_Paulo"
+  },
+  "hello": {
+    "text": "Olá",
+    "lang": "Portuguese"
+  },
   "summary": {
     "extract": "Brazil, officially the Federative Republic of Brazil, is the largest country in South America. It is also the world's fifth-largest country by area and the seventh-largest by population, with over 214 million people. Brazil is a federation composed of 26 states and a Federal District, which hosts the capital, Brasília. Its most populous city is São Paulo, followed by Rio de Janeiro. Brazil has the largest Lusophone population in the world and is the only Portuguese-speaking country in the Americas, where it is the official language.",
     "url": "https://en.wikipedia.org/wiki/Brazil"

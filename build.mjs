@@ -1,7 +1,9 @@
 // Builds site/data/YYYY-MM-DD.json for today's country (and tomorrow's, late in the UTC day).
 // Run by GitHub Actions; needs Node 20+ (built-in fetch). No dependencies.
 import { createHash } from 'node:crypto';
-import { mkdir, readFile, writeFile } from 'node:fs/promises';
+import { readFileSync } from 'node:fs';
+import { mkdir, readFile, readdir, writeFile } from 'node:fs/promises';
+import { greeting } from './greetings.mjs';
 
 const DATA_DIR = new URL('./site/data/', import.meta.url);
 const UA = { 'User-Agent': 'dailygeographer.com build (https://dailygeographer.com)' };
@@ -76,6 +78,26 @@ const STATUS = {
   HK: 'Special administrative region of China', MO: 'Special administrative region of China',
   CK: 'Self-governing in free association with New Zealand', NU: 'Self-governing in free association with New Zealand',
   TK: 'Territory of New Zealand', CX: AU, CC: AU, NF: AU,
+};
+
+// Currencies as people actually use them, where Wikidata lists every currency ever accepted (Zimbabwe lists ten).
+const CURRENCY = { ZW: 'Zimbabwe Gold (ZiG), United States dollar' };
+
+// The capital's time zone (IANA), for "right now there". Places with one zone get it from the runtime's own
+// time zone data; these are the places with several.
+const CAPITAL_TZ = {
+  AR: 'America/Buenos_Aires', AU: 'Australia/Sydney', BR: 'America/Sao_Paulo', CA: 'America/Toronto',
+  CL: 'America/Santiago', CN: 'Asia/Shanghai', CY: 'Asia/Nicosia', CD: 'Africa/Kinshasa', EC: 'America/Guayaquil',
+  FM: 'Pacific/Ponape', PF: 'Pacific/Tahiti', DE: 'Europe/Berlin', GL: 'America/Godthab', ID: 'Asia/Jakarta',
+  KZ: 'Asia/Almaty', KI: 'Pacific/Tarawa', XK: 'Europe/Belgrade', MY: 'Asia/Kuala_Lumpur', MH: 'Pacific/Majuro',
+  MX: 'America/Mexico_City', MN: 'Asia/Ulaanbaatar', NZ: 'Pacific/Auckland', PS: 'Asia/Hebron',
+  PG: 'Pacific/Port_Moresby', PT: 'Europe/Lisbon', RU: 'Europe/Moscow', ES: 'Europe/Madrid', UA: 'Europe/Kiev',
+  US: 'America/New_York', UZ: 'Asia/Tashkent',
+};
+const capitalZone = (code) => {
+  if (CAPITAL_TZ[code]) return CAPITAL_TZ[code];
+  const zones = new Intl.Locale(`und-${code}`).getTimeZones?.() ?? [];
+  return zones.length === 1 ? zones[0] : undefined;
 };
 
 // GDELT tags outlets with FIPS 10-4 codes, taken from Wikidata; these fill its gaps. An empty list means GDELT has no code.
@@ -192,26 +214,59 @@ async function getDetails(qid) {
   const list = (v) => `(GROUP_CONCAT(DISTINCT ?${v}L; separator=", ") AS ?${v})`;
   const [r] = await sparql(`SELECT ?label ${list('official')} ${list('capital')} ${list('continent')} ${list('language')}
       ${list('currency')} ${list('tz')} (MAX(?pop) AS ?population) (MAX(?ar) AS ?area) (SAMPLE(?fl) AS ?flag)
-      (SAMPLE(?co) AS ?coord) (SAMPLE(?cc) AS ?calling) WHERE {
+      (SAMPLE(?co) AS ?coord) (SAMPLE(?cc) AS ?calling) (SAMPLE(?capco) AS ?capCoord) WHERE {
     BIND(wd:${qid} AS ?c)
     ?c rdfs:label ?label. FILTER(LANG(?label) = "en")
-    OPTIONAL { ?c wdt:P1448 ?officialL. FILTER(LANG(?officialL) = "en") }
-    OPTIONAL { ?c wdt:P36 ?cap. ?cap rdfs:label ?capitalL. FILTER(LANG(?capitalL) = "en") }
+    OPTIONAL { ?c p:P1448 ?os. ?os ps:P1448 ?officialL. FILTER(LANG(?officialL) = "en") FILTER NOT EXISTS { ?os pq:P582 [] } }
+    OPTIONAL { ?c wdt:P36 ?cap. ?cap rdfs:label ?capitalL. FILTER(LANG(?capitalL) = "en") OPTIONAL { ?cap wdt:P625 ?capco } }
     OPTIONAL { ?c wdt:P30 ?con. ?con rdfs:label ?continentL. FILTER(LANG(?continentL) = "en") }
-    OPTIONAL { ?c wdt:P37 ?lang. ?lang rdfs:label ?languageL. FILTER(LANG(?languageL) = "en") }
-    OPTIONAL { ?c wdt:P38 ?cur. ?cur rdfs:label ?currencyL. FILTER(LANG(?currencyL) = "en") }
+    OPTIONAL { ?c p:P37 ?ls. ?ls ps:P37 ?lang. FILTER NOT EXISTS { ?ls pq:P582 [] } MINUS { ?ls wikibase:rank wikibase:DeprecatedRank }
+      ?lang rdfs:label ?languageL. FILTER(LANG(?languageL) = "en") }
+    OPTIONAL { ?c p:P38 ?cs. ?cs ps:P38 ?cur. FILTER NOT EXISTS { ?cs pq:P582 [] } FILTER NOT EXISTS { ?cur wdt:P576 [] }
+      MINUS { ?cs wikibase:rank wikibase:DeprecatedRank } ?cur rdfs:label ?currencyL. FILTER(LANG(?currencyL) = "en") }
     OPTIONAL { ?c wdt:P421 ?z. ?z rdfs:label ?tzL. FILTER(LANG(?tzL) = "en") }
     OPTIONAL { ?c wdt:P1082 ?pop } OPTIONAL { ?c wdt:P2046 ?ar } OPTIONAL { ?c wdt:P41 ?fl }
     OPTIONAL { ?c wdt:P625 ?co } OPTIONAL { ?c wdt:P474 ?cc }
   } GROUP BY ?label`);
   const v = (k) => r?.[k]?.value || undefined;
+  const sorted = (k) => v(k)?.split(', ').sort((a, b) => a.localeCompare(b)).join(', ');
   const [lon, lat] = v('coord')?.match(/-?[\d.]+/g) ?? [];
+  const [capLon, capLat] = v('capCoord')?.match(/-?[\d.]+/g) ?? [];
   return {
-    label: v('label'), official: v('official'), capital: v('capital'), continent: v('continent'),
-    languages: v('language'), currency: v('currency'), timezones: v('tz'), calling: v('calling'),
+    label: v('label'), official: v('official')?.split(', ').sort((a, b) => b.length - a.length)[0], capital: v('capital'), continent: v('continent'),
+    languages: sorted('language'), currency: sorted('currency'), timezones: sorted('tz'), calling: v('calling'),
     population: v('population') && Number(v('population')), area: v('area') && Number(v('area')),
-    flag: v('flag')?.replace(/^http:/, 'https:'), lat, lon,
+    flag: v('flag')?.replace(/^http:/, 'https:'), lat, lon, capLat, capLon,
   };
+}
+
+// Bordering places that are in the rotation, as { code, name }.
+async function getNeighbours(qid) {
+  const members = JSON.parse(await readFile(COUNTRIES_FILE, 'utf8'));
+  const byQid = new Map(members.map((m) => [m.qid, m]));
+  try {
+    const rows = await sparql(`SELECT DISTINCT ?n WHERE { wd:${qid} wdt:P47 ?n }`);
+    return [...new Set(rows.map((r) => r.n.value.split('/').pop()))].map((q) => byQid.get(q)).filter(Boolean)
+      .map((m) => ({ code: m.code, name: m.name })).sort((a, b) => a.name.localeCompare(b.name));
+  } catch (err) {
+    console.warn('Neighbours failed:', err.message);
+    return undefined;
+  }
+}
+
+// The next two days of hourly weather at the capital from MET Norway (free, CC BY 4.0; it asks for a User-Agent
+// naming the site). The page picks the current hour, so it stays right between builds and offline.
+async function getWeather(lat, lon) {
+  if (lat === undefined) return undefined;
+  try {
+    const f = await getJSON(`https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=${(+lat).toFixed(2)}&lon=${(+lon).toFixed(2)}`, 2);
+    const hours = f.properties.timeseries.filter((t) => t.data.next_1_hours).slice(0, 48)
+      .map((t) => [t.time.slice(0, 13), Math.round(t.data.instant.details.air_temperature), t.data.next_1_hours.summary.symbol_code]);
+    return hours.length ? { source: 'MET Norway', hours } : undefined;
+  } catch (err) {
+    console.warn('Weather failed:', err.message);
+    return undefined;
+  }
 }
 
 async function getSummary(title) {
@@ -344,19 +399,7 @@ async function build(date) {
     qid: c.qid,
     name,
     status: c.status,
-    officialName: c.official ?? c.label,
-    flag: { svg: c.flag, alt: `Flag of ${name}` },
-    facts: {
-      Capital: c.capital,
-      Continent: c.continent,
-      Population: c.population?.toLocaleString('en-US'),
-      Area: c.area ? `${Math.round(c.area).toLocaleString('en-US')} km²` : undefined,
-      Languages: c.languages,
-      Currency: c.currency,
-      'Time zones': c.timezones,
-      'Calling code': c.calling,
-    },
-    map: c.lat ? `https://www.openstreetmap.org/?mlat=${c.lat}&mlon=${c.lon}#map=5/${c.lat}/${c.lon}` : undefined,
+    ...(await describe(c, previous)),
     summary: await getSummary(c.title),
     history: await getHistory(c.history),
     news,
@@ -364,6 +407,71 @@ async function build(date) {
   await writeFile(file, JSON.stringify(data, null, 2) + '\n');
   const count = (l) => (l ? `${l.items.length} (${l.label})` : 'n/a');
   console.log(`Wrote ${isoDate(date)}.json: ${data.name}; local ${count(news.local)}, international ${count(news.international)}, Google ${count(news.google)}`);
+}
+
+// Everything about the place itself (not the news), shared by the daily build and the backfill.
+async function describe(c, previous) {
+  const name = c.name;
+  return {
+    officialName: c.official ?? c.label,
+    code: c.code,
+    flag: { svg: c.flag, alt: `Flag of ${name}` },
+    facts: {
+      Capital: c.capital,
+      Continent: c.continent,
+      Population: c.population?.toLocaleString('en-US'),
+      Area: c.area ? `${Math.round(c.area).toLocaleString('en-US')} km²` : undefined,
+      Languages: c.languages,
+      Currency: CURRENCY[c.code] ?? c.currency,
+      'Time zones': c.timezones,
+      'Calling code': c.calling,
+    },
+    map: c.lat ? `https://www.openstreetmap.org/?mlat=${c.lat}&mlon=${c.lon}#map=5/${c.lat}/${c.lon}` : undefined,
+    center: c.lat ? [+c.lat, +c.lon] : undefined,
+    neighbours: (await getNeighbours(c.qid)) ?? previous?.neighbours,
+    capital: c.capital ? { name: c.capital.split(', ')[0], lat: c.capLat && +c.capLat, lon: c.capLon && +c.capLon, tz: capitalZone(c.code) } : undefined,
+    hello: greeting(c.code),
+    weather: previous === 'backfill' ? undefined : (await getWeather(c.capLat ?? c.lat, c.capLon ?? c.lon)) ?? previous?.weather,
+  };
+}
+
+// Brings earlier days up to the current format (facts, map, neighbours, capital, greeting), keeping their news.
+async function backfill() {
+  const members = JSON.parse(await readFile(COUNTRIES_FILE, 'utf8'));
+  for (const f of (await readdir(DATA_DIR)).filter((x) => /^\d{4}-\d\d-\d\d\.json$/.test(x)).sort()) {
+    const file = new URL(f, DATA_DIR), d = await readExisting(file), m = members.find((x) => x.qid === d?.qid);
+    // Today and tomorrow are rewritten by the next scheduled build anyway.
+    if (!d || !m || d.capital || f >= `${isoDate(new Date())}.json`) continue;
+    const place = await describe({ ...m, ...(await getDetails(m.qid)) }, 'backfill');
+    const { summary, history, news, ...rest } = d;
+    await writeFile(file, JSON.stringify({ ...rest, ...place, weather: undefined, summary, history, news }, null, 2) + '\n');
+    console.log('Backfilled', f, d.name);
+  }
+}
+
+// data/index.json: every day so far, newest first, for the archive and the passport.
+async function writeIndex() {
+  const files = (await readdir(DATA_DIR)).filter((f) => /^\d{4}-\d\d-\d\d\.json$/.test(f)).sort().reverse();
+  const days = [];
+  for (const f of files) {
+    const d = await readExisting(new URL(f, DATA_DIR));
+    if (d) days.push({ date: d.date, qid: d.qid, name: d.name, code: d.code ?? codeOf(d.qid) });
+  }
+  await writeFile(new URL('index.json', DATA_DIR), JSON.stringify(days) + '\n');
+  console.log(`Wrote index.json: ${days.length} days`);
+}
+let codes;
+const codeOf = (qid) => (codes ??= new Map(JSON.parse(readFileSync(COUNTRIES_FILE, 'utf8')).map((m) => [m.qid, m.code]))).get(qid);
+
+if (process.argv.includes('--backfill')) {
+  await backfill();
+  await writeIndex();
+  process.exit(0);
+}
+
+if (process.argv.includes('--index-only')) {
+  await writeIndex();
+  process.exit(0);
 }
 
 if (process.argv.includes('--refresh-countries')) {
@@ -376,3 +484,4 @@ const now = new Date();
 await build(now);
 // From 22:00 UTC, also prepare tomorrow so the page is ready the moment midnight passes.
 if (now.getUTCHours() >= 22) await build(new Date(now.getTime() + 86400000));
+await writeIndex();

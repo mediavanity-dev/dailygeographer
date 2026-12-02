@@ -4,7 +4,7 @@
   "qid": "Q79",
   "name": "Egypt",
   "status": "UN member state",
-  "officialName": "Egypt",
+  "officialName": "Arab Republic of Egypt",
   "flag": {
     "svg": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag%20of%20Egypt.svg",
     "alt": "Flag of Egypt"
@@ -16,10 +16,44 @@
     "Area": "1,010,408 km²",
     "Languages": "Arabic",
     "Currency": "Egyptian pound",
-    "Time zones": "UTC+03:00, Africa/Cairo, UTC+02:00",
+    "Time zones": "Africa/Cairo, UTC+02:00, UTC+03:00",
     "Calling code": "+20"
   },
   "map": "https://www.openstreetmap.org/?mlat=27.0&mlon=29.0#map=5/27.0/29.0",
+  "code": "EG",
+  "center": [
+    27,
+    29
+  ],
+  "neighbours": [
+    {
+      "code": "IL",
+      "name": "Israel"
+    },
+    {
+      "code": "LY",
+      "name": "Libya"
+    },
+    {
+      "code": "PS",
+      "name": "Palestine"
+    },
+    {
+      "code": "SD",
+      "name": "Sudan"
+    }
+  ],
+  "capital": {
+    "name": "Cairo",
+    "lat": 30.044444444,
+    "lon": 31.235833333,
+    "tz": "Africa/Cairo"
+  },
+  "hello": {
+    "text": "مرحبا",
+    "say": "Marhaban",
+    "lang": "Arabic"
+  },
   "summary": {
     "extract": "Egypt, officially the Arab Republic of Egypt, is a country spanning the northeast corner of Africa and southwest corner of Asia via the Sinai Peninsula. It is bordered by the Mediterranean Sea to the north, Palestine and Israel to the northeast, the Red Sea to the east, Sudan and the Sahara to the south, and Libya to the west. The Gulf of Aqaba in the northeast separates Egypt from Jordan and Saudi Arabia. Cairo is the capital, largest city, and leading cultural centre, while Alexandria is the second-largest city and an important hub of industry and tourism. With over 107 million inhabitants, Egypt is the most populous country in the Arab world, third-most populous country in Africa, and 15th-most populated in the world.",
     "url": "https://en.wikipedia.org/wiki/Egypt"

@@ -14,12 +14,46 @@
     "Continent": "Asia",
     "Population": "7,281,800",
     "Area": "199,951 km²",
-    "Languages": "Kyrgyz",
+    "Languages": "Kyrgyz, Russian",
     "Currency": "Kyrgyz som",
     "Time zones": "UTC+06:00",
     "Calling code": "+996"
   },
   "map": "https://www.openstreetmap.org/?mlat=41.0&mlon=75.0#map=5/41.0/75.0",
+  "code": "KG",
+  "center": [
+    41,
+    75
+  ],
+  "neighbours": [
+    {
+      "code": "CN",
+      "name": "China"
+    },
+    {
+      "code": "KZ",
+      "name": "Kazakhstan"
+    },
+    {
+      "code": "TJ",
+      "name": "Tajikistan"
+    },
+    {
+      "code": "UZ",
+      "name": "Uzbekistan"
+    }
+  ],
+  "capital": {
+    "name": "Bishkek",
+    "lat": 42.866666666,
+    "lon": 74.566666666,
+    "tz": "Asia/Bishkek"
+  },
+  "hello": {
+    "text": "Саламатсызбы",
+    "say": "Salamatsyzby",
+    "lang": "Kyrgyz"
+  },
   "summary": {
     "extract": "Kyrgyzstan, officially the Kyrgyz Republic, formerly known as Kirghizia, is a landlocked country located in Central Asia, lying in the Tian Shan and Pamir mountain ranges. It is bordered by Kazakhstan to the north, Uzbekistan to the west, Tajikistan to the south, and China to the east and southeast. The capital and largest city is Bishkek which lies on the northern border with Kazakhstan. Ethnic Kyrgyz make up the majority of the 7.5 million people, followed by significant minorities of Uzbeks and Russians.",
     "url": "https://en.wikipedia.org/wiki/Kyrgyzstan"

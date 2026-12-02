@@ -14,12 +14,24 @@
     "Continent": "Oceania",
     "Population": "13,650",
     "Area": "21 km²",
-    "Languages": "Nauruan, English",
+    "Languages": "English, Nauruan",
     "Currency": "Australian dollar",
-    "Time zones": "UTC+12:00, Pacific/Nauru",
+    "Time zones": "Pacific/Nauru, UTC+12:00",
     "Calling code": "+674"
   },
   "map": "https://www.openstreetmap.org/?mlat=-0.5275&mlon=166.935#map=5/-0.5275/166.935",
+  "code": "NR",
+  "center": [
+    -0.5275,
+    166.935
+  ],
+  "neighbours": [],
+  "capital": {
+    "name": "Yaren District",
+    "lat": -0.5477,
+    "lon": 166.920867,
+    "tz": "Pacific/Nauru"
+  },
   "summary": {
     "extract": "Nauru, also known by its native name Naoero and officially as the Republic of Naoero, is an island country in Oceania, in the South Pacific Ocean. It lies within the Micronesia region; its nearest neighbour, about 300 kilometres (190 mi) to the east, is Banaba, part of Kiribati. Yaren is its de facto capital.",
     "url": "https://en.wikipedia.org/wiki/Nauru"

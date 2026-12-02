@@ -14,12 +14,45 @@
     "Continent": "Europe",
     "Population": "2,066,880",
     "Area": "20,271 km²",
-    "Languages": "Slovene",
+    "Languages": "Hungarian, Italian, Slovene",
     "Currency": "euro",
     "Time zones": "UTC+01:00",
     "Calling code": "+386"
   },
   "map": "https://www.openstreetmap.org/?mlat=46.0&mlon=15.0#map=5/46.0/15.0",
+  "code": "SI",
+  "center": [
+    46,
+    15
+  ],
+  "neighbours": [
+    {
+      "code": "AT",
+      "name": "Austria"
+    },
+    {
+      "code": "HR",
+      "name": "Croatia"
+    },
+    {
+      "code": "HU",
+      "name": "Hungary"
+    },
+    {
+      "code": "IT",
+      "name": "Italy"
+    }
+  ],
+  "capital": {
+    "name": "Ljubljana",
+    "lat": 46.051388888,
+    "lon": 14.506111111,
+    "tz": "Europe/Ljubljana"
+  },
+  "hello": {
+    "text": "Zdravo",
+    "lang": "Slovene"
+  },
   "summary": {
     "extract": "Slovenia, officially the Republic of Slovenia, is a country in Central Europe. It borders Italy to its west, Austria to its north, Hungary to its northeast, and Croatia to its south and southeast; its southwestern boundary consists of a 46.6-kilometre (29.0 mi) coastline on the Adriatic Sea. The country is mostly mountainous and forested, covering 20,271 square kilometres (7,827 sq mi). Its population is approximately 2.1 million people. Slovene is the official language. Slovenia has a predominantly temperate continental climate, with the exception of the Slovene Littoral and the Julian Alps. Ljubljana, the capital and largest city, is geographically situated near the centre of the country. Other urban centers include Maribor, Ptuj, Kranj, Celje, Koper, Novo Mesto, Velenje, Nova Gorica, Sežana, Murska Sobota, and Jesenice.",
     "url": "https://en.wikipedia.org/wiki/Slovenia"

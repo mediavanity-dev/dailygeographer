@@ -20,6 +20,36 @@
     "Calling code": "+855"
   },
   "map": "https://www.openstreetmap.org/?mlat=12.5&mlon=105.0#map=5/12.5/105.0",
+  "code": "KH",
+  "center": [
+    12.5,
+    105
+  ],
+  "neighbours": [
+    {
+      "code": "LA",
+      "name": "Laos"
+    },
+    {
+      "code": "TH",
+      "name": "Thailand"
+    },
+    {
+      "code": "VN",
+      "name": "Vietnam"
+    }
+  ],
+  "capital": {
+    "name": "Phnom Penh",
+    "lat": 11.569583333,
+    "lon": 104.921027777,
+    "tz": "Asia/Phnom_Penh"
+  },
+  "hello": {
+    "text": "សួស្តី",
+    "say": "Suostei",
+    "lang": "Khmer"
+  },
   "summary": {
     "extract": "Cambodia, officially the Kingdom of Cambodia, is a country in Mainland Southeast Asia. It is bordered by Thailand to the northwest, Laos to the north, and Vietnam to the east, and has a coastline along the Gulf of Thailand in the southwest. Cambodia spans an area of about 181,035 km2 (69,898 sq mi), dominated by a low-lying plain and the confluence of the Mekong river and Tonlé Sap, Southeast Asia's largest lake. It is dominated by a tropical climate. Cambodia has a population of about 17 million people, the majority of whom are ethnically Khmer. A majority of its population adhere to Buddhism, with Islam and Christianity having a minor presence. Its capital and most populous city is Phnom Penh, followed by Siem Reap and Battambang.",
     "url": "https://en.wikipedia.org/wiki/Cambodia"

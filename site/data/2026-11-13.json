@@ -10,16 +10,38 @@
     "alt": "Flag of Norway"
   },
   "facts": {
-    "Capital": "Oslo",
     "Continent": "Europe",
     "Population": "5,627,400",
     "Area": "385,207 km²",
-    "Languages": "Nynorsk, Norwegian, Bokmål, Sámi",
+    "Languages": "Bokmål, Norwegian, Nynorsk, Sámi",
     "Currency": "Norwegian krone",
     "Time zones": "UTC+01:00",
     "Calling code": "+47"
   },
   "map": "https://www.openstreetmap.org/?mlat=59.933333333&mlon=10.683333333#map=5/59.933333333/10.683333333",
+  "code": "NO",
+  "center": [
+    59.933333333,
+    10.683333333
+  ],
+  "neighbours": [
+    {
+      "code": "FI",
+      "name": "Finland"
+    },
+    {
+      "code": "RU",
+      "name": "Russia"
+    },
+    {
+      "code": "SE",
+      "name": "Sweden"
+    }
+  ],
+  "hello": {
+    "text": "Hei",
+    "lang": "Norwegian"
+  },
   "summary": {
     "extract": "Norway, officially the Kingdom of Norway, is a Nordic country comprising the western and northernmost parts of the Scandinavian Peninsula in Northern Europe, the remote Arctic island Jan Mayen and the archipelago of Svalbard. Bouvet Island, located in the Subantarctic, is a dependency, and not a part of the Kingdom; Norway also claims the Antarctic territories of Peter I Island and Queen Maud Land. Norway has a population of approximately 5.6 million, and a total area of 385,207 square kilometres (148,729 sq mi). Its capital and largest city is Oslo. The country shares a long eastern border with Sweden, and is bordered by Finland and Russia to the northeast. Norway has an extensive coastline facing the Skagerrak strait, the North Sea, the Norwegian Sea, and the Barents Sea.",
     "url": "https://en.wikipedia.org/wiki/Norway"

@@ -13,13 +13,58 @@
     "Capital": "Bamako",
     "Continent": "Africa",
     "Population": "22,395,489",
-    "Area": "1,240,192 km²",
-    "Languages": "Senufo, Soninke, Kassonke, Hassaniya Arabic, Bozo, Maninka, Minyanka, Bambara, Fula, Songhay, Dogon, Tamasheq, Bobo",
+    "Area": "1,241,231 km²",
+    "Languages": "Bambara, Bobo, Bozo, Dogon, Fula, Hassaniya Arabic, Kassonke, Maninka, Minyanka, Senufo, Songhay, Soninke, Tamasheq",
     "Currency": "West African CFA franc",
-    "Time zones": "UTC+00:00, Africa/Bamako",
+    "Time zones": "Africa/Bamako, UTC+00:00",
     "Calling code": "+223"
   },
   "map": "https://www.openstreetmap.org/?mlat=17.0&mlon=-4.0#map=5/17.0/-4.0",
+  "code": "ML",
+  "center": [
+    17,
+    -4
+  ],
+  "neighbours": [
+    {
+      "code": "DZ",
+      "name": "Algeria"
+    },
+    {
+      "code": "BF",
+      "name": "Burkina Faso"
+    },
+    {
+      "code": "GN",
+      "name": "Guinea"
+    },
+    {
+      "code": "CI",
+      "name": "Ivory Coast"
+    },
+    {
+      "code": "MR",
+      "name": "Mauritania"
+    },
+    {
+      "code": "NE",
+      "name": "Niger"
+    },
+    {
+      "code": "SN",
+      "name": "Senegal"
+    }
+  ],
+  "capital": {
+    "name": "Bamako",
+    "lat": 12.645833333,
+    "lon": -7.992222222,
+    "tz": "Africa/Bamako"
+  },
+  "hello": {
+    "text": "I ni ce",
+    "lang": "Bambara"
+  },
   "summary": {
     "extract": "Mali, officially the Republic of Mali, is a landlocked country in West Africa. It is the eighth-largest country in Africa and the 23rd largest country in the world, with an area of 1,240,192 square kilometres (478,841 sq mi). It is bordered to the north by Algeria, to the east by Niger, to the northwest by Mauritania, to the south by Burkina Faso and Ivory Coast, and to the west by Guinea and Senegal. The population is about 25.20 million, 47.19% of which are estimated to be under age 15 in 2024. Its capital and largest city is Bamako. French was the official language until 2022, when its official status was revoked to working language.",
     "url": "https://en.wikipedia.org/wiki/Mali"

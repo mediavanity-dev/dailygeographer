@@ -20,6 +20,27 @@
     "Calling code": "+1876"
   },
   "map": "https://www.openstreetmap.org/?mlat=18.18&mlon=-77.4#map=5/18.18/-77.4",
+  "code": "JM",
+  "center": [
+    18.18,
+    -77.4
+  ],
+  "neighbours": [
+    {
+      "code": "GB",
+      "name": "United Kingdom"
+    }
+  ],
+  "capital": {
+    "name": "Kingston",
+    "lat": 17.971388888,
+    "lon": -76.793055555,
+    "tz": "America/Jamaica"
+  },
+  "hello": {
+    "text": "Wah gwaan",
+    "lang": "Jamaican Patois"
+  },
   "summary": {
     "extract": "Jamaica is an island country in the Caribbean, covering 10,991 square kilometres (4,244 sq mi). It is the third-largest island in the Greater Antilles and the Caribbean, after Cuba and Hispaniola. Jamaica lies about 145 km (78 nmi) south of Cuba, 191 km (103 nmi) west of Hispaniola, and 215 km (116 nmi) southeast of the Cayman Islands. With 2.8 million people, Jamaica is the third-most populous Anglophone country in the Americas and the fourth-most populous country in the Caribbean. Kingston is the capital and largest city.",
     "url": "https://en.wikipedia.org/wiki/Jamaica"

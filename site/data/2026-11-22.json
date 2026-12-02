@@ -16,10 +16,43 @@
     "Area": "581,737 km²",
     "Languages": "English",
     "Currency": "Botswana pula",
-    "Time zones": "Central Africa Time, Africa/Gaborone, UTC+02:00",
+    "Time zones": "Africa/Gaborone, Central Africa Time, UTC+02:00",
     "Calling code": "+267"
   },
   "map": "https://www.openstreetmap.org/?mlat=-22.2&mlon=23.7#map=5/-22.2/23.7",
+  "code": "BW",
+  "center": [
+    -22.2,
+    23.7
+  ],
+  "neighbours": [
+    {
+      "code": "NA",
+      "name": "Namibia"
+    },
+    {
+      "code": "ZA",
+      "name": "South Africa"
+    },
+    {
+      "code": "ZM",
+      "name": "Zambia"
+    },
+    {
+      "code": "ZW",
+      "name": "Zimbabwe"
+    }
+  ],
+  "capital": {
+    "name": "Gaborone",
+    "lat": -24.656944444,
+    "lon": 25.908611111,
+    "tz": "Africa/Gaborone"
+  },
+  "hello": {
+    "text": "Dumela",
+    "lang": "Setswana"
+  },
   "summary": {
     "extract": "Botswana, officially the Republic of Botswana, is a landlocked country in Southern Africa. Botswana is topographically flat, with approximately 70% of its territory being a part of the Kalahari Desert. It is bordered by South Africa to the south and southeast, Namibia to the west and north, Zambia to the north, and Zimbabwe to the northeast. Its total area is 581,730 square kilometres (224,610 sq mi). Gaborone, in the South-East District, is the country's capital and largest city.",
     "url": "https://en.wikipedia.org/wiki/Botswana"

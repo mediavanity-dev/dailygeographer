@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<!-- analytics: website only; scripts/build-www.mjs removes this block from the iPhone app -->
 <!-- Google Analytics (visitor stats for the dashboard at mediavanity-dev.github.io/dashboard) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-FGFP95J3W9"></script>
 <script>
@@ -10,158 +11,34 @@
   gtag("js", new Date());
   gtag("config", "G-FGFP95J3W9");
 </script>
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- /analytics -->
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f6f4ef" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#141412" media="(prefers-color-scheme: dark)">
 <title>The Daily Geographer</title>
-<meta name="description" content="A different country or territory every day: today's news, flag and essential facts.">
-<style>
-  :root {
-    --bg: #f6f4ef; --card: #ffffff; --text: #1c1b19; --muted: #6b675f; --line: #e3dfd6; --accent: #1f5f8b;
-  }
-  @media (prefers-color-scheme: dark) {
-    :root { --bg: #141412; --card: #1e1d1b; --text: #ece9e2; --muted: #a29d93; --line: #33312d; --accent: #7fb6dc; }
-  }
-  * { box-sizing: border-box; }
-  body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; }
-  main { max-width: 760px; margin: 0 auto; padding: 16px; }
-  header.site { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding: 4px 0 16px; border-bottom: 1px solid var(--line); }
-  .brand { font: 700 1.05rem/1.2 Georgia, serif; letter-spacing: .02em; }
-  .masthead { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 10px; }
-  .tagline { color: var(--muted); font: italic .85rem/1.2 Georgia, serif; }
-  .date { color: var(--muted); font-size: .85rem; }
-  .hero { display: flex; gap: 16px; align-items: center; padding: 20px 0; }
-  .hero img { width: 96px; height: auto; border-radius: 4px; border: 1px solid var(--line); flex: none; }
-  h1 { font: 700 clamp(1.8rem, 7vw, 2.6rem)/1.1 Georgia, serif; margin: 0; }
-  .official { color: var(--muted); margin: 4px 0 0; font-size: .95rem; }
-  section { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 16px; margin-bottom: 16px; }
-  h2 { font-size: .8rem; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); margin: 0 0 4px; }
-  .note { color: var(--muted); font-size: .85rem; margin: 0 0 8px; }
-  ol.news { list-style: none; margin: 0; padding: 0; }
-  ol.news li { padding: 12px 0; border-top: 1px solid var(--line); }
-  ol.news li:first-child { border-top: 0; }
-  ol.news a { color: var(--text); text-decoration: none; font-weight: 600; }
-  ol.news a:hover { color: var(--accent); text-decoration: underline; }
-  .meta { color: var(--muted); font-size: .8rem; margin-top: 2px; }
-  dl { display: grid; grid-template-columns: max-content 1fr; gap: 8px 16px; margin: 8px 0 0; }
-  dt { color: var(--muted); }
-  dd { margin: 0; overflow-wrap: anywhere; }
-  a { color: var(--accent); }
-  footer { color: var(--muted); font-size: .8rem; padding: 8px 0 32px; }
-  .status { padding: 48px 0; text-align: center; color: var(--muted); }
-  .feeds { display: grid; gap: 8px 24px; }
-  .google { margin-top: 16px; padding-top: 12px; border-top: 1px solid var(--line); }
-  .google h3 { margin-top: 0; }
-  h3 { font-size: .95rem; margin: 12px 0 0; }
-  section.panel { padding: 0; }
-  .panel summary { cursor: pointer; list-style: none; display: flex; align-items: center; justify-content: space-between; gap: 12px;
-    padding: 16px; border-radius: 12px; }
-  .panel summary::-webkit-details-marker { display: none; }
-  .panel summary:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
-  .panel summary h2 { margin: 0; }
-  .panel summary::after { content: ""; flex: none; width: .5em; height: .5em; border: solid var(--muted); border-width: 0 2px 2px 0;
-    transform: translateY(-25%) rotate(45deg); transition: transform .15s; }
-  .panel details[open] > summary::after { transform: translateY(25%) rotate(-135deg); }
-  .panel .body { padding: 0 16px 16px; }
-  .panel .body > :first-child { margin-top: 0; }
-  .history p { margin: 12px 0 0; }
-  @media (min-width: 720px) { .feeds.two { grid-template-columns: 1fr 1fr; } }
-  .standing { display: inline-block; margin: 4px 0 4px; padding: 3px 10px; border: 1px solid var(--line); border-radius: 999px;
-    color: var(--muted); font-size: .8rem; line-height: 1.4; }
-  @media (min-width: 640px) { .hero img { width: 140px; } }
-</style>
+<meta name="description" content="A different country or territory every day: guess it from clues, see where it is and what time it is there, its facts, history and today's news.">
+<meta property="og:title" content="The Daily Geographer">
+<meta property="og:description" content="A new country or territory every day.">
+<meta property="og:url" content="https://dailygeographer.com/">
+<link rel="stylesheet" href="css/app.css">
 </head>
 <body>
-<main>
-  <header class="site"><div class="masthead"><span class="brand">The Daily Geographer</span><span class="tagline">A new country or territory every day</span></div><span class="date" id="date"></span></header>
-  <div id="app"><p class="status">Loading…</p></div>
-  <footer>
-    A new country or territory every day at 00:00 UTC, from the
-    <a href="https://www.iso.org/iso-3166-country-codes.html">ISO 3166-1</a> list plus Kosovo, leaving out places with no permanent population. Facts and flag from <a href="https://www.wikidata.org">Wikidata</a> (CC0);
-    summary from <a href="https://en.wikipedia.org">Wikipedia</a> (CC BY-SA); headlines via
-    <a href="https://www.gdeltproject.org">GDELT</a>, linking to their publishers.
-  </footer>
-</main>
-<script>
-const app = document.getElementById('app');
-const el = (tag, props = {}, ...kids) => {
-  const n = Object.assign(document.createElement(tag), props);
-  n.append(...kids.filter((k) => k != null));
-  return n;
-};
-const utcDate = (offsetDays = 0) => new Date(Date.now() + offsetDays * 86400000).toISOString().slice(0, 10);
-// GDELT dates look like 20261031T120000Z
-const newsDate = (s) => s ? new Date(s.replace(/^(\d{4})(\d\d)(\d\d)T(\d\d)(\d\d)(\d\d)Z$/, '$1-$2-$3T$4:$5:$6Z'))
-  .toLocaleString(undefined, { month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' }) : '';
-
-async function load() {
-  for (const day of [utcDate(0), utcDate(-1)]) {
-    try {
-      const res = await fetch(`data/${day}.json`, { cache: 'no-cache' });
-      if (res.ok) return res.json();
-    } catch {}
-  }
-  throw new Error('No data');
-}
-
-function render(d) {
-  document.title = `${d.name} · The Daily Geographer`;
-  document.getElementById('date').textContent =
-    new Date(d.date + 'T00:00:00Z').toLocaleDateString(undefined, { timeZone: 'UTC', weekday: 'long', month: 'long', day: 'numeric' });
-
-  // Older data files hold a single list.
-  const lists = d.news.items ? { local: d.news } : d.news;
-  // Every section is a collapsible panel; only "At a glance" starts open.
-  const panel = (title, open, ...kids) => el('section', { className: 'panel' },
-    el('details', { open }, el('summary', {}, el('h2', { textContent: title })), el('div', { className: 'body' }, ...kids)));
-
-  // Each list names its own source; the note at the top of the pane applies to all of them.
-  const feed = (heading, via, list, missing) => el('div', {},
-    el('h3', { textContent: heading }),
-    el('p', { className: 'note', textContent: list?.items.length ? `Via ${via} · ${list.label}` : missing }),
-    list?.items.length ? el('ol', { className: 'news' }, ...list.items.map((n) => el('li', {},
-      el('a', { href: n.url, textContent: n.title, target: '_blank', rel: 'noopener' }),
-      el('div', { className: 'meta', textContent: [n.source, newsDate(n.date), n.lang !== 'English' ? n.lang : null].filter(Boolean).join(' · ') })))) : null);
-  const news = panel(`News from ${d.name}`, false,
-    el('p', { className: 'note', textContent: 'Collected automatically. Local outlets can include state-run media.' }),
-    // Show GDELT's local list only when it has headlines or Google News has no list to stand in for it,
-    // so the page never shows two "Local outlets" sections with one of them empty.
-    ...[[
-      lists.local?.items.length || !lists.google
-        ? feed('Local outlets', 'GDELT', lists.local, lists.local === null ? `GDELT doesn't track outlets based in ${d.name}.` : 'No recent headlines found via GDELT.') : null,
-      lists.international !== undefined ? feed('International coverage', 'GDELT', lists.international, 'No recent headlines found via GDELT.') : null,
-    ].filter(Boolean)].map((kids) => el('div', { className: kids.length > 1 ? 'feeds two' : 'feeds' }, ...kids)),
-    lists.google ? el('div', { className: 'google' },
-      el('p', { className: 'note', textContent: "Google's algorithm picks and ranks the headlines below, which adds its own bias." }),
-      feed('Local outlets, ranked by Google News', 'Google News', lists.google, 'No recent headlines found via Google News.')) : null);
-
-  const facts = panel('At a glance', true,
-    el('dl', {}, ...Object.entries(d.facts).filter(([, v]) => v).flatMap(([k, v]) => [el('dt', { textContent: k }), el('dd', { textContent: v })])),
-    d.map ? el('p', {}, el('a', { href: d.map, textContent: 'View on map', target: '_blank', rel: 'noopener' })) : null);
-
-  const about = d.summary?.extract || d.status ? panel('About', false,
-    d.status ? el('span', { className: 'standing', textContent: d.status, title: 'Political status' }) : null,
-    d.summary?.extract ? el('p', { textContent: d.summary.extract }) : null,
-    d.summary?.url ? el('a', { href: d.summary.url, textContent: 'Read more on Wikipedia', target: '_blank', rel: 'noopener' }) : null) : null;
-
-  // History is Wikipedia's own overview (an article lead, or the opening of a History section), shown as written.
-  const history = d.history ? panel('History', false, el('div', { className: 'history' },
-    ...d.history.paragraphs.map((p) => el('p', { textContent: p })),
-    el('p', { className: 'note' }, 'From ', el('a', { href: d.history.url, textContent: d.history.title, target: '_blank', rel: 'noopener' }),
-      ' on Wikipedia, written collaboratively under its neutral-point-of-view policy.'))) : null;
-
-  app.replaceChildren(
-    el('div', { className: 'hero' },
-      d.flag.svg || d.flag.png ? el('img', { src: d.flag.svg || d.flag.png, alt: d.flag.alt }) : null,
-      el('div', {}, el('h1', { textContent: d.name }), d.officialName !== d.name ? el('p', { className: 'official', textContent: d.officialName }) : null)),
-    facts, about, news, history);
-}
-
-load().then(render).catch(() => {
-  app.replaceChildren(el('p', { className: 'status', textContent: "Today's page isn't ready yet. Please check back shortly." }));
-});
-
-// Reload just after the next UTC midnight so open tabs switch to the new country.
-const msToMidnight = 86400000 - (Date.now() % 86400000) + 60000;
-setTimeout(() => location.reload(), msToMidnight);
-</script>
+<div id="app">
+  <header class="site">
+    <a class="masthead" href="#/"><span class="brand">The Daily Geographer</span><span class="tagline">A new country or territory every day</span></a>
+    <span class="date" id="date"></span>
+  </header>
+  <main id="view"><p class="status">Loading…</p></main>
+  <nav class="tabs" aria-label="Sections">
+    <a href="#/" data-tab="today"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.8 3 2.8 15 0 18M12 3c-2.8 3-2.8 15 0 18"/></svg><span>Today</span></a>
+    <a href="#/passport" data-tab="passport"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><circle cx="12" cy="10" r="3.2"/><path d="M9 16h6"/></svg><span>Passport</span></a>
+    <a href="#/past" data-tab="past"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></svg><span>Past days</span></a>
+    <a href="#/about" data-tab="about"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg><span>About</span></a>
+  </nav>
+</div>
+<div id="toast" role="status" aria-live="polite"></div>
+<noscript><p style="padding:16px">The Daily Geographer needs JavaScript.</p></noscript>
+<script type="module" src="js/boot.js"></script>
 </body>
 </html>

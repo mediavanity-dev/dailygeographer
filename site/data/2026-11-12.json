@@ -20,6 +20,35 @@
     "Calling code": "+45"
   },
   "map": "https://www.openstreetmap.org/?mlat=56.0&mlon=10.0#map=5/56.0/10.0",
+  "code": "DK",
+  "center": [
+    56,
+    10
+  ],
+  "neighbours": [
+    {
+      "code": "DE",
+      "name": "Germany"
+    },
+    {
+      "code": "NO",
+      "name": "Norway"
+    },
+    {
+      "code": "SE",
+      "name": "Sweden"
+    }
+  ],
+  "capital": {
+    "name": "Copenhagen",
+    "lat": 55.676111111,
+    "lon": 12.568888888,
+    "tz": "Europe/Copenhagen"
+  },
+  "hello": {
+    "text": "Hej",
+    "lang": "Danish"
+  },
   "summary": {
     "extract": "Denmark is a Nordic country in Northern Europe. It is the metropole and most populous constituent of the Kingdom of Denmark, also known as the Danish Realm, a constitutionally unitary state that includes the autonomous territories of the Faroe Islands and Greenland in the north Atlantic Ocean. Metropolitan Denmark, also called \"continental Denmark\" or \"Denmark proper\", consists of the northern Jutland peninsula and an archipelago of 406 islands. It is the southernmost of the Scandinavian countries, lying southwest of Sweden, south of Norway, and north of Germany, with which it shares a short border. Metropolitan Denmark is situated between the North Sea to the west and the Baltic Sea to the east.",
     "url": "https://en.wikipedia.org/wiki/Denmark"

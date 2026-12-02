@@ -20,6 +20,22 @@
     "Calling code": "+689"
   },
   "map": "https://www.openstreetmap.org/?mlat=-17.7&mlon=-149.4#map=5/-17.7/-149.4",
+  "code": "PF",
+  "center": [
+    -17.7,
+    -149.4
+  ],
+  "neighbours": [],
+  "capital": {
+    "name": "Papeete",
+    "lat": -17.539722222,
+    "lon": -149.568888888,
+    "tz": "Pacific/Tahiti"
+  },
+  "hello": {
+    "text": "Ia ora na",
+    "lang": "Tahitian"
+  },
   "summary": {
     "extract": "French Polynesia is an overseas collectivity of France and its sole overseas country; it is classified as a non-self-governing territory by the United Nations. It comprises 121 geographically dispersed islands and atolls stretching over more than 2,000 kilometres (1,200 mi) in the South Pacific Ocean. French Polynesia is associated with the European Union as an overseas country and territory (OCT). The total land area of French Polynesia is 3,521 square kilometres (1,359 sq mi), with a population of 282,596 as of September 2025 of which at least 205,000 live in the Society Islands and the remaining population lives in the rest of the archipelago.",
     "url": "https://en.wikipedia.org/wiki/French_Polynesia"

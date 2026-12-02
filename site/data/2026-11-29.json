@@ -20,6 +20,67 @@
     "Calling code": "+243"
   },
   "map": "https://www.openstreetmap.org/?mlat=-2.88&mlon=23.656111111#map=5/-2.88/23.656111111",
+  "code": "CD",
+  "center": [
+    -2.88,
+    23.656111111
+  ],
+  "neighbours": [
+    {
+      "code": "AO",
+      "name": "Angola"
+    },
+    {
+      "code": "BI",
+      "name": "Burundi"
+    },
+    {
+      "code": "CM",
+      "name": "Cameroon"
+    },
+    {
+      "code": "CF",
+      "name": "Central African Republic"
+    },
+    {
+      "code": "CG",
+      "name": "Republic of the Congo"
+    },
+    {
+      "code": "RW",
+      "name": "Rwanda"
+    },
+    {
+      "code": "SS",
+      "name": "South Sudan"
+    },
+    {
+      "code": "SD",
+      "name": "Sudan"
+    },
+    {
+      "code": "TZ",
+      "name": "Tanzania"
+    },
+    {
+      "code": "UG",
+      "name": "Uganda"
+    },
+    {
+      "code": "ZM",
+      "name": "Zambia"
+    }
+  ],
+  "capital": {
+    "name": "Kinshasa",
+    "lat": -4.321944444,
+    "lon": 15.311944444,
+    "tz": "Africa/Kinshasa"
+  },
+  "hello": {
+    "text": "Mbote",
+    "lang": "Lingala"
+  },
   "summary": {
     "extract": "The Democratic Republic of the Congo (DRC), also known as the DR Congo, Congo-Kinshasa, or simply the Congo, and formerly named Zaire, is a country in Central Africa. By land area, it is the second-largest country in Africa and the eleventh-largest in the world. With a population of about 116 million people, the Democratic Republic of the Congo is the fourth-most populous country in Africa and the most populous Francophone country in the world. French is the official and most widely spoken language. There are over 200 indigenous languages, of which Lingala is the most widely spoken. The capital, largest city, and economic center is Kinshasa. The DRC is bordered by the Republic of the Congo, the Cabinda exclave of Angola, and the South Atlantic Ocean to the west; the Central African Republic and South Sudan to the north; Uganda, Rwanda, Burundi, and Tanzania to the east; and Zambia and Angola to the south. Centered on the Congo Basin, most of the DRC's terrain is covered by dense rainforests and is crossed by many rivers. The east and southeast are mountainous.",
     "url": "https://en.wikipedia.org/wiki/Democratic_Republic_of_the_Congo"

@@ -16,10 +16,26 @@
     "Area": "193 km²",
     "Languages": "Dutch, Papiamento",
     "Currency": "Aruban florin",
-    "Time zones": "Atlantic Time Zone, America/Aruba, UTC−04:00",
+    "Time zones": "America/Aruba, Atlantic Time Zone, UTC−04:00",
     "Calling code": "+297"
   },
   "map": "https://www.openstreetmap.org/?mlat=12.515&mlon=-69.975#map=5/12.515/-69.975",
+  "code": "AW",
+  "center": [
+    12.515,
+    -69.975
+  ],
+  "neighbours": [],
+  "capital": {
+    "name": "Oranjestad",
+    "lat": 12.518611111,
+    "lon": -70.035833333,
+    "tz": "America/Aruba"
+  },
+  "hello": {
+    "text": "Bon dia",
+    "lang": "Papiamento"
+  },
   "summary": {
     "extract": "Aruba, officially the Country of Aruba, is an island constituent country within the Kingdom of the Netherlands, in the southern Caribbean Sea 29 kilometres (18 mi) north of the Venezuelan peninsula of Paraguaná and 80 kilometres (50 mi) north-west of Curaçao. In 1986, Aruba became a constituent country within the Kingdom of the Netherlands and acquired the official name.",
     "url": "https://en.wikipedia.org/wiki/Aruba"

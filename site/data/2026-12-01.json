@@ -16,10 +16,59 @@
     "Area": "783,562 km²",
     "Languages": "Turkish",
     "Currency": "Turkish lira",
-    "Time zones": "UTC+03:00, Europe/Istanbul, Asia/Istanbul",
+    "Time zones": "Asia/Istanbul, Europe/Istanbul, UTC+03:00",
     "Calling code": "+90"
   },
   "map": "https://www.openstreetmap.org/?mlat=39.0&mlon=36.0#map=5/39.0/36.0",
+  "code": "TR",
+  "center": [
+    39,
+    36
+  ],
+  "neighbours": [
+    {
+      "code": "AM",
+      "name": "Armenia"
+    },
+    {
+      "code": "AZ",
+      "name": "Azerbaijan"
+    },
+    {
+      "code": "BG",
+      "name": "Bulgaria"
+    },
+    {
+      "code": "GE",
+      "name": "Georgia"
+    },
+    {
+      "code": "GR",
+      "name": "Greece"
+    },
+    {
+      "code": "IR",
+      "name": "Iran"
+    },
+    {
+      "code": "IQ",
+      "name": "Iraq"
+    },
+    {
+      "code": "SY",
+      "name": "Syria"
+    }
+  ],
+  "capital": {
+    "name": "Ankara",
+    "lat": 39.93576,
+    "lon": 32.83869,
+    "tz": "Europe/Istanbul"
+  },
+  "hello": {
+    "text": "Merhaba",
+    "lang": "Turkish"
+  },
   "summary": {
     "extract": "Turkey, officially the Republic of Türkiye, is a country mainly located in Anatolia in West Asia, with a smaller part called East Thrace in Southeast Europe. It borders the Black Sea to the north; Georgia, Armenia, Azerbaijan, and Iran to the east; Iraq, Syria, and the Mediterranean Sea to the south; and the Aegean Sea, Greece, and Bulgaria to the west. Turkey is home to over 86 million people; most are ethnic Turks, while Kurds are the largest ethnic minority. Officially a secular state, Turkey has a Muslim-majority population. Ankara is Turkey's capital and second-largest city. Istanbul is its largest city and economic center. Other major cities include İzmir, Bursa, and Antalya.",
     "url": "https://en.wikipedia.org/wiki/Turkey"

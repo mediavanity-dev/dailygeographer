@@ -15,11 +15,27 @@
     "Population": "1,821",
     "Area": "260 km²",
     "Languages": "English, Niuean",
-    "Currency": "Niue dollar, New Zealand dollar",
-    "Time zones": "UTC−11:00, Pacific/Niue",
+    "Currency": "New Zealand dollar, Niue dollar",
+    "Time zones": "Pacific/Niue, UTC−11:00",
     "Calling code": "+683"
   },
   "map": "https://www.openstreetmap.org/?mlat=-19.05&mlon=-169.916666666#map=5/-19.05/-169.916666666",
+  "code": "NU",
+  "center": [
+    -19.05,
+    -169.916666666
+  ],
+  "neighbours": [],
+  "capital": {
+    "name": "Alofi",
+    "lat": -19.056,
+    "lon": -169.921,
+    "tz": "Pacific/Niue"
+  },
+  "hello": {
+    "text": "Fakaalofa lahi atu",
+    "lang": "Niuean"
+  },
   "summary": {
     "extract": "Niue is a self-governing island country in the South Pacific Ocean, in Polynesia, part of Oceania. Like the neighbouring Cook Islands, it is in free association with New Zealand. Its population is predominantly Polynesian. As one of the world's largest coral islands, Niue is nicknamed \"The Rock\", which comes from the traditional name \"Rock of Polynesia\".",
     "url": "https://en.wikipedia.org/wiki/Niue"

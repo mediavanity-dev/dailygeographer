@@ -15,11 +15,41 @@
     "Population": "32,833,031",
     "Area": "238,535 km²",
     "Languages": "English",
-    "Currency": "Ghana cedi",
+    "Currency": "Ghana cedi, Ghana Pesewa",
     "Time zones": "Africa/Accra, UTC+00:00",
     "Calling code": "+233"
   },
   "map": "https://www.openstreetmap.org/?mlat=7.9465&mlon=-1.0232#map=5/7.9465/-1.0232",
+  "code": "GH",
+  "center": [
+    7.9465,
+    -1.0232
+  ],
+  "neighbours": [
+    {
+      "code": "BF",
+      "name": "Burkina Faso"
+    },
+    {
+      "code": "CI",
+      "name": "Ivory Coast"
+    },
+    {
+      "code": "TG",
+      "name": "Togo"
+    }
+  ],
+  "capital": {
+    "name": "Accra",
+    "lat": 5.55602,
+    "lon": -0.1969,
+    "tz": "Africa/Accra"
+  },
+  "hello": {
+    "text": "Akwaaba",
+    "lang": "Twi",
+    "note": "welcome"
+  },
   "summary": {
     "extract": "Ghana, officially the Republic of Ghana, is a country in West Africa. It is situated with the Gulf of Guinea and the Atlantic Ocean to the south, and shares borders with Ivory Coast to the west, Burkina Faso to the north, and Togo to the east. Ghana covers an area of 239,567 km2 (92,497 sq mi), spanning various ecologies, from coastal savannas to tropical rainforests. With over 35 million inhabitants, Ghana is the thirteenth-most populous country in Africa, and the second-most populous country in West Africa. The capital and most populous city is Accra.",
     "url": "https://en.wikipedia.org/wiki/Ghana"

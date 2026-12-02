@@ -14,12 +14,49 @@
     "Continent": "Africa",
     "Population": "902,348",
     "Area": "2,034 km²",
-    "Languages": "Arabic, French, Comorian",
+    "Languages": "Arabic, Comorian, French",
     "Currency": "Comorian franc",
     "Time zones": "Indian/Comoro, UTC+03:00",
     "Calling code": "+269"
   },
   "map": "https://www.openstreetmap.org/?mlat=-12.3&mlon=43.7#map=5/-12.3/43.7",
+  "code": "KM",
+  "center": [
+    -12.3,
+    43.7
+  ],
+  "neighbours": [
+    {
+      "code": "FR",
+      "name": "France"
+    },
+    {
+      "code": "MG",
+      "name": "Madagascar"
+    },
+    {
+      "code": "MZ",
+      "name": "Mozambique"
+    },
+    {
+      "code": "SC",
+      "name": "Seychelles"
+    },
+    {
+      "code": "TZ",
+      "name": "Tanzania"
+    }
+  ],
+  "capital": {
+    "name": "Moroni",
+    "lat": -11.703611111,
+    "lon": 43.253611111,
+    "tz": "Indian/Comoro"
+  },
+  "hello": {
+    "text": "Bonjour",
+    "lang": "French"
+  },
   "summary": {
     "extract": "The Comoros, officially the Union of the Comoros, is an archipelagic country made up of three islands in Southeast Africa, located at the northern end of the Mozambique Channel in the Indian Ocean. Its capital and largest city is Moroni. The predominant religion of the population—and the official state religion—is Islam. Comoros proclaimed its independence from France on 6 July 1975. The country has three official languages: Comorian, French and Arabic. The Comoros is the only country of the Arab League which is entirely in the Southern Hemisphere. It is also a member state of the African Union, the Organisation internationale de la Francophonie, the Organisation of Islamic Cooperation, and the Indian Ocean Commission.",
     "url": "https://en.wikipedia.org/wiki/Comoros"

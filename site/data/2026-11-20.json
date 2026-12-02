@@ -20,6 +20,43 @@
     "Calling code": "+40"
   },
   "map": "https://www.openstreetmap.org/?mlat=46.0&mlon=25.0#map=5/46.0/25.0",
+  "code": "RO",
+  "center": [
+    46,
+    25
+  ],
+  "neighbours": [
+    {
+      "code": "BG",
+      "name": "Bulgaria"
+    },
+    {
+      "code": "HU",
+      "name": "Hungary"
+    },
+    {
+      "code": "MD",
+      "name": "Moldova"
+    },
+    {
+      "code": "RS",
+      "name": "Serbia"
+    },
+    {
+      "code": "UA",
+      "name": "Ukraine"
+    }
+  ],
+  "capital": {
+    "name": "Bucharest",
+    "lat": 44.413361111,
+    "lon": 26.097777777,
+    "tz": "Europe/Bucharest"
+  },
+  "hello": {
+    "text": "Bună",
+    "lang": "Romanian"
+  },
   "summary": {
     "extract": "Romania is a country in Central and Southeastern Europe. It lies on the lower course of the Danube, north of the Balkan Peninsula, and on the northwestern shore of the Black Sea. It borders Ukraine to the north and east, Hungary to the west, Serbia to the southwest, Bulgaria to the south, Moldova to the east, and the Black Sea to the southeast. It is the twelfth-largest country in Europe by area, covering 238,397 km2 (92,046 mi2), and the sixth-most populous member state of the European Union, with 19 million inhabitants. The capital, largest city and economic centre is Bucharest. Other major cities include Cluj-Napoca, Iași, Constanța, Timișoara, Brașov and Craiova.",
     "url": "https://en.wikipedia.org/wiki/Romania"

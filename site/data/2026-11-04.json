@@ -11,15 +11,40 @@
   },
   "facts": {
     "Capital": "South Tarawa",
-    "Continent": "Oceania, Insular Oceania",
+    "Continent": "Insular Oceania, Oceania",
     "Population": "134,518",
     "Area": "811 km²",
     "Languages": "English, Gilbertese",
     "Currency": "Australian dollar, Kiribati dollar",
-    "Time zones": "UTC+12:00, UTC+13:00, UTC+14:00, Pacific/Kiritimati, Pacific/Tarawa, Pacific/Kanton",
+    "Time zones": "Pacific/Kanton, Pacific/Kiritimati, Pacific/Tarawa, UTC+12:00, UTC+13:00, UTC+14:00",
     "Calling code": "+686"
   },
   "map": "https://www.openstreetmap.org/?mlat=1.466666666&mlon=173.033333333#map=5/1.466666666/173.033333333",
+  "code": "KI",
+  "center": [
+    1.466666666,
+    173.033333333
+  ],
+  "neighbours": [
+    {
+      "code": "FR",
+      "name": "France"
+    },
+    {
+      "code": "US",
+      "name": "United States"
+    }
+  ],
+  "capital": {
+    "name": "South Tarawa",
+    "lat": 1.333333333,
+    "lon": 172.966666666,
+    "tz": "Pacific/Tarawa"
+  },
+  "hello": {
+    "text": "Mauri",
+    "lang": "Gilbertese"
+  },
   "summary": {
     "extract": "Kiribati, officially the Republic of Kiribati, is an archipelagic country spanning the Micronesia and Polynesia sub-regions of Oceania in the central Pacific Ocean. The state comprises 32 atolls and other islands and one remote raised coral island, Banaba. Its total land area is 811 km2 (313 sq mi) dispersed over 3,441,810 km2 (1,328,890 sq mi) of ocean. The spread of the country's islands, from Banaba in the west to Kiritimati in the east, straddles the equator and the 180th meridian. The International Date Line goes around Kiribati and swings far to the east, almost reaching 150°W. This brings Kiribati's easternmost islands, the southern Line Islands south of Hawaii, into the same day as the Gilbert Islands and places them in the most advanced time zone on Earth: UTC+14.",
     "url": "https://en.wikipedia.org/wiki/Kiribati"

@@ -14,12 +14,49 @@
     "Continent": "Europe",
     "Population": "9,104,063",
     "Area": "41,291 km²",
-    "Languages": "German, Italian, French, Romansh",
+    "Languages": "French, German, Italian, Romansh",
     "Currency": "Swiss franc",
     "Time zones": "UTC+01:00",
     "Calling code": "+41"
   },
   "map": "https://www.openstreetmap.org/?mlat=46.798562&mlon=8.231973#map=5/46.798562/8.231973",
+  "code": "CH",
+  "center": [
+    46.798562,
+    8.231973
+  ],
+  "neighbours": [
+    {
+      "code": "AT",
+      "name": "Austria"
+    },
+    {
+      "code": "FR",
+      "name": "France"
+    },
+    {
+      "code": "DE",
+      "name": "Germany"
+    },
+    {
+      "code": "IT",
+      "name": "Italy"
+    },
+    {
+      "code": "LI",
+      "name": "Liechtenstein"
+    }
+  ],
+  "capital": {
+    "name": "Bern",
+    "lat": 46.94798,
+    "lon": 7.44743,
+    "tz": "Europe/Zurich"
+  },
+  "hello": {
+    "text": "Grüezi",
+    "lang": "Swiss German"
+  },
   "summary": {
     "extract": "Switzerland, officially the Swiss Confederation, is a landlocked country located at the intersection of Central, Western, and Southern Europe. It is bordered by Germany to the north, France to the west, Austria and Liechtenstein to the east, and Italy to the south. Switzerland is geographically divided among the Swiss Alps, the Swiss Plateau, and the Jura Mountains; the Alps cover most of the country's territory, whereas the majority of its 9 million people are concentrated on the plateau, which hosts many of the largest cities and economic centres, including Zurich, Geneva, Basel, Bern, Lausanne, Winterthur, and Lucerne.",
     "url": "https://en.wikipedia.org/wiki/Switzerland"

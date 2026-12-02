@@ -4,7 +4,7 @@
   "qid": "Q1049",
   "name": "Sudan",
   "status": "UN member state",
-  "officialName": "Sudan",
+  "officialName": "Republic of the Sudan",
   "flag": {
     "svg": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag%20of%20Sudan.svg",
     "alt": "Flag of Sudan"
@@ -13,13 +13,71 @@
     "Capital": "Khartoum",
     "Continent": "Africa",
     "Population": "40,533,330",
-    "Area": "1,886,068 km²",
-    "Languages": "English, Arabic",
+    "Area": "1,878,000 km²",
+    "Languages": "Arabic, English",
     "Currency": "Sudanese pound",
     "Time zones": "UTC+02:00",
     "Calling code": "+249"
   },
   "map": "https://www.openstreetmap.org/?mlat=15.0&mlon=32.0#map=5/15.0/32.0",
+  "code": "SD",
+  "center": [
+    15,
+    32
+  ],
+  "neighbours": [
+    {
+      "code": "CF",
+      "name": "Central African Republic"
+    },
+    {
+      "code": "TD",
+      "name": "Chad"
+    },
+    {
+      "code": "CD",
+      "name": "Democratic Republic of the Congo"
+    },
+    {
+      "code": "EG",
+      "name": "Egypt"
+    },
+    {
+      "code": "ER",
+      "name": "Eritrea"
+    },
+    {
+      "code": "ET",
+      "name": "Ethiopia"
+    },
+    {
+      "code": "KE",
+      "name": "Kenya"
+    },
+    {
+      "code": "LY",
+      "name": "Libya"
+    },
+    {
+      "code": "SS",
+      "name": "South Sudan"
+    },
+    {
+      "code": "UG",
+      "name": "Uganda"
+    }
+  ],
+  "capital": {
+    "name": "Khartoum",
+    "lat": 15.60308,
+    "lon": 32.52654,
+    "tz": "Africa/Khartoum"
+  },
+  "hello": {
+    "text": "مرحبا",
+    "say": "Marhaban",
+    "lang": "Arabic"
+  },
   "summary": {
     "extract": "Sudan, officially the Republic of the Sudan, is a country in Northeast Africa. It borders the Central African Republic to the southwest, Chad to the west, Libya to the northwest, Egypt to the north, the Red Sea to the east, Eritrea and Ethiopia to the southeast, and South Sudan to the south. Sudan has a population of 51.8 million people as of 2025 and occupies 1,886,068 square kilometres, making it Africa's third-largest country by area. Sudan's capital and most populous city is Khartoum.",
     "url": "https://en.wikipedia.org/wiki/Sudan"
