@@ -1,0 +1,164 @@
+{
+  "date": "2026-12-02",
+  "updated": "2026-12-02T15:13:38.550Z",
+  "qid": "Q954",
+  "name": "Zimbabwe",
+  "status": "UN member state",
+  "officialName": "Zimbabwe, Rhodesia",
+  "flag": {
+    "svg": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag%20of%20Zimbabwe.svg",
+    "alt": "Flag of Zimbabwe"
+  },
+  "facts": {
+    "Capital": "Harare",
+    "Continent": "Africa",
+    "Population": "15,178,979",
+    "Area": "390,757 km²",
+    "Languages": "Sesotho, Ndau, Venda, Tsonga, Khoisan, Kalanga, Northern Ndebele, Nambya, Zimbabwe Sign Language, Barwe, Chewa, Tonga, Tswana, Shona, English, Xhosa",
+    "Currency": "yen, Zimbabwean dollar, rand, Indian rupee, United States dollar, euro, pound sterling, Australian dollar, Zimbabwe ZiG, renminbi",
+    "Time zones": "Africa/Harare, UTC+02:00",
+    "Calling code": "+263"
+  },
+  "map": "https://www.openstreetmap.org/?mlat=-19.0&mlon=30.0#map=5/-19.0/30.0",
+  "summary": {
+    "extract": "Zimbabwe, officially the Republic of Zimbabwe, is a landlocked country in Southeast Africa, between the Zambezi and Limpopo River, bordered by South Africa to the south, Botswana to the southwest, Zambia to the north, and Mozambique to the east. The capital and largest city is Harare, and the second largest is Bulawayo.",
+    "url": "https://en.wikipedia.org/wiki/Zimbabwe"
+  },
+  "history": {
+    "title": "History of Zimbabwe",
+    "paragraphs": [
+      "Until roughly 2,000 years ago, what would become Zimbabwe was populated by ancestors of the San people. Bantu inhabitants of the region arrived and developed ceramic production in the area. A series of trading empires emerged, including the Kingdom of Mapungubwe and Kingdom of Zimbabwe. In the 1880s, the British South Africa Company began its activities in the region, leading to the colonial era in Southern Rhodesia.",
+      "In 1965, the colonial government declared itself independent as Rhodesia, but largely failed to secure international recognition and faced sustained internal opposition in the Rhodesian Bush War.",
+      "After fifteen years of war, following the Lancaster House Agreement of 1979 there was a transition to internationally recognised majority rule in 1980. The United Kingdom, which had never recognised Rhodesian independence, briefly imposed direct rule in order to grant independence on 18 April that year as the new country of Zimbabwe. In the 2000s Zimbabwe's economy began to deteriorate due to various factors, including the imposition of economic sanctions by Western countries led by the United Kingdom and widespread corruption in government. Economic instability caused many Zimbabweans to emigrate. Prior to its recognized independence as Zimbabwe in 1980, the nation had been known by several names: Rhodesia, Southern Rhodesia, and Zimbabwe Rhodesia."
+    ],
+    "url": "https://en.wikipedia.org/wiki/History_of_Zimbabwe"
+  },
+  "news": {
+    "local": {
+      "label": "No recent headlines found",
+      "items": []
+    },
+    "international": {
+      "label": "Last 7 days",
+      "items": [
+        {
+          "title": "South African Police Open Inquest after Hippo Kills Russian Tourist",
+          "url": "https://english.aawsat.com/varieties/5348017-south-african-police-open-inquest-after-hippo-kills-russian-tourist",
+          "source": "english.aawsat.com",
+          "date": "20261202T063000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Fourteen months to go: Clear rules, quiet evidence,  By Tutu Oyerinde & Posi Olatubosun",
+          "url": "https://www.premiumtimesng.com/opinion/929437-fourteen-months-to-go-clear-rules-quiet-evidence-by-tutu-oyerinde-posi-olatubosun.html",
+          "source": "premiumtimesng.com",
+          "date": "20261202T063000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Acknowledging the shared birthday of Travis Boon - a day to celebrate hirsute cult heroes",
+          "url": "https://www.theroar.com.au/2026/01/22/acknowledging-the-shared-birthday-of-travis-boon-a-day-to-celebrate-hirsute-cult-heroes/?comment_id=10588923",
+          "source": "theroar.com.au",
+          "date": "20261202T053000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Inflation, growth and Central Bank independence",
+          "url": "https://www.ft.lk/columns/Inflation-growth-and-Central-Bank-independence/4-800873",
+          "source": "ft.lk",
+          "date": "20261202T040000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Bedross Der Matossian Publishes a Landmark Volume on the Denial of Genocides in the Digital Age • MassisPost",
+          "url": "https://massispost.com/2026/12/bedross-der-matossian-publishes-a-landmark-volume-on-the-denial-of-genocides-in-the-digital-age/",
+          "source": "massispost.com",
+          "date": "20261201T223000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Tharisa ramps up capital spending to $550m on tight PGM supply outlook",
+          "url": "http://www.miningmx.com/news/2026-11-30-tharisa-ramps-up-investment-on-tight-pgm-supply-outlook/",
+          "source": "miningmx.com",
+          "date": "20261201T213000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Are we cheapening what it means to play for Australia: Allan Border slams selectors for  strange selections",
+          "url": "https://ianslive.in/are-we-cheapening-what-it-means-to-play-for-australia-allan-border-slams-selectors-for-strange-selections--20261201090333",
+          "source": "ianslive.in",
+          "date": "20261201T043000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Wikileaks resonates in Mugabe gulag - Antony Loewenstein",
+          "url": "https://antonyloewenstein.com/wikileaks-resonates-in-mugabes-gulag/",
+          "source": "antonyloewenstein.com",
+          "date": "20261201T023000Z",
+          "lang": "English"
+        }
+      ]
+    },
+    "google": {
+      "label": "Top stories, ZW:en edition",
+      "items": [
+        {
+          "title": "Zimbabwe AI Strategy Doesn't Mention Existing Health Records",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMUVzY2NKek1yS3dleFlrNERxVUpNZUFVeWc3SVNjRVVwUm9IZ3B1ZFRiUi0zMkI2LWtjeVFDRWNWZm94OEpsR3VHWkpJMXJPWkZHU0x0WkZHMUl1TXlrZ1k0S1ptQUJiRVVWcnlCclRnWDZlUzFBbWRkeUhEbDlFV09ib201dE16dFpnYi1FX1BKNmtsZnlIemxVUXBYYV9sX2Vac1h1dFdpZmNZ?oc=5",
+          "source": "ictworks.org",
+          "date": "2026-12-01T05:54:12.000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Zimbabwe records decline in new HIV infections, deaths",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBWUFJhT2VXd1ctNlg1WWhfdVdIOFpfck5aU2c2YWpUWnVOazlUQkVEeTNnMThpN09CbndTWXlPYmxYcGtwWnV6U00tUklqUDJCUUJsQnlrUU9wTV84dEJ2NGJLZDJCMFF6RER6NFB2OXF5d1hxOGVKRm4zUFY?oc=5",
+          "source": "english.news.cn",
+          "date": "2026-12-01T17:54:30.000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Mobile laboratories in marginalised schools to enhance STEM access",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPc0U1TXo2ZnVFaTVqQUJsZ2dsX2haeFRXQjk1clVLLUtRZDVlZ2FyeGRxSUdXU190dkZXREpESUZRUDlFby0xSWhaS2RtVmppeTI5X2xpbFZJUXc0OXVCNnMxTkY2cXNmV3FBeVMyZzFvUFEwWEFzUEo2VnY4bjVZSm4zU3dsTlZFU1JNQlhJZHpXbEJ1RmFVZG1QMA?oc=5",
+          "source": "newzimbabwe.com",
+          "date": "2026-12-02T05:05:58.000Z",
+          "lang": "English"
+        },
+        {
+          "title": "UK, Zimbabwe explore support for women’s economic empowerment",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQjR6YVIyeUFQZm41ZVNRajdram5PdWgxZ1ZEM1lsbkhfdXNMRjNIaXo2eGhSRHNqblVwWnpWOEtyYV93aHBzQUtXYWZoU21zS2JnMVFHMGJJQzloVkN4aGppUmx4dVdWUURrU3BxNVBLZm5sTDJ3VkNNSlZmUjF5eHhld2I1SGliYmxTNzBsTQ?oc=5",
+          "source": "zbcnews.co.zw",
+          "date": "2026-12-01T18:38:17.000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Matabeleland South strengthens grassroots response to drug abuse",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcWVHT3NfZEJ6dWxVTmdyR3FKbkE0dEdYMzFvLTVsUmNEZkZScVZFb2hzMV9ITi1WcmtWT2ZseWtYRnpIczRCM1htOEQxQUowLUVuUFVDTENnRGJ4RTZNWXJlUG1XWTVPZDRUMHJMZUdTUlR2VGJEck96by0wbXdPNnVCVk9PRFMtbmQtNUlkdnRYSXNUSEE?oc=5",
+          "source": "zbcnews.co.zw",
+          "date": "2026-12-01T14:34:07.000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Zimbabwe Police Raid Drug Factory in Harare and Arrest Two",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB6R25PVkt0dHJ2blREcExqR2JKSVBlcFpob2N5dERFZlJ4U1Z4ajJJUnVER1VlRjE2TEtrYVFNVjVpekpPdE1ldGNjOXJvLUt3YUFTcVlfalBXUmNPU1FJQTFVbV9GVms?oc=5",
+          "source": "cwibc.co.id",
+          "date": "2026-12-02T11:34:15.000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Prospect Lithium hailed for driving green energy innovation in Zimbabwe",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNX1Q3Umo5LVlsblQxUEx0MzQ1TmgtVlR6U3BEU09FSDhkR3Zwc21jbFRSYklHYUtwb2xHeGtWR01QWlBWbGNRZ29ydTBsRDEzaUo4a3Y3bUkxbzhqU0lwU3JaaURJRnNmdllCeHRkN2dzU2Z6c3hnbHdUWkEtUC01WlMtV1N5YTVJRGwxNWdsenQ1SmkzLXNRcGN4ZlEtaWtHZnc?oc=5",
+          "source": "newzimbabwe.com",
+          "date": "2026-11-29T05:19:57.000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Turning plastic pollution into economic opportunity",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOeGpMSU5yRG5zYkVWeHU0NEJzRXpVdVI5bVBPUjlMTEFCQWZnYWYwel9pcy02VThBbEJWZGVXVjlzQk5WNnMzVllMbnZoZWswV2hJcnNBN0FTX3NYNUt6QWtQZENrV2FHWk9KMG5EWTIwcTdtdHZuVlRObm9acmxNcndoeUdyLUYySXY0b2RBVzlyXzhFZnRfM2d4VzY?oc=5",
+          "source": "bizcommunity.com",
+          "date": "2026-12-02T14:00:01.000Z",
+          "lang": "English"
+        }
+      ]
+    }
+  }
+}
