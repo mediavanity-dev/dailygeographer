@@ -1,0 +1,17 @@
+PURPOSE AND AUDIENCE
+The Daily Geographer features one country or territory each day (243 in all, from the ISO 3166-1 list plus Kosovo). It is for anyone curious about the world: students, travellers, quiz lovers. The same daily page is on the website https://dailygeographer.com; the app adds an offline passport, an in-app browser for links, sharing and an optional tip.
+
+HOW TO USE IT (no account, login or sample files needed)
+1. On launch, today's place is ready: tap "Guess it" to see clues one at a time (type a country; a wrong guess shows the next clue), or tap "Show me" to go straight to the page. "Just show me" also leaves the guess at any point.
+2. The page shows "Right now there" (local time, sunrise and sunset, weather, a greeting), a map with neighbours, facts, an introduction, news headlines and history. Headlines and "Read more on Wikipedia" open in an in-app Safari view.
+3. Tabs at the bottom: Today, Passport (places met), Past days (earlier places), About (settings and the tip).
+4. The in-app purchase is a consumable tip, "Buy me a cup of coffee" ($2.99), on the About tab (also linked at the bottom of each day). It unlocks nothing; the app thanks the user.
+
+EXTERNAL SERVICES
+The app reads each day's page as a JSON file from the developer's own website, dailygeographer.com (GitHub Pages), and flag images from Wikimedia Commons. Those files are built daily from Wikidata, Wikipedia, MET Norway (weather), GDELT and Google News (headlines, which link to their publishers). No account, analytics, ads, tracking or AI. The passport and settings stay on the device. The only Apple service used is In-App Purchase for the tip.
+
+REGIONAL DIFFERENCES
+None. The app works the same everywhere; temperatures follow the device's region (°C or °F, changeable in About).
+
+REGULATED INDUSTRY / THIRD-PARTY MATERIAL
+Not applicable. Text comes from Wikipedia (CC BY-SA) and Wikidata (CC0), credited in the app; maps are Natural Earth (public domain); weather is MET Norway (CC BY 4.0). News items are headlines with links to the original publishers, labelled with their source.

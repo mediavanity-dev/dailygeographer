@@ -281,7 +281,7 @@ function showAbout() {
         ' (CC BY-SA); headlines via ', ext('https://www.gdeltproject.org', 'GDELT'), ' and Google News, linking to their publishers; weather from ', ext('https://www.met.no/en', 'MET Norway'),
         ' (CC BY 4.0); maps from ', ext('https://www.naturalearthdata.com', 'Natural Earth'), ' (public domain). Greetings were chosen by hand.'),
       el('p', { textContent: DG ? 'No ads, no accounts, no tracking. Your passport and settings stay on this phone.' : 'Your passport and settings stay in this browser.' })),
-    el('p', { className: 'note small' }, ext(SITE, 'dailygeographer.com'), DG?.version ? ` · Version ${DG.version}` : '')));
+    el('p', { className: 'note small' }, ext(SITE, 'dailygeographer.com'), ' · ', ext(`${SITE}support.html`, 'Support'), ' · ', ext(`${SITE}privacy.html`, 'Privacy'), DG?.version ? ` · Version ${DG.version}` : '')));
 }
 
 // ---------- routing ----------

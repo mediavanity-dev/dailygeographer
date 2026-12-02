@@ -1,0 +1,1 @@
+country,flags,world map,atlas,quiz,guess,capitals,travel,trivia,culture,news,passport,learn,places
