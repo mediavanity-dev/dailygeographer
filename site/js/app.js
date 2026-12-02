@@ -167,7 +167,7 @@ function page(d, index, isToday) {
         d.officialName && d.officialName !== d.name ? el('p', { className: 'official', textContent: d.officialName }) : null,
         d.status ? el('span', { className: 'standing', textContent: d.status, title: 'Political status' }) : null,
         m ? el('p', { className: 'stamped', textContent: m.clues ? `In your passport · guessed with ${m.clues} ${m.clues === 1 ? 'clue' : 'clues'}` : 'In your passport' }) : null)),
-    rightNow(d), mapCard(d, index), facts, aboutP, newsPanel(d, isToday), history,
+    rightNow(d), d.code ? mapCard(d, index) : null, facts, aboutP, newsPanel(d, isToday), history,
     el('div', { className: 'row center' }, el('button', { type: 'button', className: 'btn', onclick: () => share(`${isToday ? "Today's place" : `${dateWords(d.date, { month: 'long', day: 'numeric' })}'s place`} on The Daily Geographer: ${d.name}`, link) }, 'Share this place')),
     DG?.shop ? coffeeLine() : null);
 }
@@ -192,6 +192,7 @@ async function showDay(d, isToday) {
   async function play() {
     const g = await game(d, (n, root) => {
       meet(d, n);
+      if (!root) { view.replaceChildren(page(d, index, isToday)); scrollTo(0, 0); return; }
       root.append(el('div', { className: 'row' },
         n ? el('button', { type: 'button', className: 'btn', onclick: () => share(`I found ${isToday ? "today's place" : `the place for ${dateWords(d.date, { month: 'long', day: 'numeric' })}`} on The Daily Geographer with ${n} of 6 clues.`, `${SITE}#/day/${d.date}`) }, 'Share') : null,
         el('button', { type: 'button', className: 'btn primary', onclick: () => { view.replaceChildren(page(d, index, isToday)); scrollTo(0, 0); } }, `See ${d.name}`)));

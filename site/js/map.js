@@ -100,4 +100,4 @@ export async function passportMap(met) {
 }
 
 // 🇿🇼 from "ZW".
-export const flagEmoji = (code) => String.fromCodePoint(...[...code.toUpperCase()].map((c) => 0x1f1a5 + c.charCodeAt(0)));
+export const flagEmoji = (code) => (/^[A-Za-z]{2}$/.test(code ?? '') ? String.fromCodePoint(...[...code.toUpperCase()].map((c) => 0x1f1a5 + c.charCodeAt(0))) : '🌐');

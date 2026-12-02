@@ -56,7 +56,8 @@ export async function clues(day) {
   ];
 }
 
-// The game itself. done(cluesUsed) is called with 1–6 when found, 0 when the reader stops or runs out.
+// The game itself. done(cluesUsed, resultNode) is called with 1–6 when found, 0 when the clues run out, and
+// (0, null) when the reader chooses to see the page instead.
 export async function game(day, done) {
   const all = await places();
   const list = await clues(day);
@@ -109,7 +110,8 @@ export async function game(day, done) {
     if (first) pick(first);
   });
   more.addEventListener('click', () => { state.clue = Math.min(CLUES, state.clue + 1); keep(); paint(); });
-  stop.addEventListener('click', () => finish(0));
+  // Stopping goes straight to the page (done is called with no result screen).
+  stop.addEventListener('click', () => { save((x) => { x.play = null; }); done(0, null); });
   paint();
   return root;
 }

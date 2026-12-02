@@ -81,7 +81,8 @@ const wrongName = JSON.parse(readFileSync(join(root, 'site', 'places.json'), 'ut
   if (others.length) {
     assert.match(await page.textContent('.days'), /Not met yet/, 'unmet past days stay hidden');
     await page.click('.days li:nth-child(2) a');
-    await page.click('button:has-text("Show me")');
+    await page.click('button:has-text("Guess it")');
+    await page.click('button:has-text("Just show me")');
     await page.waitForSelector('.day .kicker');
   }
   await page.click('[data-tab=about]');
