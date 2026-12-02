@@ -86,7 +86,8 @@ export async function game(day, done) {
   }
   function pick(p) {
     input.value = ''; sugg.replaceChildren();
-    if (p.code === day.code) { finish(state.clue); return; }
+    // Older day files have no code; their name matches the list's.
+    if (day.code ? p.code === day.code : p.name === day.name) { finish(state.clue); return; }
     if (!state.wrong.includes(p.code)) state.wrong.push(p.code);
     if (state.clue >= CLUES) { finish(0, true); return; }
     state.clue++; keep(); paint();
