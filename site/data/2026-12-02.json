@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated": "2026-12-02T15:13:38.550Z",
+  "updated": "2026-12-02T17:58:00.849Z",
   "qid": "Q954",
   "name": "Zimbabwe",
   "status": "UN member state",
@@ -14,8 +14,8 @@
     "Continent": "Africa",
     "Population": "15,178,979",
     "Area": "390,757 km²",
-    "Languages": "Sesotho, Ndau, Venda, Tsonga, Khoisan, Kalanga, Northern Ndebele, Nambya, Zimbabwe Sign Language, Barwe, Chewa, Tonga, Tswana, Shona, English, Xhosa",
-    "Currency": "yen, Zimbabwean dollar, rand, Indian rupee, United States dollar, euro, pound sterling, Australian dollar, Zimbabwe ZiG, renminbi",
+    "Languages": "Chewa, Shona, Tsonga, Sesotho, Tonga, Tswana, Northern Ndebele, Nambya, Zimbabwe Sign Language, Barwe, English, Xhosa, Ndau, Venda, Khoisan, Kalanga",
+    "Currency": "euro, Australian dollar, Zimbabwe ZiG, Zimbabwean dollar, rand, yen, pound sterling, United States dollar, renminbi, Indian rupee",
     "Time zones": "Africa/Harare, UTC+02:00",
     "Calling code": "+263"
   },
@@ -35,8 +35,65 @@
   },
   "news": {
     "local": {
-      "label": "No recent headlines found",
-      "items": []
+      "label": "Last 7 days",
+      "items": [
+        {
+          "title": "Criminal conspirator  Sarkozy loses Libya cash case appeal",
+          "url": "http://www.zimbabwestar.com/news/279475810/criminal-conspirator-sarkozy-loses-libya-cash-case-appeal",
+          "source": "zimbabwestar.com",
+          "date": "20261201T003000Z",
+          "lang": "English"
+        },
+        {
+          "title": "MEA Secy ( West ) Sibi George hosts African envoys, reiterates India strong partnership with Africa",
+          "url": "http://www.zimbabwestar.com/news/279475845/mea-secy-west-sibi-george-hosts-african-envoys-reiterates-india-strong-partnership-with-africa",
+          "source": "zimbabwestar.com",
+          "date": "20261201T003000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Zimbabwe EV market poised to grow amid price concerns",
+          "url": "https://www.newzimbabwe.com/zimbabwes-ev-market-poised-to-grow-amid-price-concerns/",
+          "source": "newzimbabwe.com",
+          "date": "20261130T064500Z",
+          "lang": "English"
+        },
+        {
+          "title": "Zimbabwean police deploy Sub Aqua Unit at Limpopo to curb cross border crimes",
+          "url": "https://www.newzimbabwe.com/zimbabwean-police-deploy-sub-aqua-unit-at-limpopo-to-curb-cross-border-crimes/",
+          "source": "newzimbabwe.com",
+          "date": "20261130T064500Z",
+          "lang": "English"
+        },
+        {
+          "title": "Moyo – Mnangagwa Nairobi meeting: Could Moyo return safely? – Nehanda Radio",
+          "url": "https://nehandaradio.com/2026/11/30/jonathan-moyos-nairobi-meeting-with-mnangagwa-an-olive-branch-or-a-political-trap/",
+          "source": "nehandaradio.com",
+          "date": "20261130T053000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Plaxedes Wenyika Intimately Yours concert reunites Urban Grooves stars – Nehanda Radio",
+          "url": "https://nehandaradio.com/2026/11/30/plaxedes-wenyika-brings-urban-grooves-favourites-together-for-intimately-yours/",
+          "source": "nehandaradio.com",
+          "date": "20261130T043000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Zanu - PF Politburo meets tomorrow",
+          "url": "https://bulawayo24.com/index-id-news-sc-national-byo-268015.html",
+          "source": "bulawayo24.com",
+          "date": "20261130T033000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Legal community was concerned about appointment of Chidyausiku",
+          "url": "https://insiderzim.com/legal-community-was-concerned-about-appointment-of-chidyausiku/",
+          "source": "insiderzim.com",
+          "date": "20261130T023000Z",
+          "lang": "English"
+        }
+      ]
     },
     "international": {
       "label": "Last 7 days",
@@ -103,38 +160,38 @@
       "label": "Top stories, ZW:en edition",
       "items": [
         {
-          "title": "Zimbabwe AI Strategy Doesn't Mention Existing Health Records",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMUVzY2NKek1yS3dleFlrNERxVUpNZUFVeWc3SVNjRVVwUm9IZ3B1ZFRiUi0zMkI2LWtjeVFDRWNWZm94OEpsR3VHWkpJMXJPWkZHU0x0WkZHMUl1TXlrZ1k0S1ptQUJiRVVWcnlCclRnWDZlUzFBbWRkeUhEbDlFV09ib201dE16dFpnYi1FX1BKNmtsZnlIemxVUXBYYV9sX2Vac1h1dFdpZmNZ?oc=5",
-          "source": "ictworks.org",
-          "date": "2026-12-01T05:54:12.000Z",
-          "lang": "English"
-        },
-        {
-          "title": "Zimbabwe records decline in new HIV infections, deaths",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBWUFJhT2VXd1ctNlg1WWhfdVdIOFpfck5aU2c2YWpUWnVOazlUQkVEeTNnMThpN09CbndTWXlPYmxYcGtwWnV6U00tUklqUDJCUUJsQnlrUU9wTV84dEJ2NGJLZDJCMFF6RER6NFB2OXF5d1hxOGVKRm4zUFY?oc=5",
-          "source": "english.news.cn",
-          "date": "2026-12-01T17:54:30.000Z",
-          "lang": "English"
-        },
-        {
-          "title": "Mobile laboratories in marginalised schools to enhance STEM access",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPc0U1TXo2ZnVFaTVqQUJsZ2dsX2haeFRXQjk1clVLLUtRZDVlZ2FyeGRxSUdXU190dkZXREpESUZRUDlFby0xSWhaS2RtVmppeTI5X2xpbFZJUXc0OXVCNnMxTkY2cXNmV3FBeVMyZzFvUFEwWEFzUEo2VnY4bjVZSm4zU3dsTlZFU1JNQlhJZHpXbEJ1RmFVZG1QMA?oc=5",
-          "source": "newzimbabwe.com",
-          "date": "2026-12-02T05:05:58.000Z",
-          "lang": "English"
-        },
-        {
-          "title": "UK, Zimbabwe explore support for women’s economic empowerment",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQjR6YVIyeUFQZm41ZVNRajdram5PdWgxZ1ZEM1lsbkhfdXNMRjNIaXo2eGhSRHNqblVwWnpWOEtyYV93aHBzQUtXYWZoU21zS2JnMVFHMGJJQzloVkN4aGppUmx4dVdWUURrU3BxNVBLZm5sTDJ3VkNNSlZmUjF5eHhld2I1SGliYmxTNzBsTQ?oc=5",
+          "title": "Chinese business delegation eyes investment in Zimbabwe’s railway system",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSlEza1drdmpHUVFMMXdTMjdka21tM1JYQzMtYkY3aC0xRF9hYm5leFMwZUd3b1NxVTkxdEotc2p0czFHVGRfWFR6ZXRha3pDdVk4bGdZOXZPZWt6ZEZyT1VZNW9PVmNuelZmLTViWmNtcnA3THJGemMwVFk5ZDE5QzFlSlNZT2twMUR2cUFMcHk3c2hBUnk2N3AxSjZjNWc?oc=5",
           "source": "zbcnews.co.zw",
-          "date": "2026-12-01T18:38:17.000Z",
+          "date": "2026-12-02T14:32:00.000Z",
           "lang": "English"
         },
         {
-          "title": "Matabeleland South strengthens grassroots response to drug abuse",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcWVHT3NfZEJ6dWxVTmdyR3FKbkE0dEdYMzFvLTVsUmNEZkZScVZFb2hzMV9ITi1WcmtWT2ZseWtYRnpIczRCM1htOEQxQUowLUVuUFVDTENnRGJ4RTZNWXJlUG1XWTVPZDRUMHJMZUdTUlR2VGJEck96by0wbXdPNnVCVk9PRFMtbmQtNUlkdnRYSXNUSEE?oc=5",
+          "title": "Zimbabwe Deploys AI to Discover Minerals and Track Mining Exports",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQM2F1Q0pTY0N0aTlKWHVLX1owcGNTWG9WRDJUUXpYa2h3T3Y5cEtGaXFmQ3p0dEJmWjcxN0x3OGJaSlk4RE90OS1Ob0tVU0hwYzVFeml0T3dtaGtnMjgxZ3dkbnRCdElZOTV5dFJLa1EwTlRQNG1pVl9qVE9TRnlHdGpsNE00WXMwWWVKdjFFb2VyTVRlUUgxeE9uNW9mZzhlVUY3TnNB0gGrAUFVX3lxTE5aSDNlUGtYZ1pxckZiV0MyLUNvZ2FTeFk0RG1lclV2bi0xck0zUDNDSnJCdmtEaXJtek0yWFI0TzBzdkk5WTlRQ0RBOWhOSjUwRzFBZ0xmb0d5cjVhV2FyTnp3Wm90SFMyS0M2RlVFTWlQU290YUxLZHpjLWVON3hTZzFkdTJ6YTJPcmJwUG1NdkcyUUlmRkZ2VnpnVURJWXZfZDZObTFhWEw5SQ?oc=5",
+          "source": "cointrust.com",
+          "date": "2026-12-02T13:47:28.000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Auxillia Mnangagwa Leads Renewed Drive to End AIDS in Zimbabwe",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWnFqVDUxSkRDYWZEV1hqTVBqQVhWZHBFOF8xbTFjX05Hdk1kRDBhOUkwdWw1ZTlkV2FtNzNfU0RhejFMOW93SlRRQ1dsallyZ1ZYeHdqdDliTHdPV2RtT0picjd3S0ZTTjhiTWZkbDZYQXFwY0M0LUNpeVZXTlFHZ0U5LUdSNlRiOWR3V3dYTVBJWDZKcGg3RHdWMF9KUVNlVXI4?oc=5",
+          "source": "panafricanvisions.com",
+          "date": "2026-12-02T15:36:04.000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Zimbabwe, UN Launch $1.56 Billion Plan to Draw Investment, Not Just Aid",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQY200R3I3amxuenc2emxjbEljc2NzakUzN1BsTTdMOXgzbnNIS0lycDlsMUtiNHdxU1BPRmN6ZTlyY2VfRV9pVlI3cnhGQ1U1eUY4SXVfUkI2SVBQYXZCdkpKVXgxZ25NQTEzTDI3WnVqbV8wOExuMVRSaTR4S2lOa3FIUzJDYTVCZk5KSWNKMTZRcGlDRXJxWE9CMVdXRlNkamdfV2VwVTNDYjNTSzBTQzJpaWJFNzJKYl8xeXVNcw?oc=5",
+          "source": "ecofinagency.com",
+          "date": "2026-12-02T16:06:06.000Z",
+          "lang": "English"
+        },
+        {
+          "title": "ZBC shares broadcasting expertise with Eswatini in regional benchmarking visit",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPc2lKVXVENkEwOXZ6dktXYU13SmZIRlVTNjRYaUNydE5VUFRrbHpLaXpsSW9sNHZjQWczXzZXSjZiaWtoUE1pS1hVaUxLUlAwcUhIOFdZd2RRcWQ0amFoTDdwZlVhYlpteFRLNmxyYzJpNldRS204ZmI2cVhMRGJQRzcwX0JSdGRQeVMtTkhqTGpnTFY4QTV5ck5jdGdOTHBSV25jak1KUXk?oc=5",
           "source": "zbcnews.co.zw",
-          "date": "2026-12-01T14:34:07.000Z",
+          "date": "2026-12-02T14:00:35.000Z",
           "lang": "English"
         },
         {
@@ -145,10 +202,10 @@
           "lang": "English"
         },
         {
-          "title": "Prospect Lithium hailed for driving green energy innovation in Zimbabwe",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNX1Q3Umo5LVlsblQxUEx0MzQ1TmgtVlR6U3BEU09FSDhkR3Zwc21jbFRSYklHYUtwb2xHeGtWR01QWlBWbGNRZ29ydTBsRDEzaUo4a3Y3bUkxbzhqU0lwU3JaaURJRnNmdllCeHRkN2dzU2Z6c3hnbHdUWkEtUC01WlMtV1N5YTVJRGwxNWdsenQ1SmkzLXNRcGN4ZlEtaWtHZnc?oc=5",
-          "source": "newzimbabwe.com",
-          "date": "2026-11-29T05:19:57.000Z",
+          "title": "China-funded solar-powered borehole delivered to Zimbabwe school",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1HV2NzUlNMNm4zb3NsLUpsR0hwWTV6b3pjSHlHTUl2TkJjbE9QZDBUcXkwSnFaeEdzeWFHX0hxYTkyVXNNOW0yRkVmT3EzeS1LcTY2aVJHeTRoS2JTNE1Wbi1fay1jcFZWVVRMU1JSeUh5dHpmbmo2QVI3elQ?oc=5",
+          "source": "english.news.cn",
+          "date": "2026-12-02T16:39:15.000Z",
           "lang": "English"
         },
         {
