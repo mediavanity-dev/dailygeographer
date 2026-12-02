@@ -1,10 +1,11 @@
 {
   "date": "2026-12-02",
-  "updated": "2026-12-02T17:58:00.849Z",
+  "updated": "2026-12-02T21:50:34.338Z",
   "qid": "Q954",
   "name": "Zimbabwe",
   "status": "UN member state",
-  "officialName": "Zimbabwe, Rhodesia",
+  "officialName": "Zimbabwe",
+  "code": "ZW",
   "flag": {
     "svg": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag%20of%20Zimbabwe.svg",
     "alt": "Flag of Zimbabwe"
@@ -14,12 +15,289 @@
     "Continent": "Africa",
     "Population": "15,178,979",
     "Area": "390,757 km²",
-    "Languages": "Chewa, Shona, Tsonga, Sesotho, Tonga, Tswana, Northern Ndebele, Nambya, Zimbabwe Sign Language, Barwe, English, Xhosa, Ndau, Venda, Khoisan, Kalanga",
-    "Currency": "euro, Australian dollar, Zimbabwe ZiG, Zimbabwean dollar, rand, yen, pound sterling, United States dollar, renminbi, Indian rupee",
+    "Languages": "Barwe, Chewa, English, Kalanga, Khoisan, Nambya, Ndau, Northern Ndebele, Sesotho, Shona, Tonga, Tsonga, Tswana, Venda, Xhosa, Zimbabwe Sign Language",
+    "Currency": "Zimbabwe Gold (ZiG), United States dollar",
     "Time zones": "Africa/Harare, UTC+02:00",
     "Calling code": "+263"
   },
   "map": "https://www.openstreetmap.org/?mlat=-19.0&mlon=30.0#map=5/-19.0/30.0",
+  "center": [
+    -19,
+    30
+  ],
+  "neighbours": [
+    {
+      "code": "BW",
+      "name": "Botswana"
+    },
+    {
+      "code": "MZ",
+      "name": "Mozambique"
+    },
+    {
+      "code": "ZA",
+      "name": "South Africa"
+    },
+    {
+      "code": "ZM",
+      "name": "Zambia"
+    }
+  ],
+  "capital": {
+    "name": "Harare",
+    "lat": -17.829166666,
+    "lon": 31.052222222,
+    "tz": "Africa/Harare"
+  },
+  "hello": {
+    "text": "Mhoro",
+    "lang": "Shona"
+  },
+  "weather": {
+    "source": "MET Norway",
+    "hours": [
+      [
+        "2026-12-02T21",
+        20,
+        "fair_night"
+      ],
+      [
+        "2026-12-02T22",
+        19,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-02T23",
+        19,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-03T00",
+        19,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-03T01",
+        18,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-03T02",
+        18,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-03T03",
+        17,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-03T04",
+        18,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-03T05",
+        21,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-03T06",
+        23,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-03T07",
+        25,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-03T08",
+        27,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-03T09",
+        28,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-03T10",
+        29,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-03T11",
+        30,
+        "fair_day"
+      ],
+      [
+        "2026-12-03T12",
+        30,
+        "fair_day"
+      ],
+      [
+        "2026-12-03T13",
+        30,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-03T14",
+        30,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-03T15",
+        29,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-03T16",
+        26,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-03T17",
+        25,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-03T18",
+        23,
+        "fair_night"
+      ],
+      [
+        "2026-12-03T19",
+        22,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-03T20",
+        22,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-03T21",
+        21,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-03T22",
+        21,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-03T23",
+        20,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-04T00",
+        19,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-04T01",
+        19,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-04T02",
+        18,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-04T03",
+        18,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-04T04",
+        19,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-04T05",
+        21,
+        "fair_day"
+      ],
+      [
+        "2026-12-04T06",
+        24,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-04T07",
+        26,
+        "fair_day"
+      ],
+      [
+        "2026-12-04T08",
+        28,
+        "fair_day"
+      ],
+      [
+        "2026-12-04T09",
+        29,
+        "fair_day"
+      ],
+      [
+        "2026-12-04T10",
+        30,
+        "fair_day"
+      ],
+      [
+        "2026-12-04T11",
+        30,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-04T12",
+        30,
+        "fair_day"
+      ],
+      [
+        "2026-12-04T13",
+        30,
+        "fair_day"
+      ],
+      [
+        "2026-12-04T14",
+        30,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-04T15",
+        29,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-04T16",
+        27,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-04T17",
+        25,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-04T18",
+        24,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-04T19",
+        24,
+        "cloudy"
+      ],
+      [
+        "2026-12-04T20",
+        23,
+        "cloudy"
+      ]
+    ]
+  },
   "summary": {
     "extract": "Zimbabwe, officially the Republic of Zimbabwe, is a landlocked country in Southeast Africa, between the Zambezi and Limpopo River, bordered by South Africa to the south, Botswana to the southwest, Zambia to the north, and Mozambique to the east. The capital and largest city is Harare, and the second largest is Bulawayo.",
     "url": "https://en.wikipedia.org/wiki/Zimbabwe"
@@ -170,7 +448,7 @@
           "title": "Zimbabwe Deploys AI to Discover Minerals and Track Mining Exports",
           "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQM2F1Q0pTY0N0aTlKWHVLX1owcGNTWG9WRDJUUXpYa2h3T3Y5cEtGaXFmQ3p0dEJmWjcxN0x3OGJaSlk4RE90OS1Ob0tVU0hwYzVFeml0T3dtaGtnMjgxZ3dkbnRCdElZOTV5dFJLa1EwTlRQNG1pVl9qVE9TRnlHdGpsNE00WXMwWWVKdjFFb2VyTVRlUUgxeE9uNW9mZzhlVUY3TnNB0gGrAUFVX3lxTE5aSDNlUGtYZ1pxckZiV0MyLUNvZ2FTeFk0RG1lclV2bi0xck0zUDNDSnJCdmtEaXJtek0yWFI0TzBzdkk5WTlRQ0RBOWhOSjUwRzFBZ0xmb0d5cjVhV2FyTnp3Wm90SFMyS0M2RlVFTWlQU290YUxLZHpjLWVON3hTZzFkdTJ6YTJPcmJwUG1NdkcyUUlmRkZ2VnpnVURJWXZfZDZObTFhWEw5SQ?oc=5",
           "source": "cointrust.com",
-          "date": "2026-12-02T13:47:28.000Z",
+          "date": "2026-12-02T15:17:05.000Z",
           "lang": "English"
         },
         {
@@ -181,17 +459,17 @@
           "lang": "English"
         },
         {
+          "title": "Presidential solarisation programme boosts rural development in Beitbridge",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQN3FGWHhPdEhXcVNmRldJSTVtcHpCS3h0WG9fX2x1V1laN0xlWU5jc0NQejlQNkNvcDAxUzVJbENWaDgxbGFaSzhGU0xtVGFYWUNOWDE2b3pGQnNoMGlxMmItSFVFMi1LZTFfdTlkR1NZS1ZBdE92aFN0SV95aW90MVFpUGM2QmNOUFBCYjJFcElZM2FYLUo1bC05WGdrNklnLTdz?oc=5",
+          "source": "zbcnews.co.zw",
+          "date": "2026-12-02T18:35:55.000Z",
+          "lang": "English"
+        },
+        {
           "title": "Zimbabwe, UN Launch $1.56 Billion Plan to Draw Investment, Not Just Aid",
           "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQY200R3I3amxuenc2emxjbEljc2NzakUzN1BsTTdMOXgzbnNIS0lycDlsMUtiNHdxU1BPRmN6ZTlyY2VfRV9pVlI3cnhGQ1U1eUY4SXVfUkI2SVBQYXZCdkpKVXgxZ25NQTEzTDI3WnVqbV8wOExuMVRSaTR4S2lOa3FIUzJDYTVCZk5KSWNKMTZRcGlDRXJxWE9CMVdXRlNkamdfV2VwVTNDYjNTSzBTQzJpaWJFNzJKYl8xeXVNcw?oc=5",
           "source": "ecofinagency.com",
           "date": "2026-12-02T16:06:06.000Z",
-          "lang": "English"
-        },
-        {
-          "title": "ZBC shares broadcasting expertise with Eswatini in regional benchmarking visit",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPc2lKVXVENkEwOXZ6dktXYU13SmZIRlVTNjRYaUNydE5VUFRrbHpLaXpsSW9sNHZjQWczXzZXSjZiaWtoUE1pS1hVaUxLUlAwcUhIOFdZd2RRcWQ0amFoTDdwZlVhYlpteFRLNmxyYzJpNldRS204ZmI2cVhMRGJQRzcwX0JSdGRQeVMtTkhqTGpnTFY4QTV5ck5jdGdOTHBSV25jak1KUXk?oc=5",
-          "source": "zbcnews.co.zw",
-          "date": "2026-12-02T14:00:35.000Z",
           "lang": "English"
         },
         {
@@ -202,17 +480,17 @@
           "lang": "English"
         },
         {
-          "title": "China-funded solar-powered borehole delivered to Zimbabwe school",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1HV2NzUlNMNm4zb3NsLUpsR0hwWTV6b3pjSHlHTUl2TkJjbE9QZDBUcXkwSnFaeEdzeWFHX0hxYTkyVXNNOW0yRkVmT3EzeS1LcTY2aVJHeTRoS2JTNE1Wbi1fay1jcFZWVVRMU1JSeUh5dHpmbmo2QVI3elQ?oc=5",
-          "source": "english.news.cn",
-          "date": "2026-12-02T16:39:15.000Z",
+          "title": "Mobile laboratories in marginalised schools to enhance STEM access",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPc0U1TXo2ZnVFaTVqQUJsZ2dsX2haeFRXQjk1clVLLUtRZDVlZ2FyeGRxSUdXU190dkZXREpESUZRUDlFby0xSWhaS2RtVmppeTI5X2xpbFZJUXc0OXVCNnMxTkY2cXNmV3FBeVMyZzFvUFEwWEFzUEo2VnY4bjVZSm4zU3dsTlZFU1JNQlhJZHpXbEJ1RmFVZG1QMA?oc=5",
+          "source": "newzimbabwe.com",
+          "date": "2026-12-02T05:05:58.000Z",
           "lang": "English"
         },
         {
           "title": "Turning plastic pollution into economic opportunity",
           "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOeGpMSU5yRG5zYkVWeHU0NEJzRXpVdVI5bVBPUjlMTEFCQWZnYWYwel9pcy02VThBbEJWZGVXVjlzQk5WNnMzVllMbnZoZWswV2hJcnNBN0FTX3NYNUt6QWtQZENrV2FHWk9KMG5EWTIwcTdtdHZuVlRObm9acmxNcndoeUdyLUYySXY0b2RBVzlyXzhFZnRfM2d4VzY?oc=5",
           "source": "bizcommunity.com",
-          "date": "2026-12-02T14:00:01.000Z",
+          "date": "2026-12-02T19:05:55.000Z",
           "lang": "English"
         }
       ]
