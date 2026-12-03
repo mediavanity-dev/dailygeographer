@@ -1,0 +1,393 @@
+{
+  "date": "2026-12-03",
+  "updated": "2026-12-03T19:36:15.916Z",
+  "qid": "Q953",
+  "name": "Zambia",
+  "status": "UN member state",
+  "officialName": "Zambia",
+  "code": "ZM",
+  "flag": {
+    "svg": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag%20of%20Zambia.svg",
+    "alt": "Flag of Zambia"
+  },
+  "facts": {
+    "Capital": "Lusaka",
+    "Continent": "Africa",
+    "Population": "19,610,769",
+    "Area": "752,618 km²",
+    "Languages": "English",
+    "Currency": "Zambian Kwacha",
+    "Time zones": "Africa/Lusaka, UTC+02:00",
+    "Calling code": "+260"
+  },
+  "map": "https://www.openstreetmap.org/?mlat=-14.0&mlon=28.0#map=5/-14.0/28.0",
+  "center": [
+    -14,
+    28
+  ],
+  "neighbours": [
+    {
+      "code": "AO",
+      "name": "Angola"
+    },
+    {
+      "code": "BW",
+      "name": "Botswana"
+    },
+    {
+      "code": "CD",
+      "name": "Democratic Republic of the Congo"
+    },
+    {
+      "code": "MW",
+      "name": "Malawi"
+    },
+    {
+      "code": "MZ",
+      "name": "Mozambique"
+    },
+    {
+      "code": "NA",
+      "name": "Namibia"
+    },
+    {
+      "code": "TZ",
+      "name": "Tanzania"
+    },
+    {
+      "code": "ZW",
+      "name": "Zimbabwe"
+    }
+  ],
+  "capital": {
+    "name": "Lusaka",
+    "lat": -15.416666666,
+    "lon": 28.283333333,
+    "tz": "Africa/Lusaka"
+  },
+  "weather": {
+    "source": "MET Norway",
+    "hours": [
+      [
+        "2026-12-03T19",
+        24,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-03T20",
+        23,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-03T21",
+        22,
+        "fair_night"
+      ],
+      [
+        "2026-12-03T22",
+        22,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-03T23",
+        22,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-04T00",
+        22,
+        "cloudy"
+      ],
+      [
+        "2026-12-04T01",
+        22,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-04T02",
+        21,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-04T03",
+        21,
+        "fair_day"
+      ],
+      [
+        "2026-12-04T04",
+        21,
+        "fair_day"
+      ],
+      [
+        "2026-12-04T05",
+        23,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-04T06",
+        26,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-04T07",
+        28,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-04T08",
+        29,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-04T09",
+        31,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-04T10",
+        31,
+        "cloudy"
+      ],
+      [
+        "2026-12-04T11",
+        31,
+        "rain"
+      ],
+      [
+        "2026-12-04T12",
+        28,
+        "rain"
+      ],
+      [
+        "2026-12-04T13",
+        29,
+        "lightrainshowers_day"
+      ],
+      [
+        "2026-12-04T14",
+        29,
+        "cloudy"
+      ],
+      [
+        "2026-12-04T15",
+        28,
+        "cloudy"
+      ],
+      [
+        "2026-12-04T16",
+        27,
+        "cloudy"
+      ],
+      [
+        "2026-12-04T17",
+        25,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-04T18",
+        24,
+        "cloudy"
+      ],
+      [
+        "2026-12-04T19",
+        24,
+        "cloudy"
+      ],
+      [
+        "2026-12-04T20",
+        23,
+        "cloudy"
+      ],
+      [
+        "2026-12-04T21",
+        23,
+        "rain"
+      ],
+      [
+        "2026-12-04T22",
+        21,
+        "lightrain"
+      ],
+      [
+        "2026-12-04T23",
+        20,
+        "lightrain"
+      ],
+      [
+        "2026-12-05T00",
+        20,
+        "cloudy"
+      ],
+      [
+        "2026-12-05T01",
+        20,
+        "lightrain"
+      ],
+      [
+        "2026-12-05T02",
+        20,
+        "cloudy"
+      ],
+      [
+        "2026-12-05T03",
+        20,
+        "cloudy"
+      ],
+      [
+        "2026-12-05T04",
+        20,
+        "cloudy"
+      ],
+      [
+        "2026-12-05T05",
+        20,
+        "cloudy"
+      ],
+      [
+        "2026-12-05T06",
+        21,
+        "cloudy"
+      ],
+      [
+        "2026-12-05T07",
+        23,
+        "cloudy"
+      ],
+      [
+        "2026-12-05T08",
+        25,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-05T09",
+        26,
+        "rainshowers_day"
+      ],
+      [
+        "2026-12-05T10",
+        27,
+        "lightrainshowers_day"
+      ],
+      [
+        "2026-12-05T11",
+        27,
+        "lightrainshowers_day"
+      ],
+      [
+        "2026-12-05T12",
+        28,
+        "lightrainshowers_day"
+      ],
+      [
+        "2026-12-05T13",
+        28,
+        "fair_day"
+      ],
+      [
+        "2026-12-05T14",
+        28,
+        "lightrainshowers_day"
+      ],
+      [
+        "2026-12-05T15",
+        27,
+        "rain"
+      ],
+      [
+        "2026-12-05T16",
+        25,
+        "heavyrain"
+      ],
+      [
+        "2026-12-05T17",
+        22,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-05T18",
+        22,
+        "rain"
+      ]
+    ]
+  },
+  "summary": {
+    "extract": "Zambia, officially the Republic of Zambia, is a landlocked country in Southern Africa. It is bordered to the north by the Democratic Republic of the Congo, Tanzania to the northeast, Malawi to the east, Mozambique to the southeast, Botswana and Zimbabwe to the south, Namibia to the southwest, and Angola to the west. The capital city of Zambia is Lusaka, located in the south-central part of Zambia. The population is concentrated mainly around Lusaka in the south and the Copperbelt Province to the north, the core economic hubs of Zambia.",
+    "url": "https://en.wikipedia.org/wiki/Zambia"
+  },
+  "history": {
+    "title": "History of Zambia",
+    "paragraphs": [
+      "The history of Zambia experienced many stages from colonisation to independence from Britain on 24 October 1964.",
+      "Northern Rhodesia became a British sphere of influence in the present-day region of Zambia in 1888, and was officially proclaimed a British protectorate in 1924. After many years of suggested mergers, Southern Rhodesia, Northern Rhodesia, and Nyasaland were merged into the British Federation of Rhodesia and Nyasaland.",
+      "In 1960, the British prime minister, Harold Macmillan, declared that the age of colonial rule in Africa was ending. Finally, in December 1963, the federation was dissolved, and the Republic of Zambia was formed out of Northern Rhodesia on 23 October 1964."
+    ],
+    "url": "https://en.wikipedia.org/wiki/History_of_Zambia"
+  },
+  "news": {
+    "local": {
+      "label": "No recent headlines found",
+      "items": []
+    },
+    "international": {
+      "label": "Last 7 days",
+      "items": [
+        {
+          "title": "What to read next: 10 new books to choose from",
+          "url": "https://www.theage.com.au/culture/books/what-to-read-next-10-new-books-to-choose-from-20261203-p61icz.html",
+          "source": "theage.com.au",
+          "date": "20261203T013000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Report Identifies Water Resilience As $200bn Annual Growth Opportunity for Africa – THISDAYLIVE",
+          "url": "https://www.thisdaylive.com/2026/12/03/report-identifies-water-resilience-as-200bn-annual-growth-opportunity-for-africa/",
+          "source": "thisdaylive.com",
+          "date": "20261203T013000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Fourteen months to go: Clear rules, quiet evidence,  By Tutu Oyerinde & Posi Olatubosun",
+          "url": "https://www.premiumtimesng.com/opinion/929437-fourteen-months-to-go-clear-rules-quiet-evidence-by-tutu-oyerinde-posi-olatubosun.html",
+          "source": "premiumtimesng.com",
+          "date": "20261202T063000Z",
+          "lang": "English"
+        },
+        {
+          "title": "ABDULLA BALALAA | Fostering water resilience for Africa next generation",
+          "url": "https://www.businessday.co.za/opinion/2026-12-02-abdulla-balalaa-fostering-water-resilience-for-africas-next-generation/",
+          "source": "businessday.co.za",
+          "date": "20261202T053000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Dr . Princess Oghene: The Woman Challenging How Africa Funds Its Entrepreneurs – THISDAYLIVE",
+          "url": "https://www.thisdaylive.com/2026/12/02/dr-princess-oghene-the-woman-challenging-how-africa-funds-its-entrepreneurs/",
+          "source": "thisdaylive.com",
+          "date": "20261202T023000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Tourism Minister marks nearly 30 years living with HIV",
+          "url": "https://www.malawivoice.com/2026/12/01/tourism-minister-marks-nearly-30-years-living-with-hiv/",
+          "source": "malawivoice.com",
+          "date": "20261201T213000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Journalist Roger Cohn remembered as environmental reporting pioneer",
+          "url": "https://www.berkshireeagle.com/localnews/roger-cohn-award-winning-journalist-and-editor-is-remembered-as-a-mentor-and-champion-for-environmental-reporting/5687318",
+          "source": "berkshireeagle.com",
+          "date": "20261201T213000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Tinubu assures international community our democracy will survive",
+          "url": "https://promptnewsonline.com/tinubu-assures-international-community-our-democracy-will-survive/",
+          "source": "promptnewsonline.com",
+          "date": "20261201T213000Z",
+          "lang": "English"
+        }
+      ]
+    }
+  }
+}
