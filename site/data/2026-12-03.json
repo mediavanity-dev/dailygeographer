@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updated": "2026-12-03T19:36:15.916Z",
+  "updated": "2026-12-03T21:57:31.744Z",
   "qid": "Q953",
   "name": "Zambia",
   "status": "UN member state",
@@ -68,16 +68,6 @@
   "weather": {
     "source": "MET Norway",
     "hours": [
-      [
-        "2026-12-03T19",
-        24,
-        "clearsky_night"
-      ],
-      [
-        "2026-12-03T20",
-        23,
-        "clearsky_night"
-      ],
       [
         "2026-12-03T21",
         22,
@@ -307,6 +297,16 @@
         "2026-12-05T18",
         22,
         "rain"
+      ],
+      [
+        "2026-12-05T19",
+        21,
+        "heavyrain"
+      ],
+      [
+        "2026-12-05T20",
+        21,
+        "heavyrain"
       ]
     ]
   },
@@ -325,8 +325,30 @@
   },
   "news": {
     "local": {
-      "label": "No recent headlines found",
-      "items": []
+      "label": "Last month",
+      "items": [
+        {
+          "title": "Universities Challenged to Deliver Practical Solutions",
+          "url": "https://znbc.co.zm/?p=16776",
+          "source": "znbc.co.zm",
+          "date": "20261130T214500Z",
+          "lang": "English"
+        },
+        {
+          "title": "Zambia Targets $6 Billion Road Investment",
+          "url": "https://znbc.co.zm/?p=16774",
+          "source": "znbc.co.zm",
+          "date": "20261130T214500Z",
+          "lang": "English"
+        },
+        {
+          "title": "Dr Kunda Phiri: A woman building her own path",
+          "url": "https://times.co.zm/dr-kunda-phiri-a-woman-building-her-own-path/",
+          "source": "times.co.zm",
+          "date": "20261108T200000Z",
+          "lang": "English"
+        }
+      ]
     },
     "international": {
       "label": "Last 7 days",
