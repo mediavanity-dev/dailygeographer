@@ -1,0 +1,317 @@
+{
+  "date": "2026-12-04",
+  "updated": "2026-12-04T11:24:42.449Z",
+  "qid": "Q31063",
+  "name": "Christmas Island",
+  "status": "External territory of Australia",
+  "officialName": "Christmas Island",
+  "code": "CX",
+  "flag": {
+    "svg": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag%20of%20Christmas%20Island.svg",
+    "alt": "Flag of Christmas Island"
+  },
+  "facts": {
+    "Capital": "Flying Fish Cove",
+    "Continent": "Asia",
+    "Population": "1,692",
+    "Area": "135 km²",
+    "Languages": "English",
+    "Currency": "Australian dollar"
+  },
+  "map": "https://www.openstreetmap.org/?mlat=-10.49&mlon=105.6275#map=5/-10.49/105.6275",
+  "center": [
+    -10.49,
+    105.6275
+  ],
+  "neighbours": [],
+  "capital": {
+    "name": "Flying Fish Cove",
+    "lat": -10.421666666,
+    "lon": 105.678055555,
+    "tz": "Indian/Christmas"
+  },
+  "weather": {
+    "source": "MET Norway",
+    "hours": [
+      [
+        "2026-12-04T11",
+        27,
+        "cloudy"
+      ],
+      [
+        "2026-12-04T12",
+        27,
+        "cloudy"
+      ],
+      [
+        "2026-12-04T13",
+        27,
+        "cloudy"
+      ],
+      [
+        "2026-12-04T14",
+        27,
+        "cloudy"
+      ],
+      [
+        "2026-12-04T15",
+        27,
+        "cloudy"
+      ],
+      [
+        "2026-12-04T16",
+        27,
+        "cloudy"
+      ],
+      [
+        "2026-12-04T17",
+        27,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-04T18",
+        26,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-04T19",
+        26,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-04T20",
+        26,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-04T21",
+        26,
+        "cloudy"
+      ],
+      [
+        "2026-12-04T22",
+        26,
+        "cloudy"
+      ],
+      [
+        "2026-12-04T23",
+        26,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-05T00",
+        27,
+        "fair_day"
+      ],
+      [
+        "2026-12-05T01",
+        27,
+        "fair_day"
+      ],
+      [
+        "2026-12-05T02",
+        28,
+        "fair_day"
+      ],
+      [
+        "2026-12-05T03",
+        28,
+        "fair_day"
+      ],
+      [
+        "2026-12-05T04",
+        28,
+        "fair_day"
+      ],
+      [
+        "2026-12-05T05",
+        28,
+        "fair_day"
+      ],
+      [
+        "2026-12-05T06",
+        28,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-05T07",
+        28,
+        "fair_day"
+      ],
+      [
+        "2026-12-05T08",
+        28,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-05T09",
+        28,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-05T10",
+        28,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-05T11",
+        27,
+        "fair_night"
+      ],
+      [
+        "2026-12-05T12",
+        27,
+        "fair_night"
+      ],
+      [
+        "2026-12-05T13",
+        27,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-05T14",
+        27,
+        "fair_night"
+      ],
+      [
+        "2026-12-05T15",
+        27,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-05T16",
+        27,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-05T17",
+        27,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-05T18",
+        27,
+        "fair_night"
+      ],
+      [
+        "2026-12-05T19",
+        26,
+        "fair_night"
+      ],
+      [
+        "2026-12-05T20",
+        26,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-05T21",
+        26,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-05T22",
+        27,
+        "fair_day"
+      ],
+      [
+        "2026-12-05T23",
+        27,
+        "fair_day"
+      ],
+      [
+        "2026-12-06T00",
+        27,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-06T01",
+        28,
+        "fair_day"
+      ],
+      [
+        "2026-12-06T02",
+        28,
+        "fair_day"
+      ],
+      [
+        "2026-12-06T03",
+        28,
+        "fair_day"
+      ],
+      [
+        "2026-12-06T04",
+        28,
+        "fair_day"
+      ],
+      [
+        "2026-12-06T05",
+        29,
+        "fair_day"
+      ],
+      [
+        "2026-12-06T06",
+        28,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-06T07",
+        28,
+        "fair_day"
+      ],
+      [
+        "2026-12-06T08",
+        28,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-06T09",
+        28,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-06T10",
+        28,
+        "fair_day"
+      ]
+    ]
+  },
+  "summary": {
+    "extract": "\nChristmas Island, officially the Territory of Christmas Island, is an Australian external territory in the Indian Ocean comprising the island of the same name. It is about 350 kilometres south of Java and Sumatra and about 1,550 km north-west of the closest point on the Australian mainland. It has an area of 135 square kilometres (52 sq mi). Christmas Island's geographic isolation and history of minimal human disturbance has led to a high level of endemism among its flora and fauna, which is of interest to scientists and naturalists. The territory derives its name from its discovery on Christmas Day 1643 by Captain William Mynors.",
+    "url": "https://en.wikipedia.org/wiki/Christmas_Island"
+  },
+  "history": {
+    "title": "Christmas Island: History",
+    "paragraphs": [
+      "The first European to sight the island was Richard Rowe of the Thomas in 1615. Captain William Mynors of the East India Company vessel Royal Mary named the island when he sailed past it on Christmas Day in 1643. The island was included on English and Dutch navigation charts early in the 17th century, but it was not until 1666 that a map published by Dutch cartographer Pieter Goos included the island. Goos labelled the island \"Mony\" or \"Moni\", the meaning of which is unclear.",
+      "English navigator William Dampier, aboard the privateer Charles Swan's ship Cygnet, made the earliest recorded visit to the sea around the island in March 1688. In writing his account, he found the island uninhabited. Dampier was trying to reach the Cocos Islands from New Holland. His ship was blown off course in an easterly direction, arriving at Christmas Island 28 days later. Dampier landed on the west coast, at \"the Dales\". Two of his crewmen became the first Europeans to set foot on Christmas Island.",
+      "Captain Daniel Beeckman of the Eagle passed the island on 5 April 1714, chronicled in his 1718 book, A Voyage to and from the Island of Borneo, in the East-Indies.",
+      "The first attempt at exploring the island was made in 1857 by Captain Sidney Grenfell of the frigate HMS Amethyst. An expedition crew were sent ashore with instructions to reach the summit of the plateau, but they failed to find a route up the inland cliff and were forced to turn back. During the 1872–1876 Challenger expedition to Indonesia, naturalist John Murray carried out extensive surveys."
+    ],
+    "url": "https://en.wikipedia.org/wiki/Christmas_Island#History"
+  },
+  "news": {
+    "local": {
+      "label": "No recent headlines found",
+      "items": []
+    },
+    "international": {
+      "label": "Last 7 days",
+      "items": [
+        {
+          "title": "Clacton  disappointing  Christmas tree removed and replaced",
+          "url": "https://www.halsteadgazette.co.uk/news/26775341.clactons-disappointing-christmas-tree-removed-replaced/",
+          "source": "halsteadgazette.co.uk",
+          "date": "20261204T061500Z",
+          "lang": "English"
+        },
+        {
+          "title": "Overnight News Digest: Friday Friday Friday",
+          "url": "https://www.dailykos.com/stories/2026/11/27/800134744/community/overnight-news-digest-friday-friday-friday/",
+          "source": "dailykos.com",
+          "date": "20261128T083000Z",
+          "lang": "English"
+        }
+      ]
+    }
+  }
+}
