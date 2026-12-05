@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated": "2026-12-05T01:01:30.775Z",
+  "updated": "2026-12-05T03:59:59.283Z",
   "qid": "Q785",
   "name": "Jersey",
   "status": "British Crown Dependency",
@@ -36,28 +36,13 @@
     "source": "MET Norway",
     "hours": [
       [
-        "2026-12-05T01",
-        11,
-        "clearsky_night"
-      ],
-      [
-        "2026-12-05T02",
-        10,
-        "fair_night"
-      ],
-      [
-        "2026-12-05T03",
-        10,
-        "fair_night"
-      ],
-      [
         "2026-12-05T04",
         10,
         "fair_night"
       ],
       [
         "2026-12-05T05",
-        9,
+        10,
         "fair_night"
       ],
       [
@@ -77,23 +62,23 @@
       ],
       [
         "2026-12-05T09",
-        8,
+        9,
         "partlycloudy_day"
       ],
       [
         "2026-12-05T10",
+        9,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-05T11",
         8,
         "fog"
       ],
       [
-        "2026-12-05T11",
-        7,
-        "fog"
-      ],
-      [
         "2026-12-05T12",
-        7,
-        "fog"
+        8,
+        "cloudy"
       ],
       [
         "2026-12-05T13",
@@ -108,37 +93,37 @@
       [
         "2026-12-05T15",
         9,
-        "partlycloudy_day"
+        "cloudy"
       ],
       [
         "2026-12-05T16",
-        10,
-        "partlycloudy_night"
+        9,
+        "cloudy"
       ],
       [
         "2026-12-05T17",
-        10,
-        "partlycloudy_night"
+        9,
+        "cloudy"
       ],
       [
         "2026-12-05T18",
-        10,
-        "fair_night"
+        9,
+        "partlycloudy_night"
       ],
       [
         "2026-12-05T19",
         9,
-        "clearsky_night"
+        "partlycloudy_night"
       ],
       [
         "2026-12-05T20",
         10,
-        "partlycloudy_night"
+        "fair_night"
       ],
       [
         "2026-12-05T21",
         10,
-        "cloudy"
+        "fair_night"
       ],
       [
         "2026-12-05T22",
@@ -162,7 +147,7 @@
       ],
       [
         "2026-12-06T02",
-        8,
+        9,
         "cloudy"
       ],
       [
@@ -217,7 +202,7 @@
       ],
       [
         "2026-12-06T13",
-        8,
+        9,
         "cloudy"
       ],
       [
@@ -228,17 +213,17 @@
       [
         "2026-12-06T15",
         9,
-        "partlycloudy_day"
+        "cloudy"
       ],
       [
         "2026-12-06T16",
-        8,
-        "fair_night"
+        9,
+        "cloudy"
       ],
       [
         "2026-12-06T17",
-        8,
-        "clearsky_night"
+        9,
+        "cloudy"
       ],
       [
         "2026-12-06T18",
@@ -257,12 +242,12 @@
       ],
       [
         "2026-12-06T21",
-        7,
-        "fair_night"
+        8,
+        "partlycloudy_night"
       ],
       [
         "2026-12-06T22",
-        7,
+        8,
         "partlycloudy_night"
       ],
       [
@@ -272,8 +257,23 @@
       ],
       [
         "2026-12-07T00",
+        7,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-07T01",
+        6,
+        "cloudy"
+      ],
+      [
+        "2026-12-07T02",
         6,
         "partlycloudy_night"
+      ],
+      [
+        "2026-12-07T03",
+        6,
+        "cloudy"
       ]
     ]
   },
@@ -298,8 +298,65 @@
       "items": []
     },
     "international": {
-      "label": "No recent headlines found",
-      "items": []
+      "label": "Last 24 hours",
+      "items": [
+        {
+          "title": "Wild Jesper Wallstedt becomes 19th NHL goalie to score a goal",
+          "url": "https://www.aol.com/articles/wilds-jesper-wallstedt-becomes-19th-072101000.html",
+          "source": "aol.com",
+          "date": "20261204T110000Z",
+          "lang": "English"
+        },
+        {
+          "title": "NHL roundup: J . T . Miller, Alexis Lafreniere lead Ranger 10 - 3 rout of Sharks",
+          "url": "http://www.cambodiantimes.com/news/279483226/nhl-roundup-jt-miller-alexis-lafreniere-lead-rangers-10-3-rout-of-sharks",
+          "source": "cambodiantimes.com",
+          "date": "20261204T110000Z",
+          "lang": "English"
+        },
+        {
+          "title": "PNG Bilums get special visit | The National",
+          "url": "https://www.thenational.com.pg/png-bilums-get-special-visit/",
+          "source": "thenational.com.pg",
+          "date": "20261204T110000Z",
+          "lang": "English"
+        },
+        {
+          "title": "AccessifyLabs Launches AccessifyOS to Find, Fix and Prove Digital Accessibility in One Place",
+          "url": "http://www.cambodiantimes.com/news/279482964/accessifylabs-launches-accessifyos-to-find-fix-and-prove-digital-accessibility-in-one-place",
+          "source": "cambodiantimes.com",
+          "date": "20261204T063000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Public Safety - Week of December 4, 2026",
+          "url": "https://www.fairfaxtimes.com/articles/public_safety/public-safety---week-of-december-4-2026/article_cb552149-0f4a-4d44-a39b-46f5bdf403c5.html",
+          "source": "fairfaxtimes.com",
+          "date": "20261204T063000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Cowboys, Seahawks aim to rebound from tough losses",
+          "url": "https://www.thescore1260.com/2026/12/03/cowboys-seahawks-aim-to-rebound-from-tough-losses/",
+          "source": "thescore1260.com",
+          "date": "20261204T061500Z",
+          "lang": "English"
+        },
+        {
+          "title": "Shakur Stevenson Returns To Matchroom Ahead Of Muratalla Deadline",
+          "url": "https://www.boxingnews24.com/2026/12/shakur-stevenson-returns-to-matchroom-ahead-of-muratalla-deadline/",
+          "source": "boxingnews24.com",
+          "date": "20261204T061500Z",
+          "lang": "English"
+        },
+        {
+          "title": "Barnegat community holds candlelight vigil for fallen Officer Evan Sands",
+          "url": "https://www.fox29.com/news/barnegat-community-holds-candlelight-vigil-fallen-officer-evan-sands",
+          "source": "fox29.com",
+          "date": "20261204T061500Z",
+          "lang": "English"
+        }
+      ]
     }
   }
 }
