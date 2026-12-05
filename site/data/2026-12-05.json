@@ -1,0 +1,305 @@
+{
+  "date": "2026-12-05",
+  "updated": "2026-12-05T01:01:30.775Z",
+  "qid": "Q785",
+  "name": "Jersey",
+  "status": "British Crown Dependency",
+  "officialName": "Jersey",
+  "code": "JE",
+  "flag": {
+    "svg": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag%20of%20Jersey.svg",
+    "alt": "Flag of Jersey"
+  },
+  "facts": {
+    "Capital": "Saint Helier",
+    "Continent": "Europe",
+    "Population": "103,267",
+    "Area": "118 km²",
+    "Languages": "English, Jèrriais, Jersey Legal French",
+    "Currency": "Jersey pound, pound sterling",
+    "Time zones": "Greenwich Mean Time, UTC+00:00, Western European Time",
+    "Calling code": "+44"
+  },
+  "map": "https://www.openstreetmap.org/?mlat=49.19&mlon=-2.11#map=5/49.19/-2.11",
+  "center": [
+    49.19,
+    -2.11
+  ],
+  "neighbours": [],
+  "capital": {
+    "name": "Saint Helier",
+    "lat": 49.185833333,
+    "lon": -2.11,
+    "tz": "Europe/Jersey"
+  },
+  "weather": {
+    "source": "MET Norway",
+    "hours": [
+      [
+        "2026-12-05T01",
+        11,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-05T02",
+        10,
+        "fair_night"
+      ],
+      [
+        "2026-12-05T03",
+        10,
+        "fair_night"
+      ],
+      [
+        "2026-12-05T04",
+        10,
+        "fair_night"
+      ],
+      [
+        "2026-12-05T05",
+        9,
+        "fair_night"
+      ],
+      [
+        "2026-12-05T06",
+        9,
+        "fair_night"
+      ],
+      [
+        "2026-12-05T07",
+        9,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-05T08",
+        9,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-05T09",
+        8,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-05T10",
+        8,
+        "fog"
+      ],
+      [
+        "2026-12-05T11",
+        7,
+        "fog"
+      ],
+      [
+        "2026-12-05T12",
+        7,
+        "fog"
+      ],
+      [
+        "2026-12-05T13",
+        8,
+        "cloudy"
+      ],
+      [
+        "2026-12-05T14",
+        8,
+        "cloudy"
+      ],
+      [
+        "2026-12-05T15",
+        9,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-05T16",
+        10,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-05T17",
+        10,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-05T18",
+        10,
+        "fair_night"
+      ],
+      [
+        "2026-12-05T19",
+        9,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-05T20",
+        10,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-05T21",
+        10,
+        "cloudy"
+      ],
+      [
+        "2026-12-05T22",
+        10,
+        "cloudy"
+      ],
+      [
+        "2026-12-05T23",
+        10,
+        "cloudy"
+      ],
+      [
+        "2026-12-06T00",
+        10,
+        "cloudy"
+      ],
+      [
+        "2026-12-06T01",
+        9,
+        "cloudy"
+      ],
+      [
+        "2026-12-06T02",
+        8,
+        "cloudy"
+      ],
+      [
+        "2026-12-06T03",
+        8,
+        "cloudy"
+      ],
+      [
+        "2026-12-06T04",
+        8,
+        "cloudy"
+      ],
+      [
+        "2026-12-06T05",
+        8,
+        "cloudy"
+      ],
+      [
+        "2026-12-06T06",
+        8,
+        "cloudy"
+      ],
+      [
+        "2026-12-06T07",
+        8,
+        "cloudy"
+      ],
+      [
+        "2026-12-06T08",
+        8,
+        "cloudy"
+      ],
+      [
+        "2026-12-06T09",
+        8,
+        "cloudy"
+      ],
+      [
+        "2026-12-06T10",
+        8,
+        "cloudy"
+      ],
+      [
+        "2026-12-06T11",
+        8,
+        "cloudy"
+      ],
+      [
+        "2026-12-06T12",
+        8,
+        "cloudy"
+      ],
+      [
+        "2026-12-06T13",
+        8,
+        "cloudy"
+      ],
+      [
+        "2026-12-06T14",
+        9,
+        "cloudy"
+      ],
+      [
+        "2026-12-06T15",
+        9,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-06T16",
+        8,
+        "fair_night"
+      ],
+      [
+        "2026-12-06T17",
+        8,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-06T18",
+        8,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-06T19",
+        8,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-06T20",
+        8,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-06T21",
+        7,
+        "fair_night"
+      ],
+      [
+        "2026-12-06T22",
+        7,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-06T23",
+        7,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-07T00",
+        6,
+        "partlycloudy_night"
+      ]
+    ]
+  },
+  "summary": {
+    "extract": "Jersey, officially the Bailiwick of Jersey, is an autonomous and self-governing British Crown Dependency in Northwestern Europe 14 miles (23 km) off the Cotentin Peninsula of north-west France. At 45 square miles (120 km2), the main island, Jersey, is the largest of the Channel Islands. Although not a sovereign state, Jersey has its own legal, fiscal and governmental systems; on that basis, it is regarded as a small nation or island country. Jersey's territory also includes some surrounding uninhabited islands and rocks. As of 2021, the island had a population of 103,267.",
+    "url": "https://en.wikipedia.org/wiki/Jersey"
+  },
+  "history": {
+    "title": "History of Jersey",
+    "paragraphs": [
+      "Jersey – the largest of the Channel Islands – has been an island for around 6,000 years. Early inhabitation is evidenced by various neolithic monuments and hoards. In the 10th century, Jersey became part of Normandy. When the Normans conquered England in the 11th century, Jersey remained a part of the Duchy of Normandy, but when Normandy and England were finally split in the 13th century, the Channel Islands remained loyal to the English Crown, splitting Jersey politically from mainland Normandy.",
+      "Due to the English kings' continuing claim to the Duchy of Normandy, Jersey's Norman political and legal structures remained after the split, which led to the establishment of self-governance as a Crown Dependency. Between the 11th and 15th centuries, political tensions between England and France placed Jersey at the frontline of frequent wars.",
+      "During the Tudor period, the English Crown split from the Roman Church and immigration to the island of French religious refugees led to the establishment of Calvinism as the major religion of the island. In 1617, the Privy Council separated the powers of Governor and Bailiff, establishing that the Bailiff had sole jurisdiction over justice and civil affairs in the island. During the English Civil War, Jersey remained more loyal to the Crown due to the loyalties of the de Carteret family, though the island was eventually captured by Parliamentarian forces. After restoration, the de Carterets were gifted land in the American colonies, establishing New Jersey.",
+      "In the 18th century, Jersey experienced bouts of unrest, culminating in the Corn Riots of 1769. As a result, legislative power was concentrated in the States in 1771, stripping the Royal Court of its lawmaking abilities. Island politics was then split between the Magot and Charlot parties through much of the 19th century. In 1781, the island was invaded by the French, but was defeated by an army led by Major Francis Peirson in the Battle of Jersey. From 1815, new peace with the French meant the island lost strategic military value. Improvements in transport infrastructure led to non-political increased links with the United Kingdom. Alongside this, a rising sense of British nationalism led the island's culture, which had previously retained many Norman-French qualities, to become highly anglicised.",
+      "The islands were away from the frontline of the First World War, but during the Second World War, the Channel Islands were the only part of the British Isles to be occupied by enemy forces. From 1940 to 1945, Jersey was occupied by German forces. The islands were liberated on 9 May 1945, which is still celebrated as the island's national day. After liberation, the island became a popular tourist destination and has become a major offshore finance centre."
+    ],
+    "url": "https://en.wikipedia.org/wiki/History_of_Jersey"
+  },
+  "news": {
+    "local": {
+      "label": "No recent headlines found",
+      "items": []
+    },
+    "international": {
+      "label": "No recent headlines found",
+      "items": []
+    }
+  }
+}
