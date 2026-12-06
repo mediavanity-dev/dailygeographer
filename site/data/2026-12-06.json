@@ -1,0 +1,445 @@
+{
+  "date": "2026-12-06",
+  "updated": "2026-12-06T00:11:32.879Z",
+  "qid": "Q1041",
+  "name": "Senegal",
+  "status": "UN member state",
+  "officialName": "Republic of Senegal",
+  "code": "SN",
+  "flag": {
+    "svg": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag%20of%20Senegal.svg",
+    "alt": "Flag of Senegal"
+  },
+  "facts": {
+    "Capital": "Dakar",
+    "Continent": "Africa",
+    "Population": "16,876,720",
+    "Area": "196,722 km²",
+    "Languages": "Badyara, Balanta, French, Wolof",
+    "Currency": "West African CFA franc",
+    "Time zones": "Africa/Dakar, UTC+00:00",
+    "Calling code": "+221"
+  },
+  "map": "https://www.openstreetmap.org/?mlat=14.366667&mlon=-14.283333#map=5/14.366667/-14.283333",
+  "center": [
+    14.366667,
+    -14.283333
+  ],
+  "neighbours": [
+    {
+      "code": "GN",
+      "name": "Guinea"
+    },
+    {
+      "code": "GW",
+      "name": "Guinea-Bissau"
+    },
+    {
+      "code": "ML",
+      "name": "Mali"
+    },
+    {
+      "code": "MR",
+      "name": "Mauritania"
+    },
+    {
+      "code": "GM",
+      "name": "The Gambia"
+    }
+  ],
+  "capital": {
+    "name": "Dakar",
+    "lat": 14.672555555,
+    "lon": -17.432,
+    "tz": "Africa/Dakar"
+  },
+  "hello": {
+    "text": "Nanga def?",
+    "lang": "Wolof",
+    "note": "how are you?"
+  },
+  "weather": {
+    "source": "MET Norway",
+    "hours": [
+      [
+        "2026-12-06T00",
+        25,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-06T01",
+        25,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-06T02",
+        24,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-06T03",
+        24,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-06T04",
+        24,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-06T05",
+        23,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-06T06",
+        23,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-06T07",
+        23,
+        "fair_day"
+      ],
+      [
+        "2026-12-06T08",
+        22,
+        "fair_day"
+      ],
+      [
+        "2026-12-06T09",
+        23,
+        "fair_day"
+      ],
+      [
+        "2026-12-06T10",
+        24,
+        "fair_day"
+      ],
+      [
+        "2026-12-06T11",
+        25,
+        "fair_day"
+      ],
+      [
+        "2026-12-06T12",
+        26,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-06T13",
+        27,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-06T14",
+        27,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-06T15",
+        27,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-06T16",
+        27,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-06T17",
+        27,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-06T18",
+        26,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-06T19",
+        25,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-06T20",
+        25,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-06T21",
+        25,
+        "fair_night"
+      ],
+      [
+        "2026-12-06T22",
+        25,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-06T23",
+        24,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-07T00",
+        24,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-07T01",
+        24,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-07T02",
+        24,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-07T03",
+        24,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-07T04",
+        24,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-07T05",
+        23,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-07T06",
+        23,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-07T07",
+        23,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-07T08",
+        23,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-07T09",
+        23,
+        "fair_day"
+      ],
+      [
+        "2026-12-07T10",
+        25,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-07T11",
+        26,
+        "fair_day"
+      ],
+      [
+        "2026-12-07T12",
+        27,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-07T13",
+        27,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-07T14",
+        28,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-07T15",
+        28,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-07T16",
+        27,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-07T17",
+        26,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-07T18",
+        26,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-07T19",
+        25,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-07T20",
+        25,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-07T21",
+        25,
+        "cloudy"
+      ],
+      [
+        "2026-12-07T22",
+        25,
+        "cloudy"
+      ],
+      [
+        "2026-12-07T23",
+        25,
+        "partlycloudy_night"
+      ]
+    ]
+  },
+  "summary": {
+    "extract": "Senegal, officially the Republic of Senegal, is the westernmost country of mainland West Africa, situated along the Atlantic Ocean coast. It borders Mauritania to the north, Mali to the east, Guinea to the southeast and Guinea-Bissau to the southwest. Senegal nearly surrounds the Gambia, a country occupying a narrow strip of land along the banks of the Gambia River, which separates Senegal's southern region of Casamance from the rest of the country. It also shares a maritime border with Cape Verde. The capital and largest city of Senegal is Dakar.",
+    "url": "https://en.wikipedia.org/wiki/Senegal"
+  },
+  "history": {
+    "title": "History of Senegal",
+    "paragraphs": [
+      "The history of Senegal is commonly divided into a number of periods, encompassing the prehistoric era, the precolonial period, colonialism, and the contemporary era."
+    ],
+    "url": "https://en.wikipedia.org/wiki/History_of_Senegal"
+  },
+  "news": {
+    "local": {
+      "label": "Last 7 days",
+      "items": [
+        {
+          "title": "Présidentielle en Gambie: au MacCarthy Square de Banjul, les électeurs appellent au calme et à la transparence",
+          "url": "http://www.seneweb.com/fr/news/Afrique/presidentielle-en-gambie-au-maccarthy-square-de-banjul-les-electeurs-appellent-au-calme-et-a-la-transparence_n_999005585.html",
+          "source": "seneweb.com",
+          "date": "20261205T123000Z",
+          "lang": "French"
+        },
+        {
+          "title": "Présidentielle en Gambie: Joseph Colley signale une forte affluence dans les bureaux de vote visités",
+          "url": "https://www.seneweb.com/fr/news/Afrique/presidentielle-en-gambie-joseph-colley-signale-une-forte-affluence-dans-les-bureaux-de-vote-visites_n_999005597.html",
+          "source": "seneweb.com",
+          "date": "20261205T123000Z",
+          "lang": "French"
+        },
+        {
+          "title": "​Guédiawaye: trois ans ferme requis contre un directeur d  école qui se faisait passer pour un commandant de gendarmerie",
+          "url": "https://www.pressafrik.com/%e2%80%8bGuediawaye-trois-ans-ferme-requis-contre-un-directeur-d-ecole-qui-se-faisait-passer-pour-un-commandant-de-gendarmerie_a315536.html",
+          "source": "pressafrik.com",
+          "date": "20261204T110000Z",
+          "lang": "French"
+        },
+        {
+          "title": "CAF Awards: la FSF conteste les trophées marocains après le verdict du TAS",
+          "url": "https://senego.com/caf-awards-la-fsf-conteste-les-trophees-marocains-apres-le-verdict-du-tas_2031312.html",
+          "source": "senego.com",
+          "date": "20261204T061500Z",
+          "lang": "French"
+        },
+        {
+          "title": "Le Quotidien: « Motsepe couronne les Marocains », colère au Sénégal après les CAF Awards",
+          "url": "https://senego.com/le-quotidien-motsepe-couronne-les-marocains-colere-au-senegal-apres-les-caf-awards_2031361.html",
+          "source": "senego.com",
+          "date": "20261204T061500Z",
+          "lang": "French"
+        },
+        {
+          "title": "Hydrocarbures: le groupe Energean affiche ses ambitions dinvestissement au Sénégal",
+          "url": "https://www.leral.net/Hydrocarbures-le-groupe-Energean-affiche-ses-ambitions-d-investissement-au-Senegal_a412505.html",
+          "source": "leral.net",
+          "date": "20261204T013000Z",
+          "lang": "French"
+        },
+        {
+          "title": "Gaza face à lhiver: lONU presse Israël de faciliter lacheminement de laide humanitaire",
+          "url": "https://www.leral.net/Gaza-face-a-l-hiver-l-ONU-presse-Israel-de-faciliter-l-acheminement-de-l-aide-humanitaire_a412501.html",
+          "source": "leral.net",
+          "date": "20261204T013000Z",
+          "lang": "French"
+        },
+        {
+          "title": "Être femme dans une pirogue surchargée: lautre réalité des traversées migratoires",
+          "url": "https://xalimasn.com/2026/12/03/etre-femme-dans-une-pirogue-surchargee-lautre-realite-des-traversees-migratoires/",
+          "source": "xalimasn.com",
+          "date": "20261203T233000Z",
+          "lang": "French"
+        }
+      ]
+    },
+    "international": {
+      "label": "No recent headlines found",
+      "items": []
+    },
+    "google": {
+      "label": "Top stories, SN:fr edition",
+      "items": [
+        {
+          "title": "Présidentielle en Gambie: après un vote dans le calme et marqué par l’affluence, place au décompte",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOSUNvc2x3eTVSN3pFcE5FUktqTFNLUVdlcVEwQi0ycnlVX1dMVk1JTjB1NkRJVkk2alB2RnY1M2JwMEN6ZU9iVk40TTkwOXdsWVdNZW1BZEJmYzlLR1NyX3oxS2JYWlpoel8tNjZsWTJ2aGVVTTJfeUNXeWItT3RpdUNqbjRoMEk0cXh2QmEzYnJGZUh5QTg1clQ2US1MOHhJLVc2Si1xUS1WQkZSc1FaRGxCNkRYS1ZwUjdMTndMdWhJTGoxSFlPQTdqNDVhcnEyQ1diQUszXzBOUFBudXFLbVV6cGRFVDlwaGxr?oc=5",
+          "source": "rfi.fr",
+          "date": "2026-12-05T21:28:12.000Z",
+          "lang": "French"
+        },
+        {
+          "title": "Saint-Louis : la base navale mobilisée, 1 350 migrants ramenés à terre en neuf jours",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWFdNdHZFaUZLb3drNHNaajNfbW81UVhfS2NDN1BRUDAxc29xSUt5VjBVWTZTSWFFRkI1aDZYOFFfTW9Kc2JXQzM1Sld5UXMtZGkzQlR6WHRUa29nRkdCTGFoSFlXRmp6Wjh1Z19XVmZueGdwaUE2NFF6N25VZzBRSXF3M28zWDd0SGcyVFpWNHpYOFZBalhLMEN2amtyWUVlN1hZSTdDendVeWF3M21vMDg5MV9wRjJ1VkE?oc=5",
+          "source": "ndarinfo.com",
+          "date": "2026-12-03T15:29:00.000Z",
+          "lang": "French"
+        },
+        {
+          "title": "Sénégal: les survivants des pirogues parties vers les Canaries accueillis à Bargny",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPOG9fUHlMR0JiaE5ZeTBuWlJIekdOYWsxUFktTDhVZGRITVFyWEtVQjY3WXhlVS1SVW1vXzAxUmpXSTM2NGdZS1NhTm1RQkFOcUlxZDlsSmI5cVd2Qnp0TWtBc3hMcmg5aHhxMzdKODE3SHpRSVR4RVE0YjEwN19HTXFONjJ0TEVyUkdVTXlOOWtaeWZnWHM4TDZ1RXVEakJUMkJSS3Q4VEg1THpIRnFiQXhqckdDRTM5cktYc04wUGctU3hKdk80YXlaYzFKSDlR?oc=5",
+          "source": "rfi.fr",
+          "date": "2026-12-04T22:00:28.000Z",
+          "lang": "French"
+        },
+        {
+          "title": "TikTok retire des vidéos sur l'émigration clandestine après une plainte du Sénégal",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOd1RheTBJZXJ2SS1qMllabGFRVTVzS3F3Ym5XOGtzWnJVdmxYQzJqeDVSWU9NS2U3SDAteDVOZC1tMmo4SEo0SUVhU3JyVzJ4blA4cnBPSjJtbWlyaUxvcWxrUV9yMDBxQjc3ejNIUk50UnZKeUFiRkxXb0pCZmRRY3JXcDFOajBMZVFSU3JBLTJPbHY4anJHeDZtbl9Ja1hzYVB2aElPdTNIOGQxVllDUHJqVWJCQ0xLOG9hbUZKa0pXeC02NE81RFdB?oc=5",
+          "source": "information.tv5monde.com",
+          "date": "2026-12-04T19:11:00.000Z",
+          "lang": "French"
+        },
+        {
+          "title": "Sénégal : la modernisation de la justice passe aussi par la revalorisation des greffiers",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTVJMQTdrMUZJWmNQai1rNUZDaXBQN0pjNXQ5SVBsSlZPdndPbE9qZE43T2hpTU5iQXlVRjJ5VHRxS0ZCUnVkOC1rVEVjYnpNdHFzYTRSa0lRT2MzNGc3b2JNX2dVanBNcDFCUHFMZFpLUW1WQm1MQmpfYTlhclhOQ283X2JsV0tCczdmSEl3cG1QLWtUUzVCVzg1SUtMZ09JMDV1N095azFCYnV3REUyRkYxY1JIQS1aSHI1Wll3?oc=5",
+          "source": "fr.apanews.net",
+          "date": "2026-12-05T16:21:13.000Z",
+          "lang": "French"
+        },
+        {
+          "title": "ADMINISTRATION FONCIÈRE : LES DOMAINES ET LE CADASTRE DÉSORMAIS SÉPARÉS DE LA DGID",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZXVKb1NqZDhXVXM3cTVTUXVsQmVUWng4MnpRWEdydlZyVEtVRm9WZ0RLNUhjcjVUREpRUnU5S2lTaUx5N2VSQ0h6OEtxVXFiVTdseDFGUU14eW90WXdKYkhXOTJGQzJQVlVaSHpKb2R3WXozR3hkNFh1MV9sRTE3R3YybGF1LXFrV1YtbENhaEYwNXZpZTExZ04yZk10OVdwMjVmaGU1OVpid1UzSXlWSnJFMkl4bVBNTHFnWTFLVEV5QnM?oc=5",
+          "source": "rts.sn",
+          "date": "2026-12-05T16:11:43.000Z",
+          "lang": "French"
+        },
+        {
+          "title": "Week-end OHADA à l’UCAD : juristes et praticiens confrontent le droit des affaires au numérique",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZFdRaUZOU2JQT1FkTklEblZVTnFIRFYxUVpONi02WlozSWhtVVVBU0IxS1JJWWRFNlFfVmpXWDZVUjNka3F2dUYxeS02Q2Q0TTd0cjl3MWhOQ2NiTGRWdG8tbklaQnJxQjRNMkVjbmhkMjhKWk5kak1EaWNfYzFPakFaRFh3RXFTckRxUlZ2alRmYjdVWU45QlNJUFM?oc=5",
+          "source": "socialnetlink.org",
+          "date": "2026-12-05T23:29:22.000Z",
+          "lang": "French"
+        },
+        {
+          "title": "Dakhla : le rapatriement de 2 800 Sénégalais débute lundi avec onze rotations aériennes",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSDNOeUNnbjkzU3c4dUZBcmpYMkNuUWVoaTVLdVhQVXdBbXRaODZfeVNUY19sdVktYUdIV2RNUTIxV2xLbzJTbjJ6VTRBbDRVSE1YSzEzemlxbHh2R1U3Ynp2dXB4TWc0WUFsSm8ta0phTEtFaHJielR1RUNaOTRwYkNwanNsYl81RnNiZmhudzlyMVFwb09VS1l1WXZPWjl2LUhPVUwzMlVycVhuWE1NOE4tZDhzSXAzTklhTlJvMA?oc=5",
+          "source": "ndarinfo.com",
+          "date": "2026-12-05T06:34:00.000Z",
+          "lang": "French"
+        }
+      ]
+    }
+  }
+}

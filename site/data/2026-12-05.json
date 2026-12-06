@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated": "2026-12-05T15:39:14.555Z",
+  "updated": "2026-12-06T00:05:40.191Z",
   "qid": "Q785",
   "name": "Jersey",
   "status": "British Crown Dependency",
@@ -36,51 +36,6 @@
     "source": "MET Norway",
     "hours": [
       [
-        "2026-12-05T15",
-        8,
-        "cloudy"
-      ],
-      [
-        "2026-12-05T16",
-        9,
-        "cloudy"
-      ],
-      [
-        "2026-12-05T17",
-        9,
-        "cloudy"
-      ],
-      [
-        "2026-12-05T18",
-        9,
-        "cloudy"
-      ],
-      [
-        "2026-12-05T19",
-        9,
-        "cloudy"
-      ],
-      [
-        "2026-12-05T20",
-        10,
-        "cloudy"
-      ],
-      [
-        "2026-12-05T21",
-        10,
-        "partlycloudy_night"
-      ],
-      [
-        "2026-12-05T22",
-        10,
-        "cloudy"
-      ],
-      [
-        "2026-12-05T23",
-        11,
-        "cloudy"
-      ],
-      [
         "2026-12-06T00",
         10,
         "cloudy"
@@ -112,27 +67,27 @@
       ],
       [
         "2026-12-06T06",
-        8,
+        9,
         "cloudy"
       ],
       [
         "2026-12-06T07",
-        8,
+        9,
         "cloudy"
       ],
       [
         "2026-12-06T08",
-        8,
+        9,
         "cloudy"
       ],
       [
         "2026-12-06T09",
-        8,
+        9,
         "cloudy"
       ],
       [
         "2026-12-06T10",
-        8,
+        9,
         "cloudy"
       ],
       [
@@ -167,13 +122,13 @@
       ],
       [
         "2026-12-06T17",
-        9,
-        "cloudy"
+        8,
+        "partlycloudy_night"
       ],
       [
         "2026-12-06T18",
         8,
-        "partlycloudy_night"
+        "cloudy"
       ],
       [
         "2026-12-06T19",
@@ -192,7 +147,7 @@
       ],
       [
         "2026-12-06T22",
-        8,
+        7,
         "partlycloudy_night"
       ],
       [
@@ -208,7 +163,7 @@
       [
         "2026-12-07T01",
         7,
-        "cloudy"
+        "partlycloudy_night"
       ],
       [
         "2026-12-07T02",
@@ -223,17 +178,17 @@
       [
         "2026-12-07T04",
         7,
-        "partlycloudy_night"
+        "cloudy"
       ],
       [
         "2026-12-07T05",
         7,
-        "partlycloudy_night"
+        "cloudy"
       ],
       [
         "2026-12-07T06",
         7,
-        "partlycloudy_night"
+        "cloudy"
       ],
       [
         "2026-12-07T07",
@@ -242,23 +197,23 @@
       ],
       [
         "2026-12-07T08",
-        6,
+        7,
         "partlycloudy_day"
       ],
       [
         "2026-12-07T09",
-        6,
-        "partlycloudy_day"
+        7,
+        "cloudy"
       ],
       [
         "2026-12-07T10",
-        6,
-        "partlycloudy_day"
+        7,
+        "cloudy"
       ],
       [
         "2026-12-07T11",
-        6,
-        "fog"
+        7,
+        "cloudy"
       ],
       [
         "2026-12-07T12",
@@ -268,12 +223,57 @@
       [
         "2026-12-07T13",
         7,
-        "partlycloudy_day"
+        "fair_day"
       ],
       [
         "2026-12-07T14",
         7,
-        "partlycloudy_day"
+        "fair_day"
+      ],
+      [
+        "2026-12-07T15",
+        7,
+        "fair_day"
+      ],
+      [
+        "2026-12-07T16",
+        7,
+        "fair_night"
+      ],
+      [
+        "2026-12-07T17",
+        7,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-07T18",
+        8,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-07T19",
+        8,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-07T20",
+        8,
+        "cloudy"
+      ],
+      [
+        "2026-12-07T21",
+        9,
+        "cloudy"
+      ],
+      [
+        "2026-12-07T22",
+        9,
+        "cloudy"
+      ],
+      [
+        "2026-12-07T23",
+        9,
+        "cloudy"
       ]
     ]
   },
@@ -301,59 +301,59 @@
       "label": "Last 24 hours",
       "items": [
         {
-          "title": "Wild Jesper Wallstedt becomes 19th NHL goalie to score a goal",
-          "url": "https://www.aol.com/articles/wilds-jesper-wallstedt-becomes-19th-072101000.html",
-          "source": "aol.com",
-          "date": "20261204T110000Z",
+          "title": "Julianne Moore Makes a Scene at The Debut Logan Center Special Screening – Chicago Maroon",
+          "url": "https://chicagomaroon.com/55373/artsandculture/julianne-moore-makes-a-scene-at-the-debuts-logan-center-special-screening/",
+          "source": "chicagomaroon.com",
+          "date": "20261205T213000Z",
           "lang": "English"
         },
         {
-          "title": "NHL roundup: J . T . Miller, Alexis Lafreniere lead Ranger 10 - 3 rout of Sharks",
-          "url": "http://www.cambodiantimes.com/news/279483226/nhl-roundup-jt-miller-alexis-lafreniere-lead-rangers-10-3-rout-of-sharks",
-          "source": "cambodiantimes.com",
-          "date": "20261204T110000Z",
+          "title": "Classic HBO Shows That Made Sunday Nights Must - Watch TV",
+          "url": "https://www.theroot.com/these-classic-hbo-shows-made-sunday-nights-must-watch-t-2000138054",
+          "source": "theroot.com",
+          "date": "20261205T213000Z",
           "lang": "English"
         },
         {
-          "title": "PNG Bilums get special visit | The National",
-          "url": "https://www.thenational.com.pg/png-bilums-get-special-visit/",
-          "source": "thenational.com.pg",
-          "date": "20261204T110000Z",
+          "title": "USC business school to teach course on Beyoncé",
+          "url": "https://nypost.com/2026/12/05/us-news/uscs-business-school-to-teach-course-on-beyonce/",
+          "source": "nypost.com",
+          "date": "20261205T213000Z",
           "lang": "English"
         },
         {
-          "title": "AccessifyLabs Launches AccessifyOS to Find, Fix and Prove Digital Accessibility in One Place",
-          "url": "http://www.cambodiantimes.com/news/279482964/accessifylabs-launches-accessifyos-to-find-fix-and-prove-digital-accessibility-in-one-place",
-          "source": "cambodiantimes.com",
-          "date": "20261204T063000Z",
+          "title": "A night out before the Pearl Harbor attack 85 years ago may have saved an Army private life",
+          "url": "http://www.dailyadvance.com/news/national/a-night-out-before-the-pearl-harbor-attack-85-years-ago-may-have-saved-an/article_0f8d08ce-3f52-52c9-bdec-dca37474aaac.html",
+          "source": "dailyadvance.com",
+          "date": "20261205T123000Z",
           "lang": "English"
         },
         {
-          "title": "Public Safety - Week of December 4, 2026",
-          "url": "https://www.fairfaxtimes.com/articles/public_safety/public-safety---week-of-december-4-2026/article_cb552149-0f4a-4d44-a39b-46f5bdf403c5.html",
-          "source": "fairfaxtimes.com",
-          "date": "20261204T063000Z",
+          "title": "A little easier this time | Journal Review",
+          "url": "http://www.journalreview.com/stories/a-little-easier-this-time,417134",
+          "source": "journalreview.com",
+          "date": "20261205T123000Z",
           "lang": "English"
         },
         {
-          "title": "Cowboys, Seahawks aim to rebound from tough losses",
-          "url": "https://www.thescore1260.com/2026/12/03/cowboys-seahawks-aim-to-rebound-from-tough-losses/",
-          "source": "thescore1260.com",
-          "date": "20261204T061500Z",
+          "title": "Local advocates seek to overturn prohibition on raw milk sales",
+          "url": "https://www.thewesterlysun.com/news/local-advocates-seek-to-overturn-prohibition-on-raw-milk-sales/article_b5bae37a-2855-4de3-a168-8309d87e6ac1.html",
+          "source": "thewesterlysun.com",
+          "date": "20261205T123000Z",
           "lang": "English"
         },
         {
-          "title": "Shakur Stevenson Returns To Matchroom Ahead Of Muratalla Deadline",
-          "url": "https://www.boxingnews24.com/2026/12/shakur-stevenson-returns-to-matchroom-ahead-of-muratalla-deadline/",
-          "source": "boxingnews24.com",
-          "date": "20261204T061500Z",
+          "title": "Confessions of a Panicking - Class Parent",
+          "url": "https://www.newyorker.com/culture/the-weekend-essay/confessions-of-a-panicking-class-parent",
+          "source": "newyorker.com",
+          "date": "20261205T123000Z",
           "lang": "English"
         },
         {
-          "title": "Barnegat community holds candlelight vigil for fallen Officer Evan Sands",
-          "url": "https://www.fox29.com/news/barnegat-community-holds-candlelight-vigil-fallen-officer-evan-sands",
-          "source": "fox29.com",
-          "date": "20261204T061500Z",
+          "title": "25 years of  K3G: Recreated Raichand mansion brings iconic pop - culture moments back to life",
+          "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/25-years-of-k3g-recreated-raichand-mansion-brings-iconic-pop-culture-moments-back-to-life/articleshow/136479127.cms",
+          "source": "timesofindia.indiatimes.com",
+          "date": "20261205T123000Z",
           "lang": "English"
         }
       ]
