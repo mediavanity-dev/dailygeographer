@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "updated": "2026-12-06T00:11:32.879Z",
+  "updated": "2026-12-06T03:43:46.771Z",
   "qid": "Q1041",
   "name": "Senegal",
   "status": "UN member state",
@@ -62,21 +62,6 @@
     "source": "MET Norway",
     "hours": [
       [
-        "2026-12-06T00",
-        25,
-        "clearsky_night"
-      ],
-      [
-        "2026-12-06T01",
-        25,
-        "clearsky_night"
-      ],
-      [
-        "2026-12-06T02",
-        24,
-        "clearsky_night"
-      ],
-      [
         "2026-12-06T03",
         24,
         "clearsky_night"
@@ -84,7 +69,7 @@
       [
         "2026-12-06T04",
         24,
-        "partlycloudy_night"
+        "clearsky_night"
       ],
       [
         "2026-12-06T05",
@@ -99,17 +84,17 @@
       [
         "2026-12-06T07",
         23,
-        "fair_day"
+        "clearsky_day"
       ],
       [
         "2026-12-06T08",
-        22,
+        23,
         "fair_day"
       ],
       [
         "2026-12-06T09",
         23,
-        "fair_day"
+        "clearsky_day"
       ],
       [
         "2026-12-06T10",
@@ -119,7 +104,7 @@
       [
         "2026-12-06T11",
         25,
-        "fair_day"
+        "partlycloudy_day"
       ],
       [
         "2026-12-06T12",
@@ -148,7 +133,7 @@
       ],
       [
         "2026-12-06T17",
-        27,
+        26,
         "clearsky_day"
       ],
       [
@@ -159,12 +144,12 @@
       [
         "2026-12-06T19",
         25,
-        "clearsky_night"
+        "fair_night"
       ],
       [
         "2026-12-06T20",
         25,
-        "clearsky_night"
+        "fair_night"
       ],
       [
         "2026-12-06T21",
@@ -178,7 +163,7 @@
       ],
       [
         "2026-12-06T23",
-        24,
+        25,
         "partlycloudy_night"
       ],
       [
@@ -229,21 +214,21 @@
       [
         "2026-12-07T09",
         23,
-        "fair_day"
+        "cloudy"
       ],
       [
         "2026-12-07T10",
-        25,
-        "clearsky_day"
+        24,
+        "cloudy"
       ],
       [
         "2026-12-07T11",
-        26,
-        "fair_day"
+        24,
+        "clearsky_day"
       ],
       [
         "2026-12-07T12",
-        27,
+        26,
         "partlycloudy_day"
       ],
       [
@@ -253,12 +238,12 @@
       ],
       [
         "2026-12-07T14",
-        28,
+        27,
         "partlycloudy_day"
       ],
       [
         "2026-12-07T15",
-        28,
+        27,
         "partlycloudy_day"
       ],
       [
@@ -289,17 +274,32 @@
       [
         "2026-12-07T21",
         25,
-        "cloudy"
+        "partlycloudy_night"
       ],
       [
         "2026-12-07T22",
         25,
-        "cloudy"
+        "partlycloudy_night"
       ],
       [
         "2026-12-07T23",
         25,
-        "partlycloudy_night"
+        "fair_night"
+      ],
+      [
+        "2026-12-08T00",
+        25,
+        "lightrain"
+      ],
+      [
+        "2026-12-08T01",
+        25,
+        "cloudy"
+      ],
+      [
+        "2026-12-08T02",
+        25,
+        "cloudy"
       ]
     ]
   },
@@ -419,24 +419,24 @@
           "lang": "French"
         },
         {
+          "title": "Dakhla : le Sénégal annonce le calendrier du retour de ses ressortissants",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbUlqUjc5TEZhdTF6UWZ2dmZ4MjlNUWlYTWZYMkk4WG9qZXFpUnMtX25JMGk4dDVNWmtMZ0pLaWR0Z3JudjFMOHRONTdvZU9UbS1MYnhORHpYTExwbGp6VnpiZXZwTUhjYmwxdVB5Y1JNbFZFQXkzZjZRWjV1RXVucjluZ09vTHVydHNRZkQ0bGloRk5CMTRGQ0hLUWg4M01STEpZTllXWnRDV1BMV3c?oc=5",
+          "source": "thiesinfo.com",
+          "date": "2026-12-05T10:20:00.000Z",
+          "lang": "French"
+        },
+        {
+          "title": "Il ne faut pas nous tromper de colère",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBHaDNYQjlKaEl3LVZ0dEdVT05FZkZPUVlVU3E3ZWFUUUVSSFVHbF9nN1o3QnFHR1FIWUtENDVXR19PXzBEQlZ4SXRMSmN5NW45QXdLdnBJempGZ2haTVFuTmVOb3ptQ1VRc3ZjS2trNjJZcFE5bDV3bFln?oc=5",
+          "source": "seneplus.com",
+          "date": "2026-12-01T10:07:25.000Z",
+          "lang": "French"
+        },
+        {
           "title": "ADMINISTRATION FONCIÈRE : LES DOMAINES ET LE CADASTRE DÉSORMAIS SÉPARÉS DE LA DGID",
           "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZXVKb1NqZDhXVXM3cTVTUXVsQmVUWng4MnpRWEdydlZyVEtVRm9WZ0RLNUhjcjVUREpRUnU5S2lTaUx5N2VSQ0h6OEtxVXFiVTdseDFGUU14eW90WXdKYkhXOTJGQzJQVlVaSHpKb2R3WXozR3hkNFh1MV9sRTE3R3YybGF1LXFrV1YtbENhaEYwNXZpZTExZ04yZk10OVdwMjVmaGU1OVpid1UzSXlWSnJFMkl4bVBNTHFnWTFLVEV5QnM?oc=5",
           "source": "rts.sn",
           "date": "2026-12-05T16:11:43.000Z",
-          "lang": "French"
-        },
-        {
-          "title": "Week-end OHADA à l’UCAD : juristes et praticiens confrontent le droit des affaires au numérique",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZFdRaUZOU2JQT1FkTklEblZVTnFIRFYxUVpONi02WlozSWhtVVVBU0IxS1JJWWRFNlFfVmpXWDZVUjNka3F2dUYxeS02Q2Q0TTd0cjl3MWhOQ2NiTGRWdG8tbklaQnJxQjRNMkVjbmhkMjhKWk5kak1EaWNfYzFPakFaRFh3RXFTckRxUlZ2alRmYjdVWU45QlNJUFM?oc=5",
-          "source": "socialnetlink.org",
-          "date": "2026-12-05T23:29:22.000Z",
-          "lang": "French"
-        },
-        {
-          "title": "Dakhla : le rapatriement de 2 800 Sénégalais débute lundi avec onze rotations aériennes",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSDNOeUNnbjkzU3c4dUZBcmpYMkNuUWVoaTVLdVhQVXdBbXRaODZfeVNUY19sdVktYUdIV2RNUTIxV2xLbzJTbjJ6VTRBbDRVSE1YSzEzemlxbHh2R1U3Ynp2dXB4TWc0WUFsSm8ta0phTEtFaHJielR1RUNaOTRwYkNwanNsYl81RnNiZmhudzlyMVFwb09VS1l1WXZPWjl2LUhPVUwzMlVycVhuWE1NOE4tZDhzSXAzTklhTlJvMA?oc=5",
-          "source": "ndarinfo.com",
-          "date": "2026-12-05T06:34:00.000Z",
           "lang": "French"
         }
       ]
