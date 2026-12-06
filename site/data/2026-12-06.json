@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "updated": "2026-12-06T07:28:26.202Z",
+  "updated": "2026-12-06T20:32:38.961Z",
   "qid": "Q1041",
   "name": "Senegal",
   "status": "UN member state",
@@ -62,71 +62,6 @@
     "source": "MET Norway",
     "hours": [
       [
-        "2026-12-06T07",
-        22,
-        "clearsky_day"
-      ],
-      [
-        "2026-12-06T08",
-        22,
-        "clearsky_day"
-      ],
-      [
-        "2026-12-06T09",
-        23,
-        "clearsky_day"
-      ],
-      [
-        "2026-12-06T10",
-        24,
-        "clearsky_day"
-      ],
-      [
-        "2026-12-06T11",
-        25,
-        "clearsky_day"
-      ],
-      [
-        "2026-12-06T12",
-        26,
-        "clearsky_day"
-      ],
-      [
-        "2026-12-06T13",
-        27,
-        "clearsky_day"
-      ],
-      [
-        "2026-12-06T14",
-        27,
-        "clearsky_day"
-      ],
-      [
-        "2026-12-06T15",
-        27,
-        "clearsky_day"
-      ],
-      [
-        "2026-12-06T16",
-        27,
-        "clearsky_day"
-      ],
-      [
-        "2026-12-06T17",
-        26,
-        "clearsky_day"
-      ],
-      [
-        "2026-12-06T18",
-        26,
-        "clearsky_day"
-      ],
-      [
-        "2026-12-06T19",
-        25,
-        "clearsky_night"
-      ],
-      [
         "2026-12-06T20",
         25,
         "clearsky_night"
@@ -143,7 +78,7 @@
       ],
       [
         "2026-12-06T23",
-        24,
+        25,
         "partlycloudy_night"
       ],
       [
@@ -194,12 +129,12 @@
       [
         "2026-12-07T09",
         24,
-        "fair_day"
+        "partlycloudy_day"
       ],
       [
         "2026-12-07T10",
         25,
-        "partlycloudy_day"
+        "fair_day"
       ],
       [
         "2026-12-07T11",
@@ -209,11 +144,11 @@
       [
         "2026-12-07T12",
         27,
-        "partlycloudy_day"
+        "fair_day"
       ],
       [
         "2026-12-07T13",
-        27,
+        28,
         "partlycloudy_day"
       ],
       [
@@ -233,7 +168,7 @@
       ],
       [
         "2026-12-07T17",
-        26,
+        27,
         "partlycloudy_day"
       ],
       [
@@ -244,27 +179,27 @@
       [
         "2026-12-07T19",
         25,
-        "partlycloudy_night"
+        "cloudy"
       ],
       [
         "2026-12-07T20",
         25,
-        "partlycloudy_night"
+        "cloudy"
       ],
       [
         "2026-12-07T21",
         25,
-        "partlycloudy_night"
+        "cloudy"
       ],
       [
         "2026-12-07T22",
         25,
-        "partlycloudy_night"
+        "cloudy"
       ],
       [
         "2026-12-07T23",
         25,
-        "partlycloudy_night"
+        "cloudy"
       ],
       [
         "2026-12-08T00",
@@ -284,20 +219,85 @@
       [
         "2026-12-08T03",
         25,
-        "cloudy"
+        "partlycloudy_night"
       ],
       [
         "2026-12-08T04",
-        25,
-        "cloudy"
+        24,
+        "partlycloudy_night"
       ],
       [
         "2026-12-08T05",
-        25,
-        "cloudy"
+        24,
+        "partlycloudy_night"
       ],
       [
         "2026-12-08T06",
+        24,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-08T07",
+        24,
+        "cloudy"
+      ],
+      [
+        "2026-12-08T08",
+        24,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-08T09",
+        25,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-08T10",
+        26,
+        "cloudy"
+      ],
+      [
+        "2026-12-08T11",
+        27,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-08T12",
+        27,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-08T13",
+        27,
+        "cloudy"
+      ],
+      [
+        "2026-12-08T14",
+        27,
+        "cloudy"
+      ],
+      [
+        "2026-12-08T15",
+        27,
+        "cloudy"
+      ],
+      [
+        "2026-12-08T16",
+        27,
+        "cloudy"
+      ],
+      [
+        "2026-12-08T17",
+        26,
+        "cloudy"
+      ],
+      [
+        "2026-12-08T18",
+        26,
+        "cloudy"
+      ],
+      [
+        "2026-12-08T19",
         25,
         "cloudy"
       ]
@@ -377,17 +377,95 @@
       ]
     },
     "international": {
-      "label": "No recent headlines found",
-      "items": []
+      "label": "Last 7 days",
+      "items": [
+        {
+          "title": "AXIAN targets triple mobile money capacity with Huawei",
+          "url": "https://www.nyasatimes.com/axian-targets-triple-mobile-money-capacity-with-huawei/",
+          "source": "nyasatimes.com",
+          "date": "20261206T160000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Polls close in Gambia, where voters use marbles not ballots and President Barrow seeks a third term",
+          "url": "http://www.rockymounttelegram.com/news/world/polls-close-in-gambia-where-voters-use-marbles-not-ballots-and-president-barrow-seeks-a/article_37b8a684-2399-594b-8687-0804549b52b5.html",
+          "source": "rockymounttelegram.com",
+          "date": "20261205T213000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Hemraj Group Builds Rice Plants in Nigeria, Expands Export Reach Across Asia and Africa",
+          "url": "http://www.bignewsnetwork.com/news/279485244/hemraj-group-builds-rice-plants-in-nigeria-expands-export-reach-across-asia-and-africa",
+          "source": "bignewsnetwork.com",
+          "date": "20261205T123000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Gambians vote with marbles for the next president, with incumbent Barrow seeking a 3rd term",
+          "url": "http://www.dailyadvance.com/news/world/gambians-vote-with-marbles-for-the-next-president-with-incumbent-barrow-seeking-a-3rd-term/article_94273937-8701-5e41-8c42-14a6b77832e2.html",
+          "source": "dailyadvance.com",
+          "date": "20261205T123000Z",
+          "lang": "English"
+        },
+        {
+          "title": "CAF defends 2026 awards voting after Senegal federation lodges formal complaint",
+          "url": "https://kenya-today.com/report-caf-defends-2026-awards-voting-after-senegal-federation-lodges-formal-complaint-38527/",
+          "source": "kenya-today.com",
+          "date": "20261205T123000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Banaras - Made Locomotives Reach 11 Countries - TeluguPeople . com News",
+          "url": "https://www.telugupeople.com/news/news.asp?newsId=109761",
+          "source": "telugupeople.com",
+          "date": "20261204T110000Z",
+          "lang": "English"
+        },
+        {
+          "title": "VICE PRESIDENT OF THE ECOWAS COMMISSION RECEIVES FRENCH SPECIAL ENVOY FOR THE SAHEL | Economic Community of West African States ( ECOWAS )",
+          "url": "https://www.ecowas.int/vice-president-of-the-ecowas-commission-receives-french-special-envoy-for-the-sahel/",
+          "source": "ecowas.int",
+          "date": "20261204T110000Z",
+          "lang": "English"
+        },
+        {
+          "title": "APO Group - Africa Newsroom / Press release | Vice President of the Economic Community of West African States ( ECOWAS ) Commission Receives French Special Envoy for the Sahel",
+          "url": "https://www.africa-newsroom.com/press/vice-president-of-the-economic-community-of-west-african-states-ecowas-commission-receives-french-special-envoy-for-the-sahel",
+          "source": "africa-newsroom.com",
+          "date": "20261204T110000Z",
+          "lang": "English"
+        }
+      ]
     },
     "google": {
       "label": "Top stories, SN:fr edition",
       "items": [
         {
-          "title": "Présidentielle en Gambie: les bureaux de vote commencent à fermer après un vote disputé",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOYkR5Njhsd21OaXRjaFgxMkRTVHFXRWV3U2k0bndYdDJTQXlUV0taeUE4TDFrNk16ekozN2tfT2RPcXJfcE1DdEZqX1ZBaXVvZkY2RHBFcjlEMW1MaHQ4RkphclJqc2w3OTNuSlduSy1HczQ0R3BaTk1yQnlHRlRqd3VTemJSZTR1bUNNNDNHd29NUXB1czhyNHdQemc3ZWtZRGxDOGNfcWxuZk1qaTdSbDVnXzlWOGMyVFZsWnFaQ3RFdG9wSElPMEpQLXJrZw?oc=5",
-          "source": "information.tv5monde.com",
-          "date": "2026-12-05T17:49:43.000Z",
+          "title": "En Gambie, le président Adama Barrow rempile pour un troisième mandat",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZTZURlJZdnVrMXAxVkJ3QXZiRGdINkVVSHhBSGxzVTNhR1J3OHI4ZVplQnRrSl9mN0hKaUlFcWpINTlzM1VvQzNqYVZTalk3LUtUTTFMQzBaYU9YOWFYOTBWazNWU2cwN3VoY09tMUJqbkxGUHpCMlVIUVM0ZTlKS29PWDZEay1tbVpJRGZFYjkzUElxY0xXZlMtQlp6ckJBVUFBSm45YUx4Y1Vyd0F6T2plUzl3R1VMYjhxRnZsQUE?oc=5",
+          "source": "france24.com",
+          "date": "2026-12-06T19:43:33.000Z",
+          "lang": "French"
+        },
+        {
+          "title": "De Sonko à Diomaye : à Bargny, l’heure des réponses concrètes",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdFpSRmpIdlZNaHFHUU8tLW9Qbk5Md2dvbllpZTFVVzhKMk9fTmExdEVBdGVncVVZN2o0WF96d1pVYlNVV3J1ZDlOTU9obUVhSG5yRlZYTmFLQWc1YmNFeVh2U0d4LWRfbzJsY1duUjRRaFZVcjZuOHFqRXhZUUQzdjBVa280T2RZczdZTlQ2SHRHVnhN?oc=5",
+          "source": "xalimasn.com",
+          "date": "2026-12-05T12:24:43.000Z",
+          "lang": "French"
+        },
+        {
+          "title": "Émigration : Mary Teuw Niane défend les perspectives de réussite au Sénégal",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTzRIRWxDdVFMWDZXaWVvSC1EdW1CZDlIY0ZUY0lzSkVLczdnXzF4VnBTVDlVTDBpS0Q1Y1QxaTlDTlNzUUFhM3VBSTZzTG5IMW5QWXgyNjZLRExUdURjS0x4eHVvT092M3ppbmZRMHpkQXJWazlLMTQtVy1lZ2VZSmlPNzdZU00yMGc5RENLalUyZVBiTEJPTGJCcE5yY240cHRTT040T01ycmpYWTRwNg?oc=5",
+          "source": "thiesinfo.com",
+          "date": "2026-12-06T10:40:00.000Z",
+          "lang": "French"
+        },
+        {
+          "title": "CAN 2026 de beach soccer : le Sénégal conserve son titre",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPT2VTc2t1MV9QNEhIRllfR3BWdnBWWE5FY3REa3lNd2dJelpVX0lURG1RQUx0OEE1UFB1eWtpOVMwUnRZVmZPWkxCUE5uZ3lyQVU0Um81UG1JOEZaNE5Va3JrbUpnREpKSHkwX0lmNU00elA2MFNObmcyMkdVa0lJUWtmanJXMHREUENZ?oc=5",
+          "source": "fr.apanews.net",
+          "date": "2026-12-06T20:10:51.000Z",
           "lang": "French"
         },
         {
@@ -398,45 +476,24 @@
           "lang": "French"
         },
         {
-          "title": "Saint-Louis : la base navale mobilisée, 1 350 migrants ramenés à terre en neuf jours",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWFdNdHZFaUZLb3drNHNaajNfbW81UVhfS2NDN1BRUDAxc29xSUt5VjBVWTZTSWFFRkI1aDZYOFFfTW9Kc2JXQzM1Sld5UXMtZGkzQlR6WHRUa29nRkdCTGFoSFlXRmp6Wjh1Z19XVmZueGdwaUE2NFF6N25VZzBRSXF3M28zWDd0SGcyVFpWNHpYOFZBalhLMEN2amtyWUVlN1hZSTdDendVeWF3M21vMDg5MV9wRjJ1VkE?oc=5",
-          "source": "ndarinfo.com",
-          "date": "2026-12-03T15:29:00.000Z",
-          "lang": "French"
-        },
-        {
-          "title": "Sénégal: les survivants des pirogues parties vers les Canaries accueillis à Bargny",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPOG9fUHlMR0JiaE5ZeTBuWlJIekdOYWsxUFktTDhVZGRITVFyWEtVQjY3WXhlVS1SVW1vXzAxUmpXSTM2NGdZS1NhTm1RQkFOcUlxZDlsSmI5cVd2Qnp0TWtBc3hMcmg5aHhxMzdKODE3SHpRSVR4RVE0YjEwN19HTXFONjJ0TEVyUkdVTXlOOWtaeWZnWHM4TDZ1RXVEakJUMkJSS3Q4VEg1THpIRnFiQXhqckdDRTM5cktYc04wUGctU3hKdk80YXlaYzFKSDlR?oc=5",
-          "source": "rfi.fr",
-          "date": "2026-12-04T22:00:28.000Z",
-          "lang": "French"
-        },
-        {
-          "title": "Sur les réseaux sociaux au Sénégal, le mirage de l'eldorado de la migration clandestine",
-          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQUm5xMEVPLXF1RGpjdVZUNHZ6eFc0TnFlRVZ6eldXQ0xkS09ySlk5V0dXeGpKSUx1YWxDZ25qUGNNMVdaVGdfQThoNTYxTFdOZ054TU1fSU14VFJrQ0JuNm9LOVNoUU0tSmNMem03YkR2cWw1TXFhVlhrUzNiZnN6TVduRUZpMWdJX3dOYmtPa1ByaVYyUW9OYkNZVF9oeU9MMks2a3ZwZnF4dERhejczcVZaaDRncFB5Y3FYZ3VCdGFwWWJsOE04ZkFrSGV6dnVPNDNsQVdNNEJNNmxaaktZSnZQZ0FWTnYwMEE?oc=5",
-          "source": "france24.com",
-          "date": "2026-12-04T17:23:33.000Z",
-          "lang": "French"
-        },
-        {
-          "title": "Sénégal : la modernisation de la justice passe aussi par la revalorisation des greffiers",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTVJMQTdrMUZJWmNQai1rNUZDaXBQN0pjNXQ5SVBsSlZPdndPbE9qZE43T2hpTU5iQXlVRjJ5VHRxS0ZCUnVkOC1rVEVjYnpNdHFzYTRSa0lRT2MzNGc3b2JNX2dVanBNcDFCUHFMZFpLUW1WQm1MQmpfYTlhclhOQ283X2JsV0tCczdmSEl3cG1QLWtUUzVCVzg1SUtMZ09JMDV1N095azFCYnV3REUyRkYxY1JIQS1aSHI1Wll3?oc=5",
-          "source": "fr.apanews.net",
-          "date": "2026-12-05T16:21:13.000Z",
-          "lang": "French"
-        },
-        {
-          "title": "Dakhla : le rapatriement de 2 800 Sénégalais débute lundi avec onze rotations aériennes",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSDNOeUNnbjkzU3c4dUZBcmpYMkNuUWVoaTVLdVhQVXdBbXRaODZfeVNUY19sdVktYUdIV2RNUTIxV2xLbzJTbjJ6VTRBbDRVSE1YSzEzemlxbHh2R1U3Ynp2dXB4TWc0WUFsSm8ta0phTEtFaHJielR1RUNaOTRwYkNwanNsYl81RnNiZmhudzlyMVFwb09VS1l1WXZPWjl2LUhPVUwzMlVycVhuWE1NOE4tZDhzSXAzTklhTlJvMA?oc=5",
-          "source": "ndarinfo.com",
-          "date": "2026-12-05T06:34:00.000Z",
-          "lang": "French"
-        },
-        {
-          "title": "Il ne faut pas nous tromper de colère",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBHaDNYQjlKaEl3LVZ0dEdVT05FZkZPUVlVU3E3ZWFUUUVSSFVHbF9nN1o3QnFHR1FIWUtENDVXR19PXzBEQlZ4SXRMSmN5NW45QXdLdnBJempGZ2haTVFuTmVOb3ptQ1VRc3ZjS2trNjJZcFE5bDV3bFln?oc=5",
+          "title": "L'IA s’invite dans la stratégie éducative",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1nejdndzU3OVZEMXY2Y2Q1eTI5QjF3aUJoQ0dTdG5ZX0RzbmV1eXZXMHJ0T2QxNFk4M2xWV0xTaVVrckYzVUJuZjFCclhaWXpWYjZ4UURsbXBFZTZjQkFQVGx3Sm5LdHoxVUJRUXY0NzNsX0NjUmRPZzdOMnI?oc=5",
           "source": "seneplus.com",
-          "date": "2026-12-01T10:07:25.000Z",
+          "date": "2026-12-04T08:30:14.000Z",
+          "lang": "French"
+        },
+        {
+          "title": "Emigration clandestine : la bataille se gagne sur le terrain économique",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONU5seEdBZHFOeUY2c1Q3NXpNNnZWZ0taZjFtYTQ4cWlCTXNFOWNNMjZHT3cwcmxMS1dPRjF1ajctSGdIWU1OY1B5bE1SOHE3MUpwTU1RcE5qVHIwMjNZa3ZhWmhvV3dOd3llYVl0aGpHem0xdmJjbFZ6RjVEXzBuT2hkWkJzejZxb1hwS3Z3d0xYbjFpVjFERWRTYjJMUmRfcEJmdFlId2pkT0txVlozVkdn?oc=5",
+          "source": "financialafrik.com",
+          "date": "2026-12-06T13:56:16.000Z",
+          "lang": "French"
+        },
+        {
+          "title": "L'accent des autres - De Sénégal à la Suisse, tour d'actualité des médias francophones",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPOS1qdmFONWFUSDEwQ0c1R24tbmMta2w2UE9MM1d0dmVmdTctRFZ1bnQ4UXdVRUNIRE9zSnM4QVhTcXhxZ1ZMZGhZc2hhU1FKNEJRUl90VGZEYXdIRjlPTUZtZDU3QVg4aGJGbFJFWDhDMl9iM1QxT1hHa014bkVaamIxVWJPOV9KYVMyY1U0OEVCYXlUVGRiaUFsX21EdHVwd09VLTZTVk9uM3RZY1J3OHRRNXNybzhGVnlmQ3E3c3pVZWgzLXBZSHRFVy1ST1Q3SkpZY1k2TTRveG1pVTdsVVZB?oc=5",
+          "source": "rfi.fr",
+          "date": "2026-12-05T10:50:25.000Z",
           "lang": "French"
         }
       ]
