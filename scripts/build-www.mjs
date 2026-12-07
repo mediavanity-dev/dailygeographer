@@ -20,6 +20,8 @@ let html = readFileSync(join(src, 'index.html'), 'utf8');
 const before = html;
 html = html.replace(/<!-- analytics:[\s\S]*?<!-- \/analytics -->\n?/, '');
 if (html === before) throw new Error('index.html: the analytics block markers were not found');
+html = html.replace(/<!-- Safari's Smart App Banner[^\n]*\n<meta name="apple-itunes-app"[^\n]*\n/, '');
+if (/apple-itunes-app/.test(html)) throw new Error('index.html: could not remove the Smart App Banner');
 html = html.replace('initial-scale=1, viewport-fit=cover', 'initial-scale=1, viewport-fit=cover, user-scalable=no');
 html = html.replace('<meta charset="utf-8">', `<meta charset="utf-8">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://dailygeographer.com; img-src 'self' data: https://commons.wikimedia.org https://upload.wikimedia.org; style-src 'self' 'unsafe-inline'; script-src 'self'; object-src 'none'; base-uri 'none'">`);

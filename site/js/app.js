@@ -9,6 +9,7 @@ import { offsetWords, partOfDay, sunTimes, temp, timeIn, usesFahrenheit, weather
 
 const DG = globalThis.DG ?? null;
 const SITE = 'https://dailygeographer.com/';
+const APP_STORE = 'https://apps.apple.com/app/the-daily-geographer/id6842185737';
 const BASE = DG ? SITE : new URL('../', import.meta.url).href;
 const TOTAL = 243;
 const app = document.getElementById('app');
@@ -269,6 +270,10 @@ function showAbout() {
     el('h1', { textContent: 'About' }),
     el('p', { className: 'lede', textContent: 'A new country or territory every day: where it is, what time it is there, its facts, history and news.' }),
     DG?.shop ? coffeeCard() : null,
+    DG ? null : el('section', { className: 'card' },
+      el('h2', { textContent: 'On iPhone' }),
+      el('p', {}, 'The Daily Geographer is also a free iPhone app, with the same daily place, guessing game and passport. ',
+        ext(APP_STORE, 'Get it on the App Store'), '.')),
     el('section', { className: 'card' },
       el('h2', { textContent: 'Settings' }),
       toggle('Guess each new place before it opens', r.settings.guessFirst, (v) => save((x) => { x.settings.guessFirst = v; })),
