@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "updated": "2026-12-07T03:57:17.050Z",
+  "updated": "2026-12-07T08:03:07.487Z",
   "qid": "Q1019",
   "name": "Madagascar",
   "status": "UN member state",
@@ -57,64 +57,39 @@
     "source": "MET Norway",
     "hours": [
       [
-        "2026-12-07T03",
-        18,
-        "cloudy"
-      ],
-      [
-        "2026-12-07T04",
-        20,
-        "lightrain"
-      ],
-      [
-        "2026-12-07T05",
-        21,
-        "lightrain"
-      ],
-      [
-        "2026-12-07T06",
-        23,
-        "lightrainshowers_day"
-      ],
-      [
-        "2026-12-07T07",
-        25,
-        "lightrainshowers_day"
-      ],
-      [
         "2026-12-07T08",
-        26,
-        "fair_day"
+        25,
+        "heavyrainshowers_day"
       ],
       [
         "2026-12-07T09",
-        26,
-        "partlycloudy_day"
+        24,
+        "lightrain"
       ],
       [
         "2026-12-07T10",
-        27,
-        "partlycloudy_day"
+        26,
+        "heavyrainshowers_day"
       ],
       [
         "2026-12-07T11",
-        27,
-        "heavyrainshowers_day"
+        22,
+        "rainshowers_day"
       ],
       [
         "2026-12-07T12",
-        22,
-        "heavyrain"
-      ],
-      [
-        "2026-12-07T13",
-        22,
+        23,
         "rain"
       ],
       [
+        "2026-12-07T13",
+        23,
+        "heavyrain"
+      ],
+      [
         "2026-12-07T14",
-        21,
-        "heavyrainshowers_day"
+        20,
+        "heavyrain"
       ],
       [
         "2026-12-07T15",
@@ -134,7 +109,7 @@
       [
         "2026-12-07T18",
         19,
-        "cloudy"
+        "lightrain"
       ],
       [
         "2026-12-07T19",
@@ -169,7 +144,7 @@
       [
         "2026-12-08T01",
         18,
-        "partlycloudy_night"
+        "cloudy"
       ],
       [
         "2026-12-08T02",
@@ -178,8 +153,8 @@
       ],
       [
         "2026-12-08T03",
-        19,
-        "cloudy"
+        18,
+        "partlycloudy_day"
       ],
       [
         "2026-12-08T04",
@@ -188,18 +163,18 @@
       ],
       [
         "2026-12-08T05",
-        21,
-        "cloudy"
+        22,
+        "lightrain"
       ],
       [
         "2026-12-08T06",
         23,
-        "cloudy"
+        "lightrain"
       ],
       [
         "2026-12-08T07",
         24,
-        "lightrain"
+        "cloudy"
       ],
       [
         "2026-12-08T08",
@@ -208,17 +183,17 @@
       ],
       [
         "2026-12-08T09",
-        26,
-        "cloudy"
+        27,
+        "heavyrain"
       ],
       [
         "2026-12-08T10",
-        27,
-        "rain"
+        22,
+        "heavyrain"
       ],
       [
         "2026-12-08T11",
-        24,
+        23,
         "heavyrain"
       ],
       [
@@ -228,23 +203,23 @@
       ],
       [
         "2026-12-08T13",
-        21,
-        "heavyrain"
+        22,
+        "heavyrainshowers_day"
       ],
       [
         "2026-12-08T14",
-        19,
+        20,
         "heavyrain"
       ],
       [
         "2026-12-08T15",
-        19,
+        20,
         "rain"
       ],
       [
         "2026-12-08T16",
         19,
-        "lightrain"
+        "rainshowers_night"
       ],
       [
         "2026-12-08T17",
@@ -263,18 +238,18 @@
       ],
       [
         "2026-12-08T20",
-        19,
+        18,
         "cloudy"
       ],
       [
         "2026-12-08T21",
         18,
-        "cloudy"
+        "lightrain"
       ],
       [
         "2026-12-08T22",
-        19,
-        "cloudy"
+        18,
+        "lightrain"
       ],
       [
         "2026-12-08T23",
@@ -283,18 +258,43 @@
       ],
       [
         "2026-12-09T00",
-        19,
-        "cloudy"
+        17,
+        "partlycloudy_night"
       ],
       [
         "2026-12-09T01",
-        18,
+        17,
         "cloudy"
       ],
       [
         "2026-12-09T02",
+        17,
+        "cloudy"
+      ],
+      [
+        "2026-12-09T03",
         18,
         "cloudy"
+      ],
+      [
+        "2026-12-09T04",
+        20,
+        "cloudy"
+      ],
+      [
+        "2026-12-09T05",
+        21,
+        "cloudy"
+      ],
+      [
+        "2026-12-09T06",
+        22,
+        "cloudy"
+      ],
+      [
+        "2026-12-09T07",
+        24,
+        "partlycloudy_day"
       ]
     ]
   },
@@ -318,7 +318,7 @@
   },
   "news": {
     "local": {
-      "label": "Last 24 hours",
+      "label": "Last 7 days",
       "items": [
         {
           "title": "白鹿趙露思都輸了 ！ 仙俠陸劇最美女演員TOP10冠軍是她 ： 絕美濃顏高貴冷艷 、 頂級古裝女神 | 蔡惠芯 | 風生活",
