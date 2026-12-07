@@ -1,0 +1,344 @@
+{
+  "date": "2026-12-07",
+  "updated": "2026-12-07T03:57:17.050Z",
+  "qid": "Q1019",
+  "name": "Madagascar",
+  "status": "UN member state",
+  "officialName": "Madagascar",
+  "code": "MG",
+  "flag": {
+    "svg": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag%20of%20Madagascar.svg",
+    "alt": "Flag of Madagascar"
+  },
+  "facts": {
+    "Capital": "Antananarivo",
+    "Continent": "Africa",
+    "Population": "31,964,956",
+    "Area": "587,295 km²",
+    "Languages": "French, Malagasy",
+    "Currency": "ariary",
+    "Time zones": "UTC+03:00",
+    "Calling code": "+261"
+  },
+  "map": "https://www.openstreetmap.org/?mlat=-20.0&mlon=47.0#map=5/-20.0/47.0",
+  "center": [
+    -20,
+    47
+  ],
+  "neighbours": [
+    {
+      "code": "KM",
+      "name": "Comoros"
+    },
+    {
+      "code": "FR",
+      "name": "France"
+    },
+    {
+      "code": "MZ",
+      "name": "Mozambique"
+    },
+    {
+      "code": "SC",
+      "name": "Seychelles"
+    }
+  ],
+  "capital": {
+    "name": "Antananarivo",
+    "lat": -18.91,
+    "lon": 47.525,
+    "tz": "Indian/Antananarivo"
+  },
+  "hello": {
+    "text": "Salama",
+    "lang": "Malagasy"
+  },
+  "weather": {
+    "source": "MET Norway",
+    "hours": [
+      [
+        "2026-12-07T03",
+        18,
+        "cloudy"
+      ],
+      [
+        "2026-12-07T04",
+        20,
+        "lightrain"
+      ],
+      [
+        "2026-12-07T05",
+        21,
+        "lightrain"
+      ],
+      [
+        "2026-12-07T06",
+        23,
+        "lightrainshowers_day"
+      ],
+      [
+        "2026-12-07T07",
+        25,
+        "lightrainshowers_day"
+      ],
+      [
+        "2026-12-07T08",
+        26,
+        "fair_day"
+      ],
+      [
+        "2026-12-07T09",
+        26,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-07T10",
+        27,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-07T11",
+        27,
+        "heavyrainshowers_day"
+      ],
+      [
+        "2026-12-07T12",
+        22,
+        "heavyrain"
+      ],
+      [
+        "2026-12-07T13",
+        22,
+        "rain"
+      ],
+      [
+        "2026-12-07T14",
+        21,
+        "heavyrainshowers_day"
+      ],
+      [
+        "2026-12-07T15",
+        20,
+        "rain"
+      ],
+      [
+        "2026-12-07T16",
+        19,
+        "rain"
+      ],
+      [
+        "2026-12-07T17",
+        19,
+        "lightrain"
+      ],
+      [
+        "2026-12-07T18",
+        19,
+        "cloudy"
+      ],
+      [
+        "2026-12-07T19",
+        18,
+        "cloudy"
+      ],
+      [
+        "2026-12-07T20",
+        18,
+        "cloudy"
+      ],
+      [
+        "2026-12-07T21",
+        18,
+        "cloudy"
+      ],
+      [
+        "2026-12-07T22",
+        18,
+        "cloudy"
+      ],
+      [
+        "2026-12-07T23",
+        18,
+        "cloudy"
+      ],
+      [
+        "2026-12-08T00",
+        18,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-08T01",
+        18,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-08T02",
+        18,
+        "cloudy"
+      ],
+      [
+        "2026-12-08T03",
+        19,
+        "cloudy"
+      ],
+      [
+        "2026-12-08T04",
+        20,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-08T05",
+        21,
+        "cloudy"
+      ],
+      [
+        "2026-12-08T06",
+        23,
+        "cloudy"
+      ],
+      [
+        "2026-12-08T07",
+        24,
+        "lightrain"
+      ],
+      [
+        "2026-12-08T08",
+        25,
+        "cloudy"
+      ],
+      [
+        "2026-12-08T09",
+        26,
+        "cloudy"
+      ],
+      [
+        "2026-12-08T10",
+        27,
+        "rain"
+      ],
+      [
+        "2026-12-08T11",
+        24,
+        "heavyrain"
+      ],
+      [
+        "2026-12-08T12",
+        21,
+        "heavyrain"
+      ],
+      [
+        "2026-12-08T13",
+        21,
+        "heavyrain"
+      ],
+      [
+        "2026-12-08T14",
+        19,
+        "heavyrain"
+      ],
+      [
+        "2026-12-08T15",
+        19,
+        "rain"
+      ],
+      [
+        "2026-12-08T16",
+        19,
+        "lightrain"
+      ],
+      [
+        "2026-12-08T17",
+        19,
+        "lightrain"
+      ],
+      [
+        "2026-12-08T18",
+        19,
+        "cloudy"
+      ],
+      [
+        "2026-12-08T19",
+        19,
+        "cloudy"
+      ],
+      [
+        "2026-12-08T20",
+        19,
+        "cloudy"
+      ],
+      [
+        "2026-12-08T21",
+        18,
+        "cloudy"
+      ],
+      [
+        "2026-12-08T22",
+        19,
+        "cloudy"
+      ],
+      [
+        "2026-12-08T23",
+        18,
+        "cloudy"
+      ],
+      [
+        "2026-12-09T00",
+        19,
+        "cloudy"
+      ],
+      [
+        "2026-12-09T01",
+        18,
+        "cloudy"
+      ],
+      [
+        "2026-12-09T02",
+        18,
+        "cloudy"
+      ]
+    ]
+  },
+  "summary": {
+    "extract": "Madagascar, officially the Republic of Madagascar, is an island country in the Indian Ocean that includes the island of Madagascar and numerous smaller peripheral islands. Lying off the southeastern coast of Africa, it is the world's fourth-largest island, the second-largest island country, and the 46th-largest country overall. Its capital and largest city is Antananarivo.",
+    "url": "https://en.wikipedia.org/wiki/Madagascar"
+  },
+  "history": {
+    "title": "History of Madagascar",
+    "paragraphs": [
+      "The history of Madagascar started from the ancient supercontinent of Pangaea, containing amongst others the African continent and the Indian subcontinent, and by the island's late colonization by human settlers from South Borneo, Indonesia and from East Africa. These two factors facilitated the evolution and survival of thousands of endemic plant and animal species, some of which have gone extinct or are currently threatened with extinction.",
+      "Trade in the Indian Ocean at the time of first colonization of Madagascar was dominated by Indonesian ships, probably of Borobudur ship and K'un-lun po types.",
+      "Over two thousand years, the island has received waves of settlers of diverse origins, primarily Austronesian and Bantu. Centuries of intermarriages between both groups created the Malagasy people, who are roughly an equal mixture of both groups. They speak Malagasy, an Austronesian language with Bantu, French and Arabic influences.",
+      "By the Middle Ages, over a dozen distinct ethnic identities had emerged on the island, typified by rule under a local chieftain. Some communities, such as the Sakalava, Merina and Betsimisaraka, were unified by leaders who established kingdoms, which gained wealth and power through commerce with Europeans and Arabs. Between the 16th and 18th centuries, pirate activity in the coastal areas of Madagascar was common. The Sakalava and Merina kingdoms in particular exploited European trade to strengthen the power of their kingdoms, trading Malagasy slaves for European firearms and other goods.  Beginning in the early 19th century, the British and French competed for influence in Madagascar.",
+      "By the turn of the 19th century, King Andrianampoinimerina had reunited the highly populous Kingdom of Imerina in the central highlands, with its capital at Antananarivo. His son Radama I the Great expanded its authority to the island's other polities and was the first Malagasy sovereign to be recognized by foreign states as the ruler of the greater Merina Kingdom. During the rule of Queen Ranavalona I (r. 1828–1861), the kingdom was further expanded to encompass most of the island. Madagascar's population is estimated to have declined by half from 5 million to 2.5 million between 1833 and 1839 from war, disease, slavery, and other violence. She also attempted to eradicate European and Christian influence in the country.",
+      "Christianity was made the state religion under Queen Ranavalona II (r. 1868–1883). In the 1880s, Britain recognised France's authority on the island. This led in 1890 to the Malagasy Protectorate, which was however rejected by the Kingdom of Madagascar, which led to the two Franco-Hova Wars which ended with France capturing the capital in September 1895. Conflict continued in the Menalamba rebellion against French rule that was defeated in 1897. The monarchy was dissolved, and the queen was exiled. Following conquest, the French abolished slavery in 1896, freeing approximately 500,000 slaves.",
+      "During French rule, Malagasy people were required to fulfill corvée labor on French-run plantations while access to education or skilled positions were limited, although basic services like schools and clinics were extended across the island. Several militant nationalist secret societies emerged in opposition to French rule, of which the most prominent was Vy Vato Sakelika formed in 1913. Many Malagasy were conscripted to fight for France during the First (1914–1918) and Second World Wars (1939–1945), and during the latter Madagascar came under Vichy French control before being captured by the British in the Battle of Madagascar and returned to Free French control in 1942. In 1944, Madagascar became an overseas territory with representatives in the French National Assembly. Militant nationalists launched a large uprising in 1947 that was brutally suppressed by 1949.",
+      "The country gained full independence from France in 1960. Madagascar's First Republic (1960–1972) was established as a democratic system modeled on that of France and led by President Philibert Tsiranana. Popular unrest led to the socialist Democratic Republic of Madagascar under Admiral Didier Ratsiraka (1975–1992) distinguished by economic isolationism and political alliances with pro-Soviet states. By 1992, free and fair multiparty elections were held, ushering in the democratic Third Republic (1992–2009). Under the new constitution, the Malagasy public elected successive presidents Albert Zafy, Didier Ratsiraka, and Marc Ravalomanana. This latter was ousted in the 2009 Malagasy political crisis by a popular movement under the leadership of Andry Rajoelina. Elections were held on December 20, 2013, to elect a new president and return the country to constitutional governance."
+    ],
+    "url": "https://en.wikipedia.org/wiki/History_of_Madagascar"
+  },
+  "news": {
+    "local": {
+      "label": "Last 24 hours",
+      "items": [
+        {
+          "title": "白鹿趙露思都輸了 ！ 仙俠陸劇最美女演員TOP10冠軍是她 ： 絕美濃顏高貴冷艷 、 頂級古裝女神 | 蔡惠芯 | 風生活",
+          "url": "https://www.storm.mg/lifestyle/11188129",
+          "source": "storm.mg",
+          "date": "20261206T041500Z",
+          "lang": "Chinese"
+        },
+        {
+          "title": "火車站為什麼叫 「 月台 」？ 真的跟月亮有關 ！ 清朝最初名稱曝光 ， 原來我們都叫錯了 | 李伊晴 | 風生活",
+          "url": "https://www.storm.mg/lifestyle/11187429",
+          "source": "storm.mg",
+          "date": "20261206T041500Z",
+          "lang": "Chinese"
+        }
+      ]
+    },
+    "international": {
+      "label": "No recent headlines found",
+      "items": []
+    }
+  }
+}
