@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updated": "2026-12-08T07:59:11.015Z",
+  "updated": "2026-12-08T18:21:21.159Z",
   "qid": "Q223",
   "name": "Greenland",
   "status": "Autonomous territory of Denmark",
@@ -53,78 +53,23 @@
     "source": "MET Norway",
     "hours": [
       [
-        "2026-12-08T07",
-        1,
-        "cloudy"
-      ],
-      [
-        "2026-12-08T08",
-        1,
-        "cloudy"
-      ],
-      [
-        "2026-12-08T09",
-        1,
-        "cloudy"
-      ],
-      [
-        "2026-12-08T10",
-        2,
-        "cloudy"
-      ],
-      [
-        "2026-12-08T11",
-        2,
-        "cloudy"
-      ],
-      [
-        "2026-12-08T12",
-        1,
-        "partlycloudy_night"
-      ],
-      [
-        "2026-12-08T13",
-        1,
-        "partlycloudy_day"
-      ],
-      [
-        "2026-12-08T14",
-        1,
-        "partlycloudy_day"
-      ],
-      [
-        "2026-12-08T15",
-        2,
-        "partlycloudy_day"
-      ],
-      [
-        "2026-12-08T16",
-        1,
-        "partlycloudy_day"
-      ],
-      [
-        "2026-12-08T17",
-        1,
-        "partlycloudy_day"
-      ],
-      [
         "2026-12-08T18",
         0,
         "partlycloudy_night"
       ],
       [
         "2026-12-08T19",
-        0,
-        "cloudy"
+        -1,
+        "fog"
       ],
       [
         "2026-12-08T20",
-        -2,
+        -1,
         "fog"
       ],
       [
         "2026-12-08T21",
-        -1,
+        -2,
         "fog"
       ],
       [
@@ -134,13 +79,13 @@
       ],
       [
         "2026-12-08T23",
-        0,
+        -1,
         "fog"
       ],
       [
         "2026-12-09T00",
         0,
-        "fair_night"
+        "fog"
       ],
       [
         "2026-12-09T01",
@@ -165,7 +110,7 @@
       [
         "2026-12-09T05",
         0,
-        "fair_night"
+        "clearsky_night"
       ],
       [
         "2026-12-09T06",
@@ -174,27 +119,27 @@
       ],
       [
         "2026-12-09T07",
-        1,
+        2,
         "clearsky_night"
       ],
       [
         "2026-12-09T08",
         2,
-        "partlycloudy_night"
+        "fair_night"
       ],
       [
         "2026-12-09T09",
         3,
-        "partlycloudy_night"
-      ],
-      [
-        "2026-12-09T10",
-        3,
         "fair_night"
       ],
       [
+        "2026-12-09T10",
+        2,
+        "partlycloudy_night"
+      ],
+      [
         "2026-12-09T11",
-        3,
+        2,
         "partlycloudy_night"
       ],
       [
@@ -205,7 +150,7 @@
       [
         "2026-12-09T13",
         2,
-        "cloudy"
+        "partlycloudy_day"
       ],
       [
         "2026-12-09T14",
@@ -214,38 +159,38 @@
       ],
       [
         "2026-12-09T15",
-        3,
+        2,
         "partlycloudy_day"
       ],
       [
         "2026-12-09T16",
-        3,
+        2,
         "cloudy"
       ],
       [
         "2026-12-09T17",
         3,
-        "cloudy"
+        "partlycloudy_day"
       ],
       [
         "2026-12-09T18",
-        3,
-        "fair_night"
+        2,
+        "partlycloudy_night"
       ],
       [
         "2026-12-09T19",
-        3,
-        "clearsky_night"
+        1,
+        "partlycloudy_night"
       ],
       [
         "2026-12-09T20",
-        3,
+        2,
         "partlycloudy_night"
       ],
       [
         "2026-12-09T21",
         3,
-        "cloudy"
+        "partlycloudy_night"
       ],
       [
         "2026-12-09T22",
@@ -259,13 +204,13 @@
       ],
       [
         "2026-12-10T00",
-        2,
+        3,
         "cloudy"
       ],
       [
         "2026-12-10T01",
         2,
-        "lightrain"
+        "cloudy"
       ],
       [
         "2026-12-10T02",
@@ -280,17 +225,72 @@
       [
         "2026-12-10T04",
         2,
-        "lightrain"
+        "cloudy"
       ],
       [
         "2026-12-10T05",
         2,
-        "lightsleet"
+        "cloudy"
       ],
       [
         "2026-12-10T06",
         2,
+        "cloudy"
+      ],
+      [
+        "2026-12-10T07",
+        1,
+        "cloudy"
+      ],
+      [
+        "2026-12-10T08",
+        1,
         "lightsleet"
+      ],
+      [
+        "2026-12-10T09",
+        1,
+        "sleet"
+      ],
+      [
+        "2026-12-10T10",
+        1,
+        "heavysleet"
+      ],
+      [
+        "2026-12-10T11",
+        1,
+        "lightsleet"
+      ],
+      [
+        "2026-12-10T12",
+        1,
+        "cloudy"
+      ],
+      [
+        "2026-12-10T13",
+        1,
+        "lightsleet"
+      ],
+      [
+        "2026-12-10T14",
+        1,
+        "lightsleet"
+      ],
+      [
+        "2026-12-10T15",
+        1,
+        "lightsleet"
+      ],
+      [
+        "2026-12-10T16",
+        1,
+        "cloudy"
+      ],
+      [
+        "2026-12-10T17",
+        1,
+        "cloudy"
       ]
     ]
   },
