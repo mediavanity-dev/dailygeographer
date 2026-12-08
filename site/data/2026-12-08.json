@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updated": "2026-12-08T02:01:34.569Z",
+  "updated": "2026-12-08T07:59:11.015Z",
   "qid": "Q223",
   "name": "Greenland",
   "status": "Autonomous territory of Denmark",
@@ -53,31 +53,6 @@
     "source": "MET Norway",
     "hours": [
       [
-        "2026-12-08T02",
-        0,
-        "cloudy"
-      ],
-      [
-        "2026-12-08T03",
-        0,
-        "cloudy"
-      ],
-      [
-        "2026-12-08T04",
-        0,
-        "cloudy"
-      ],
-      [
-        "2026-12-08T05",
-        0,
-        "cloudy"
-      ],
-      [
-        "2026-12-08T06",
-        0,
-        "cloudy"
-      ],
-      [
         "2026-12-08T07",
         1,
         "cloudy"
@@ -89,7 +64,7 @@
       ],
       [
         "2026-12-08T09",
-        2,
+        1,
         "cloudy"
       ],
       [
@@ -104,12 +79,12 @@
       ],
       [
         "2026-12-08T12",
-        2,
-        "cloudy"
+        1,
+        "partlycloudy_night"
       ],
       [
         "2026-12-08T13",
-        2,
+        1,
         "partlycloudy_day"
       ],
       [
@@ -119,7 +94,7 @@
       ],
       [
         "2026-12-08T15",
-        1,
+        2,
         "partlycloudy_day"
       ],
       [
@@ -134,18 +109,18 @@
       ],
       [
         "2026-12-08T18",
-        1,
+        0,
         "partlycloudy_night"
       ],
       [
         "2026-12-08T19",
         0,
-        "partlycloudy_night"
+        "cloudy"
       ],
       [
         "2026-12-08T20",
-        0,
-        "cloudy"
+        -2,
+        "fog"
       ],
       [
         "2026-12-08T21",
@@ -154,18 +129,18 @@
       ],
       [
         "2026-12-08T22",
-        -2,
+        -1,
         "fog"
       ],
       [
         "2026-12-08T23",
-        -1,
+        0,
         "fog"
       ],
       [
         "2026-12-09T00",
         0,
-        "fog"
+        "fair_night"
       ],
       [
         "2026-12-09T01",
@@ -180,12 +155,12 @@
       [
         "2026-12-09T03",
         0,
-        "fog"
+        "fair_night"
       ],
       [
         "2026-12-09T04",
-        -1,
-        "fog"
+        0,
+        "fair_night"
       ],
       [
         "2026-12-09T05",
@@ -199,7 +174,7 @@
       ],
       [
         "2026-12-09T07",
-        2,
+        1,
         "clearsky_night"
       ],
       [
@@ -215,7 +190,7 @@
       [
         "2026-12-09T10",
         3,
-        "partlycloudy_night"
+        "fair_night"
       ],
       [
         "2026-12-09T11",
@@ -224,13 +199,13 @@
       ],
       [
         "2026-12-09T12",
-        3,
+        2,
         "partlycloudy_night"
       ],
       [
         "2026-12-09T13",
-        3,
-        "partlycloudy_day"
+        2,
+        "cloudy"
       ],
       [
         "2026-12-09T14",
@@ -239,18 +214,18 @@
       ],
       [
         "2026-12-09T15",
-        2,
-        "cloudy"
+        3,
+        "partlycloudy_day"
       ],
       [
         "2026-12-09T16",
-        2,
+        3,
         "cloudy"
       ],
       [
         "2026-12-09T17",
         3,
-        "partlycloudy_day"
+        "cloudy"
       ],
       [
         "2026-12-09T18",
@@ -260,27 +235,27 @@
       [
         "2026-12-09T19",
         3,
-        "fair_night"
+        "clearsky_night"
       ],
       [
         "2026-12-09T20",
-        2,
+        3,
         "partlycloudy_night"
       ],
       [
         "2026-12-09T21",
-        2,
-        "partlycloudy_night"
+        3,
+        "cloudy"
       ],
       [
         "2026-12-09T22",
         3,
-        "lightrain"
+        "cloudy"
       ],
       [
         "2026-12-09T23",
         3,
-        "lightrain"
+        "cloudy"
       ],
       [
         "2026-12-10T00",
@@ -290,7 +265,32 @@
       [
         "2026-12-10T01",
         2,
-        "cloudy"
+        "lightrain"
+      ],
+      [
+        "2026-12-10T02",
+        2,
+        "lightrain"
+      ],
+      [
+        "2026-12-10T03",
+        2,
+        "lightrain"
+      ],
+      [
+        "2026-12-10T04",
+        2,
+        "lightrain"
+      ],
+      [
+        "2026-12-10T05",
+        2,
+        "lightsleet"
+      ],
+      [
+        "2026-12-10T06",
+        2,
+        "lightsleet"
       ]
     ]
   },
@@ -313,8 +313,65 @@
       "items": []
     },
     "international": {
-      "label": "No recent headlines found",
-      "items": []
+      "label": "Last 7 days",
+      "items": [
+        {
+          "title": "There a Little - Known Way to Cruise for Less and It Might Be the Best Way to Travel",
+          "url": "https://www.aol.com/articles/little-known-way-cruise-less-125900000.html",
+          "source": "aol.com",
+          "date": "20261206T160000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Federal government unveils $60 - million Atlantic salmon conservation fund",
+          "url": "https://www.chch.com/chch-news/federal-government-unveils-60-million-atlantic-salmon-conservation-fund/",
+          "source": "chch.com",
+          "date": "20261203T223000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Slowly but Surely Washington Drifts Away from Southeast Asia",
+          "url": "https://fpif.org/slowly-but-surely-washington-drifts-away-from-southeast-asia/",
+          "source": "fpif.org",
+          "date": "20261203T213000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Which way forward for the US Left?",
+          "url": "https://canadiandimension.com/articles/view/which-way-forward-for-the-us-left",
+          "source": "canadiandimension.com",
+          "date": "20261203T213000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Putin orders development of Russian settlements on NATO territory",
+          "url": "https://www.aol.com/articles/putin-orders-development-russian-settlements-192112000.html",
+          "source": "aol.com",
+          "date": "20261203T213000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Mount Rainier height? Seattle professor measures peaks worldwide",
+          "url": "http://www.chronline.com/stories/mount-rainiers-height-seattle-professor-measures-peaks-worldwide,412656",
+          "source": "chronline.com",
+          "date": "20261203T023000Z",
+          "lang": "English"
+        },
+        {
+          "title": "They are important: Michigan DNR researches white - nose syndrome in UP bats",
+          "url": "https://www.uppermichiganssource.com/2026/12/02/they-are-important-michigan-dnr-researches-white-nose-syndrome-up-bats/",
+          "source": "uppermichiganssource.com",
+          "date": "20261203T013000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Brunswick Closes Final Tranche of Private Placement for Total Gross Proceeds of $19, 969, 810",
+          "url": "https://www.northernnews.ca/press-releases/globe-newswire/brunswick-closes-final-tranche-of-private-placement-for-total-gross-proceeds-of-19969810/",
+          "source": "northernnews.ca",
+          "date": "20261203T013000Z",
+          "lang": "English"
+        }
+      ]
     }
   }
 }
