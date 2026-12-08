@@ -1,0 +1,320 @@
+{
+  "date": "2026-12-08",
+  "updated": "2026-12-08T02:01:34.569Z",
+  "qid": "Q223",
+  "name": "Greenland",
+  "status": "Autonomous territory of Denmark",
+  "officialName": "Greenland",
+  "code": "GL",
+  "flag": {
+    "svg": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag%20of%20Greenland.svg",
+    "alt": "Flag of Greenland"
+  },
+  "facts": {
+    "Capital": "Nuuk",
+    "Continent": "North America",
+    "Population": "56,609",
+    "Area": "2,166,086 km²",
+    "Languages": "Greenlandic",
+    "Currency": "Danish krone",
+    "Time zones": "UTC−03:00",
+    "Calling code": "+299"
+  },
+  "map": "https://www.openstreetmap.org/?mlat=72.0&mlon=-40.0#map=5/72.0/-40.0",
+  "center": [
+    72,
+    -40
+  ],
+  "neighbours": [
+    {
+      "code": "CA",
+      "name": "Canada"
+    },
+    {
+      "code": "IS",
+      "name": "Iceland"
+    },
+    {
+      "code": "NO",
+      "name": "Norway"
+    }
+  ],
+  "capital": {
+    "name": "Nuuk",
+    "lat": 64.175,
+    "lon": -51.733333333,
+    "tz": "America/Godthab"
+  },
+  "hello": {
+    "text": "Aluu",
+    "lang": "Greenlandic"
+  },
+  "weather": {
+    "source": "MET Norway",
+    "hours": [
+      [
+        "2026-12-08T02",
+        0,
+        "cloudy"
+      ],
+      [
+        "2026-12-08T03",
+        0,
+        "cloudy"
+      ],
+      [
+        "2026-12-08T04",
+        0,
+        "cloudy"
+      ],
+      [
+        "2026-12-08T05",
+        0,
+        "cloudy"
+      ],
+      [
+        "2026-12-08T06",
+        0,
+        "cloudy"
+      ],
+      [
+        "2026-12-08T07",
+        1,
+        "cloudy"
+      ],
+      [
+        "2026-12-08T08",
+        1,
+        "cloudy"
+      ],
+      [
+        "2026-12-08T09",
+        2,
+        "cloudy"
+      ],
+      [
+        "2026-12-08T10",
+        2,
+        "cloudy"
+      ],
+      [
+        "2026-12-08T11",
+        2,
+        "cloudy"
+      ],
+      [
+        "2026-12-08T12",
+        2,
+        "cloudy"
+      ],
+      [
+        "2026-12-08T13",
+        2,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-08T14",
+        1,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-08T15",
+        1,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-08T16",
+        1,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-08T17",
+        1,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-08T18",
+        1,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-08T19",
+        0,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-08T20",
+        0,
+        "cloudy"
+      ],
+      [
+        "2026-12-08T21",
+        -1,
+        "fog"
+      ],
+      [
+        "2026-12-08T22",
+        -2,
+        "fog"
+      ],
+      [
+        "2026-12-08T23",
+        -1,
+        "fog"
+      ],
+      [
+        "2026-12-09T00",
+        0,
+        "fog"
+      ],
+      [
+        "2026-12-09T01",
+        0,
+        "fair_night"
+      ],
+      [
+        "2026-12-09T02",
+        0,
+        "fair_night"
+      ],
+      [
+        "2026-12-09T03",
+        0,
+        "fog"
+      ],
+      [
+        "2026-12-09T04",
+        -1,
+        "fog"
+      ],
+      [
+        "2026-12-09T05",
+        0,
+        "fair_night"
+      ],
+      [
+        "2026-12-09T06",
+        1,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-09T07",
+        2,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-09T08",
+        2,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-09T09",
+        3,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-09T10",
+        3,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-09T11",
+        3,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-09T12",
+        3,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-09T13",
+        3,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-09T14",
+        2,
+        "cloudy"
+      ],
+      [
+        "2026-12-09T15",
+        2,
+        "cloudy"
+      ],
+      [
+        "2026-12-09T16",
+        2,
+        "cloudy"
+      ],
+      [
+        "2026-12-09T17",
+        3,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-09T18",
+        3,
+        "fair_night"
+      ],
+      [
+        "2026-12-09T19",
+        3,
+        "fair_night"
+      ],
+      [
+        "2026-12-09T20",
+        2,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-09T21",
+        2,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-09T22",
+        3,
+        "lightrain"
+      ],
+      [
+        "2026-12-09T23",
+        3,
+        "lightrain"
+      ],
+      [
+        "2026-12-10T00",
+        2,
+        "cloudy"
+      ],
+      [
+        "2026-12-10T01",
+        2,
+        "cloudy"
+      ]
+    ]
+  },
+  "summary": {
+    "extract": "Greenland is an autonomous territory of the Kingdom of Denmark and is the largest of the kingdom's three constituent parts by land area, the others being Denmark proper and the Faroe Islands. Citizens of Greenland are citizens of Denmark. They are thus citizens of the European Union (EU), although Greenland is not part of the EU. It is the world's largest island and lies between the Arctic and Atlantic oceans, east of the Canadian Arctic Archipelago. It shares a small 1.2-kilometre (0.75 mi) border with Canada on Hans Island. The capital and largest city is Nuuk. Kaffeklubben Island off the northern coast is the world's northernmost undisputed point of land – Cape Morris Jesup on the main island was thought to be so until the 1960s. Economically, Greenland is heavily reliant on aid from Denmark, which has averaged 5.4 billion kr. annually in the period 2019–2023, amounting to more than 20% of the territory's gross domestic product.",
+    "url": "https://en.wikipedia.org/wiki/Greenland"
+  },
+  "history": {
+    "title": "History of Greenland",
+    "paragraphs": [
+      "The history of Greenland is a history of life under extreme Arctic conditions: currently, an ice sheet covers about eighty percent of the island, restricting human activity largely to the coasts. The first humans are thought to have arrived in Greenland around 2500 BC. Their descendants most likely died out and were replaced and succeeded by several other human groups migrating from continental North America since then. There has been no evidence discovered that Greenland was known to Norsemen until the 9th century AD, when Norse Icelandic explorers settled on its southwestern coast. The ancestors of the Greenlandic Inuit who live there today appear to have migrated there later, around the year 1200, across the Nares Strait from northern Canada.",
+      "While Inuit survived in the icy world of the Little Ice Age, the early Norse settlements, known as the Eastern Settlement, along the southwestern coast disappeared, leaving Inuit as the only inhabitants of the island for several centuries. During this time, Denmark–Norway, apparently believing the Norse settlements had survived, continued to claim sovereignty over the island despite the lack of any contact between the Norsemen (specifically Icelanders) installed in Greenland and their Scandinavian brethren. In 1721, aspiring to become a colonial power, Denmark-Norway sent a missionary expedition to Greenland with the stated aim of reinstating Christianity among descendants of the Norse Greenlanders who may have converted back to paganism. When the missionaries found no descendants of the Norse Greenlanders, they baptised the Inuit they found living there instead. Denmark-Norway then developed trading colonies along the coast and imposed a trade monopoly and other colonial privileges on the area.",
+      "During World War II, when Nazi Germany invaded Denmark, Greenlanders became socially and economically less connected to Denmark. After the war, Denmark resumed control of Greenland and in 1953, converted its status from colony to overseas amt (county). Although Greenland is still a part of the Danish Realm, it has enjoyed home rule since 1979. In 1985, the island decided to leave the European Economic Community (EEC), which it had joined as a part of Denmark in 1973."
+    ],
+    "url": "https://en.wikipedia.org/wiki/History_of_Greenland"
+  },
+  "news": {
+    "local": {
+      "label": "No recent headlines found",
+      "items": []
+    },
+    "international": {
+      "label": "No recent headlines found",
+      "items": []
+    }
+  }
+}
