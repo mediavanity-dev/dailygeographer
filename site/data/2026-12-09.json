@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updated": "2026-12-09T07:18:04.606Z",
+  "updated": "2026-12-09T20:49:52.125Z",
   "qid": "Q685",
   "name": "Solomon Islands",
   "status": "UN member state",
@@ -12,7 +12,7 @@
   },
   "facts": {
     "Capital": "Honiara",
-    "Continent": "Oceania, Insular Oceania",
+    "Continent": "Insular Oceania, Oceania",
     "Population": "611,343",
     "Area": "28,400 km²",
     "Languages": "English",
@@ -57,94 +57,29 @@
     "source": "MET Norway",
     "hours": [
       [
-        "2026-12-09T07",
-        27,
-        "lightrain"
-      ],
-      [
-        "2026-12-09T08",
-        26,
-        "cloudy"
-      ],
-      [
-        "2026-12-09T09",
-        26,
-        "rain"
-      ],
-      [
-        "2026-12-09T10",
-        25,
-        "lightrain"
-      ],
-      [
-        "2026-12-09T11",
-        25,
-        "fog"
-      ],
-      [
-        "2026-12-09T12",
-        25,
-        "partlycloudy_night"
-      ],
-      [
-        "2026-12-09T13",
-        25,
-        "partlycloudy_night"
-      ],
-      [
-        "2026-12-09T14",
-        25,
-        "cloudy"
-      ],
-      [
-        "2026-12-09T15",
-        25,
-        "partlycloudy_night"
-      ],
-      [
-        "2026-12-09T16",
-        24,
-        "partlycloudy_night"
-      ],
-      [
-        "2026-12-09T17",
-        24,
-        "cloudy"
-      ],
-      [
-        "2026-12-09T18",
-        24,
-        "fog"
-      ],
-      [
-        "2026-12-09T19",
-        24,
-        "fog"
-      ],
-      [
         "2026-12-09T20",
-        26,
-        "fog"
-      ],
-      [
-        "2026-12-09T21",
-        27,
+        25,
         "partlycloudy_day"
       ],
       [
+        "2026-12-09T21",
+        26,
+        "cloudy"
+      ],
+      [
         "2026-12-09T22",
-        28,
-        "rainshowers_day"
+        27,
+        "cloudy"
       ],
       [
         "2026-12-09T23",
-        29,
-        "rainshowers_day"
+        28,
+        "lightrain"
       ],
       [
         "2026-12-10T00",
-        29,
-        "heavyrain"
+        28,
+        "rain"
       ],
       [
         "2026-12-10T01",
@@ -153,17 +88,17 @@
       ],
       [
         "2026-12-10T02",
-        28,
+        29,
         "heavyrain"
       ],
       [
         "2026-12-10T03",
-        28,
+        26,
         "heavyrain"
       ],
       [
         "2026-12-10T04",
-        28,
+        26,
         "heavyrain"
       ],
       [
@@ -183,18 +118,18 @@
       ],
       [
         "2026-12-10T08",
-        26,
-        "lightrain"
+        25,
+        "heavyrain"
       ],
       [
         "2026-12-10T09",
-        26,
-        "fog"
+        25,
+        "rain"
       ],
       [
         "2026-12-10T10",
         25,
-        "fog"
+        "lightrain"
       ],
       [
         "2026-12-10T11",
@@ -204,47 +139,47 @@
       [
         "2026-12-10T12",
         25,
-        "fog"
+        "cloudy"
       ],
       [
         "2026-12-10T13",
-        24,
-        "fog"
+        25,
+        "partlycloudy_night"
       ],
       [
         "2026-12-10T14",
         24,
-        "fog"
+        "partlycloudy_night"
       ],
       [
         "2026-12-10T15",
-        24,
-        "fog"
+        25,
+        "cloudy"
       ],
       [
         "2026-12-10T16",
-        24,
-        "fog"
+        25,
+        "cloudy"
       ],
       [
         "2026-12-10T17",
         24,
-        "fog"
+        "cloudy"
       ],
       [
         "2026-12-10T18",
         24,
-        "fog"
+        "partlycloudy_night"
       ],
       [
         "2026-12-10T19",
-        23,
-        "fog"
+        24,
+        "partlycloudy_day"
       ],
       [
         "2026-12-10T20",
-        25,
-        "fog"
+        26,
+        "partlycloudy_day"
       ],
       [
         "2026-12-10T21",
@@ -254,22 +189,22 @@
       [
         "2026-12-10T22",
         28,
-        "lightrain"
+        "partlycloudy_day"
       ],
       [
         "2026-12-10T23",
         29,
-        "lightrain"
+        "partlycloudy_day"
       ],
       [
         "2026-12-11T00",
-        31,
-        "lightrain"
+        30,
+        "lightrainshowers_day"
       ],
       [
         "2026-12-11T01",
-        30,
-        "rain"
+        31,
+        "heavyrain"
       ],
       [
         "2026-12-11T02",
@@ -278,23 +213,88 @@
       ],
       [
         "2026-12-11T03",
-        30,
-        "rainshowers_day"
+        27,
+        "heavyrain"
       ],
       [
         "2026-12-11T04",
-        29,
-        "rain"
+        27,
+        "heavyrain"
       ],
       [
         "2026-12-11T05",
-        29,
-        "lightrain"
+        28,
+        "rain"
       ],
       [
         "2026-12-11T06",
-        29,
-        "heavyrain"
+        27,
+        "rain"
+      ],
+      [
+        "2026-12-11T07",
+        26,
+        "lightrain"
+      ],
+      [
+        "2026-12-11T08",
+        26,
+        "cloudy"
+      ],
+      [
+        "2026-12-11T09",
+        26,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-11T10",
+        26,
+        "cloudy"
+      ],
+      [
+        "2026-12-11T11",
+        25,
+        "fog"
+      ],
+      [
+        "2026-12-11T12",
+        25,
+        "fog"
+      ],
+      [
+        "2026-12-11T13",
+        25,
+        "fog"
+      ],
+      [
+        "2026-12-11T14",
+        24,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-11T15",
+        24,
+        "cloudy"
+      ],
+      [
+        "2026-12-11T16",
+        24,
+        "cloudy"
+      ],
+      [
+        "2026-12-11T17",
+        24,
+        "fog"
+      ],
+      [
+        "2026-12-11T18",
+        23,
+        "fog"
+      ],
+      [
+        "2026-12-11T19",
+        23,
+        "fog"
       ]
     ]
   },
