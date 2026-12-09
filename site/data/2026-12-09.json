@@ -1,0 +1,381 @@
+{
+  "date": "2026-12-09",
+  "updated": "2026-12-09T03:50:21.171Z",
+  "qid": "Q685",
+  "name": "Solomon Islands",
+  "status": "UN member state",
+  "officialName": "Solomon Islands",
+  "code": "SB",
+  "flag": {
+    "svg": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag%20of%20the%20Solomon%20Islands.svg",
+    "alt": "Flag of Solomon Islands"
+  },
+  "facts": {
+    "Capital": "Honiara",
+    "Continent": "Oceania, Insular Oceania",
+    "Population": "611,343",
+    "Area": "28,400 km²",
+    "Languages": "English",
+    "Currency": "Solomon Islands dollar",
+    "Time zones": "Pacific/Guadalcanal, UTC+11:00",
+    "Calling code": "+677"
+  },
+  "map": "https://www.openstreetmap.org/?mlat=-9.466666666&mlon=159.816666666#map=5/-9.466666666/159.816666666",
+  "center": [
+    -9.466666666,
+    159.816666666
+  ],
+  "neighbours": [
+    {
+      "code": "AU",
+      "name": "Australia"
+    },
+    {
+      "code": "FJ",
+      "name": "Fiji"
+    },
+    {
+      "code": "FR",
+      "name": "France"
+    },
+    {
+      "code": "PG",
+      "name": "Papua New Guinea"
+    },
+    {
+      "code": "VU",
+      "name": "Vanuatu"
+    }
+  ],
+  "capital": {
+    "name": "Honiara",
+    "lat": -9.433333,
+    "lon": 159.95,
+    "tz": "Pacific/Guadalcanal"
+  },
+  "weather": {
+    "source": "MET Norway",
+    "hours": [
+      [
+        "2026-12-09T03",
+        27,
+        "heavyrain"
+      ],
+      [
+        "2026-12-09T04",
+        27,
+        "heavyrain"
+      ],
+      [
+        "2026-12-09T05",
+        28,
+        "heavyrainshowers_day"
+      ],
+      [
+        "2026-12-09T06",
+        27,
+        "heavyrain"
+      ],
+      [
+        "2026-12-09T07",
+        27,
+        "rain"
+      ],
+      [
+        "2026-12-09T08",
+        26,
+        "lightrain"
+      ],
+      [
+        "2026-12-09T09",
+        26,
+        "cloudy"
+      ],
+      [
+        "2026-12-09T10",
+        25,
+        "cloudy"
+      ],
+      [
+        "2026-12-09T11",
+        25,
+        "cloudy"
+      ],
+      [
+        "2026-12-09T12",
+        25,
+        "fog"
+      ],
+      [
+        "2026-12-09T13",
+        24,
+        "fog"
+      ],
+      [
+        "2026-12-09T14",
+        24,
+        "fog"
+      ],
+      [
+        "2026-12-09T15",
+        24,
+        "fog"
+      ],
+      [
+        "2026-12-09T16",
+        24,
+        "fog"
+      ],
+      [
+        "2026-12-09T17",
+        24,
+        "fog"
+      ],
+      [
+        "2026-12-09T18",
+        24,
+        "fog"
+      ],
+      [
+        "2026-12-09T19",
+        24,
+        "fog"
+      ],
+      [
+        "2026-12-09T20",
+        25,
+        "fog"
+      ],
+      [
+        "2026-12-09T21",
+        27,
+        "lightrainshowers_day"
+      ],
+      [
+        "2026-12-09T22",
+        27,
+        "rainshowers_day"
+      ],
+      [
+        "2026-12-09T23",
+        28,
+        "lightrain"
+      ],
+      [
+        "2026-12-10T00",
+        29,
+        "heavyrainshowers_day"
+      ],
+      [
+        "2026-12-10T01",
+        29,
+        "heavyrainshowers_day"
+      ],
+      [
+        "2026-12-10T02",
+        29,
+        "rainshowers_day"
+      ],
+      [
+        "2026-12-10T03",
+        30,
+        "heavyrainshowers_day"
+      ],
+      [
+        "2026-12-10T04",
+        29,
+        "heavyrainshowers_day"
+      ],
+      [
+        "2026-12-10T05",
+        28,
+        "heavyrain"
+      ],
+      [
+        "2026-12-10T06",
+        26,
+        "heavyrain"
+      ],
+      [
+        "2026-12-10T07",
+        25,
+        "heavyrain"
+      ],
+      [
+        "2026-12-10T08",
+        26,
+        "rain"
+      ],
+      [
+        "2026-12-10T09",
+        25,
+        "fog"
+      ],
+      [
+        "2026-12-10T10",
+        25,
+        "cloudy"
+      ],
+      [
+        "2026-12-10T11",
+        25,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-10T12",
+        25,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-10T13",
+        25,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-10T14",
+        25,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-10T15",
+        24,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-10T16",
+        24,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-10T17",
+        24,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-10T18",
+        24,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-10T19",
+        24,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-10T20",
+        26,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-10T21",
+        28,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-10T22",
+        29,
+        "lightrain"
+      ],
+      [
+        "2026-12-10T23",
+        29,
+        "rainshowers_day"
+      ],
+      [
+        "2026-12-11T00",
+        30,
+        "heavyrainshowers_day"
+      ],
+      [
+        "2026-12-11T01",
+        30,
+        "heavyrainshowers_day"
+      ],
+      [
+        "2026-12-11T02",
+        28,
+        "heavyrain"
+      ]
+    ]
+  },
+  "summary": {
+    "extract": "Solomon Islands is an archipelagic country consisting of six major islands and over 1,000 smaller islands in Melanesia, Oceania, to the north-east of Australia. It is adjacent to Bougainville to the west, New Caledonia and Vanuatu to the south-east, Fiji, Tuvalu, and Wallis and Futuna to the east, and the Federated States of Micronesia and Nauru to the north. It has a total area of 28,896 square kilometres, and a population of 828,857 according to official estimates from 2025. Its capital and largest city, Honiara, is located on the largest island, Guadalcanal. The country takes its name from the wider area of the Solomon Islands archipelago, which is a collection of Melanesian islands that also includes the Autonomous Region of Bougainville, but excludes the Santa Cruz Islands.",
+    "url": "https://en.wikipedia.org/wiki/Solomon_Islands"
+  },
+  "history": {
+    "title": "History of Solomon Islands",
+    "paragraphs": [
+      "Solomon Islands is a sovereign state in the Melanesia subregion of Oceania in the western Pacific Ocean.",
+      "This page is about the history of the nation state rather than the broader geographical area of the Solomon Islands archipelago, which covers both Solomon Islands and Bougainville Island, a province of Papua New Guinea.  For the history of the archipelago not covered here refer to the former administration of the British Solomon Islands Protectorate, the North Solomon Islands and the History of Bougainville."
+    ],
+    "url": "https://en.wikipedia.org/wiki/History_of_Solomon_Islands"
+  },
+  "news": {
+    "local": {
+      "label": "Last 7 days",
+      "items": [
+        {
+          "title": "Sogavare asks whether $97 million award for 20 Maila houses was tendered",
+          "url": "https://www.solomontimes.com/news/sogavare-asks-whether-97-million-award-for-20-maila-houses-was-tendered/13461",
+          "source": "solomontimes.com",
+          "date": "20261204T110000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Australia Partners with Three Rennell Island Tourism Operators",
+          "url": "https://www.solomontimes.com/news/australia-partners-with-three-rennell-island-tourism-operators/13460",
+          "source": "solomontimes.com",
+          "date": "20261204T110000Z",
+          "lang": "English"
+        }
+      ]
+    },
+    "international": {
+      "label": "Last 7 days",
+      "items": [
+        {
+          "title": "India must turn its Nepal advantage into lasting influence",
+          "url": "https://www.moneycontrol.com/news/opinion/india-must-turn-its-nepal-advantage-into-lasting-influence-14097940.html",
+          "source": "moneycontrol.com",
+          "date": "20261207T114500Z",
+          "lang": "English"
+        },
+        {
+          "title": "World News: Supersized El Niño to persist into 2027",
+          "url": "https://www.gdnonline.com:443/Details/1414856",
+          "source": "gdnonline.com",
+          "date": "20261204T013000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Procurement Notices - UNCDF - 00731 - Financial Audit Services for UNCDF PDEP and PICAP Responsible Parties",
+          "url": "https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52322",
+          "source": "procurement-notices.undp.org",
+          "date": "20261203T003000Z",
+          "lang": "English"
+        },
+        {
+          "title": "El Niño Drought Strains Water and Food Access Across Pacific Islands",
+          "url": "https://econotimes.com/El-Ni-o-Drought-Strains-Water-and-Food-Access-Across-Pacific-Islands-1782440",
+          "source": "econotimes.com",
+          "date": "20261202T063000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Pacific Islands drought deepens as El Nino pushes island communities to the brink",
+          "url": "https://whbl.com/2026/12/01/pacific-islands-drought-deepens-as-el-nino-pushes-island-communities-to-the-brink/",
+          "source": "whbl.com",
+          "date": "20261202T063000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Solomon Islands Government To Unveil Free Education Plan After Australia Treaty",
+          "url": "https://www.scoop.co.nz/stories/WO2612/S00018/solomon-islands-government-to-unveil-free-education-plan-after-australia-treaty.htm",
+          "source": "scoop.co.nz",
+          "date": "20261202T053000Z",
+          "lang": "English"
+        }
+      ]
+    }
+  }
+}
