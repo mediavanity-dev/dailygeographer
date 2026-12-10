@@ -1,0 +1,496 @@
+{
+  "date": "2026-12-10",
+  "updated": "2026-12-10T10:56:41.552Z",
+  "qid": "Q865",
+  "name": "Taiwan",
+  "status": "Partially recognised state; claimed by the People's Republic of China",
+  "officialName": "Republic of China",
+  "code": "TW",
+  "flag": {
+    "svg": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag%20of%20the%20Republic%20of%20China.svg",
+    "alt": "Flag of Taiwan"
+  },
+  "facts": {
+    "Capital": "Taipei",
+    "Continent": "Asia",
+    "Population": "23,262,544",
+    "Area": "36,197 km²",
+    "Languages": "Amis, Atayal, Bunun, Kanakanavu, Kavalan, Kinmen dialect, Matsu dialect, Paiwan, Puyuma, Rukai, Saaroa, Saisiyat, Sakizaya, Seediq, Standard Taiwanese Mandarin, Taiwanese Hakka, Taiwanese Hokkien, Taiwanese Sign Language, Truku, Tsou, Wuqiu dialect, Yami",
+    "Currency": "New Taiwan dollar",
+    "Time zones": "Asia/Taipei, Taiwan time, UTC+08:00",
+    "Calling code": "+886"
+  },
+  "map": "https://www.openstreetmap.org/?mlat=24.0&mlon=121.0#map=5/24.0/121.0",
+  "center": [
+    24,
+    121
+  ],
+  "neighbours": [
+    {
+      "code": "CN",
+      "name": "China"
+    },
+    {
+      "code": "JP",
+      "name": "Japan"
+    },
+    {
+      "code": "PH",
+      "name": "Philippines"
+    }
+  ],
+  "capital": {
+    "name": "Taipei",
+    "lat": 25.0375,
+    "lon": 121.5625,
+    "tz": "Asia/Taipei"
+  },
+  "hello": {
+    "text": "你好",
+    "say": "Nǐ hǎo",
+    "lang": "Mandarin"
+  },
+  "weather": {
+    "source": "MET Norway",
+    "hours": [
+      [
+        "2026-12-10T10",
+        19,
+        "cloudy"
+      ],
+      [
+        "2026-12-10T11",
+        19,
+        "cloudy"
+      ],
+      [
+        "2026-12-10T12",
+        18,
+        "cloudy"
+      ],
+      [
+        "2026-12-10T13",
+        19,
+        "cloudy"
+      ],
+      [
+        "2026-12-10T14",
+        19,
+        "lightrain"
+      ],
+      [
+        "2026-12-10T15",
+        18,
+        "heavyrain"
+      ],
+      [
+        "2026-12-10T16",
+        18,
+        "heavyrain"
+      ],
+      [
+        "2026-12-10T17",
+        18,
+        "rain"
+      ],
+      [
+        "2026-12-10T18",
+        18,
+        "lightrain"
+      ],
+      [
+        "2026-12-10T19",
+        18,
+        "lightrain"
+      ],
+      [
+        "2026-12-10T20",
+        18,
+        "lightrain"
+      ],
+      [
+        "2026-12-10T21",
+        18,
+        "lightrain"
+      ],
+      [
+        "2026-12-10T22",
+        18,
+        "lightrain"
+      ],
+      [
+        "2026-12-10T23",
+        18,
+        "cloudy"
+      ],
+      [
+        "2026-12-11T00",
+        19,
+        "lightrain"
+      ],
+      [
+        "2026-12-11T01",
+        19,
+        "lightrain"
+      ],
+      [
+        "2026-12-11T02",
+        20,
+        "lightrain"
+      ],
+      [
+        "2026-12-11T03",
+        20,
+        "lightrain"
+      ],
+      [
+        "2026-12-11T04",
+        21,
+        "lightrain"
+      ],
+      [
+        "2026-12-11T05",
+        21,
+        "lightrain"
+      ],
+      [
+        "2026-12-11T06",
+        20,
+        "lightrain"
+      ],
+      [
+        "2026-12-11T07",
+        20,
+        "cloudy"
+      ],
+      [
+        "2026-12-11T08",
+        20,
+        "cloudy"
+      ],
+      [
+        "2026-12-11T09",
+        20,
+        "cloudy"
+      ],
+      [
+        "2026-12-11T10",
+        20,
+        "cloudy"
+      ],
+      [
+        "2026-12-11T11",
+        20,
+        "cloudy"
+      ],
+      [
+        "2026-12-11T12",
+        20,
+        "cloudy"
+      ],
+      [
+        "2026-12-11T13",
+        20,
+        "cloudy"
+      ],
+      [
+        "2026-12-11T14",
+        20,
+        "cloudy"
+      ],
+      [
+        "2026-12-11T15",
+        20,
+        "cloudy"
+      ],
+      [
+        "2026-12-11T16",
+        20,
+        "cloudy"
+      ],
+      [
+        "2026-12-11T17",
+        21,
+        "cloudy"
+      ],
+      [
+        "2026-12-11T18",
+        20,
+        "lightrain"
+      ],
+      [
+        "2026-12-11T19",
+        20,
+        "lightrain"
+      ],
+      [
+        "2026-12-11T20",
+        20,
+        "cloudy"
+      ],
+      [
+        "2026-12-11T21",
+        20,
+        "cloudy"
+      ],
+      [
+        "2026-12-11T22",
+        20,
+        "lightrain"
+      ],
+      [
+        "2026-12-11T23",
+        20,
+        "lightrain"
+      ],
+      [
+        "2026-12-12T00",
+        21,
+        "lightrain"
+      ],
+      [
+        "2026-12-12T01",
+        22,
+        "lightrain"
+      ],
+      [
+        "2026-12-12T02",
+        22,
+        "lightrain"
+      ],
+      [
+        "2026-12-12T03",
+        23,
+        "lightrainshowers_day"
+      ],
+      [
+        "2026-12-12T04",
+        24,
+        "lightrain"
+      ],
+      [
+        "2026-12-12T05",
+        24,
+        "lightrain"
+      ],
+      [
+        "2026-12-12T06",
+        23,
+        "lightrain"
+      ],
+      [
+        "2026-12-12T07",
+        23,
+        "lightrain"
+      ],
+      [
+        "2026-12-12T08",
+        23,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-12T09",
+        22,
+        "lightrain"
+      ]
+    ]
+  },
+  "summary": {
+    "extract": "Taiwan, officially the Republic of China (ROC), is a country in East Asia. The main island of Taiwan, formerly known as Formosa, lies between the East and South China Seas in the northwestern Pacific Ocean, with the People's Republic of China (PRC) to the northwest, Japan to the northeast, and the Philippines to the south. It has an area of 35,808 square kilometers, with mountain ranges dominating the eastern two-thirds and plains in the western third, where its highly urbanized population is concentrated. The combined territories under ROC control consist of 168 islands in total covering 36,193 square kilometers. The largest metropolitan area is formed by Taipei, New Taipei City, and Keelung. With around 23.9 million inhabitants, Taiwan is among the most densely populated countries.",
+    "url": "https://en.wikipedia.org/wiki/Taiwan"
+  },
+  "history": {
+    "title": "History of Taiwan",
+    "paragraphs": [
+      "The history of the island of Taiwan dates back tens of thousands of years to the earliest known evidence of human habitation. The appearance of a culture based on agriculture around 3000 BC is believed to reflect the arrival of the ancestors of today's Taiwanese indigenous peoples. People from China gradually came into contact with Taiwan by the time of the Yuan dynasty (1271–1368) and Han Chinese people started settling there on a larger scale by the early 17th century. The island became known by the West when Portuguese explorers discovered it in the 16th century and named it Formosa. Between 1624 and 1662, the south of the island was colonized by the Dutch headquartered in Zeelandia in present-day Anping, Tainan whilst the Spanish built an outpost in the north, which lasted until 1642 when the Spanish fortress in Keelung was seized by the Dutch. These European settlements were followed by an influx of Hoklo and Hakka immigrants from Fujian and Guangdong.",
+      "In 1662, Koxinga defeated the Dutch and established a base of operations on the island. His descendants were defeated by the Qing dynasty in 1683 and their territory in Taiwan was annexed by the Qing dynasty. Over two centuries of Qing rule, Taiwan's population increased by over two million and became majority Han Chinese due to illegal cross-strait migrations from mainland China and encroachment on Taiwanese indigenous territory. Due to the continued expansion of Chinese settlements, Qing-governed territory eventually encompassed the entire western plains and the northeast. This process accelerated in the later stages of Qing rule when settler colonization of Taiwan was actively encouraged. The Qing ceded Taiwan and Penghu to Japan after losing the First Sino-Japanese War in 1895. Taiwan experienced industrial growth and became a productive rice- and sugar-exporting Japanese colony. During the Second Sino-Japanese War it served as a base for invasions of China, and later Southeast Asia and the Pacific during World War II.",
+      "In 1945, following the end of hostilities in World War II, the nationalist government of the Republic of China (ROC), led by the Kuomintang (KMT), took control of Taiwan. The legality and nature of its control of Taiwan, including transfer of sovereignty, is debated. In 1949, after losing control of mainland China in the Chinese Civil War, the ROC government under the KMT withdrew to Taiwan where Chiang Kai-shek declared martial law. The KMT ruled Taiwan (along with the islands of Kinmen, Wuqiu and the Matsu) as a single-party state for forty years until democratic reforms in the 1980s. The first-ever direct presidential election was held in 1996. During the post-war period, Taiwan experienced rapid industrialization and economic growth known as the \"Taiwan Miracle\", and was one of the \"Four Asian Tigers\"."
+    ],
+    "url": "https://en.wikipedia.org/wiki/History_of_Taiwan"
+  },
+  "news": {
+    "local": {
+      "label": "Last 24 hours",
+      "items": [
+        {
+          "title": "營區當賭場 ！ 阿兵哥當代理抽頭 拉同袍一起上網下注 - 臺南市",
+          "url": "https://news.ltn.com.tw/news/Tainan/breakingnews/5668365",
+          "source": "news.ltn.com.tw",
+          "date": "20261209T234500Z",
+          "lang": "Chinese"
+        },
+        {
+          "title": "美股收盤 》 Fed升息1碼 ！ 美光飆11 ％、 費半漲逾3 ％ 台積電ADR漲1 . 12 ％",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5668377",
+          "source": "ec.ltn.com.tw",
+          "date": "20261209T234500Z",
+          "lang": "Chinese"
+        },
+        {
+          "title": "沈伯洋直播抖內破200萬 ！ 苗博雅 ： 徐巧芯 、 葉元之還開會員收費 - 臺北市",
+          "url": "https://news.ltn.com.tw/news/Taipei/breakingnews/5668298",
+          "source": "news.ltn.com.tw",
+          "date": "20261209T234500Z",
+          "lang": "Chinese"
+        },
+        {
+          "title": "信義區單身主管的現代風居家小攻略 - 林鳳鴻",
+          "url": "http://blog.udn.com/eggeux5241/193254293",
+          "source": "blog.udn.com",
+          "date": "20261209T234500Z",
+          "lang": "Chinese"
+        },
+        {
+          "title": "LTN經濟通 》 升息循環重啟 美房貸危機蠢動 ？",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5666691",
+          "source": "ec.ltn.com.tw",
+          "date": "20261209T234500Z",
+          "lang": "Chinese"
+        },
+        {
+          "title": "滿江紅 ( 台語 ) ( 古詩詞演唱 )( 音樂MV ) - 鰲峰的文學殿堂",
+          "url": "http://blog.udn.com/readeryen/193254294",
+          "source": "blog.udn.com",
+          "date": "20261209T234500Z",
+          "lang": "Chinese"
+        },
+        {
+          "title": "美國隊長上海宣傳 《 復仇者5 》 先買內褲 驚見 「 尺寸XXXL 」 網再度看傻 - 娛樂",
+          "url": "https://www.chinatimes.com/realtimenews/20261209005217-260404",
+          "source": "chinatimes.com",
+          "date": "20261209T234500Z",
+          "lang": "Chinese"
+        },
+        {
+          "title": "李銘順 、 王陽明戲裡當獄友 ！ 私下一見如故 健身房 、 吃火鍋全都黏一起 | 電影",
+          "url": "https://www.setn.com/news/1951490",
+          "source": "setn.com",
+          "date": "20261209T234500Z",
+          "lang": "Chinese"
+        }
+      ]
+    },
+    "international": {
+      "label": "Last 24 hours",
+      "items": [
+        {
+          "title": "Nvidia says it may owe large fines related to Taiwan deliveries",
+          "url": "https://www.clactonandfrintongazette.co.uk/news/national/26804834.nvidia-says-may-owe-large-fines-related-taiwan-deliveries/",
+          "source": "clactonandfrintongazette.co.uk",
+          "date": "20261209T234500Z",
+          "lang": "English"
+        },
+        {
+          "title": "Live updates: Federal Reserve lifts key interest rate, signals more hikes despite Trump pressure | National & World",
+          "url": "http://www.dailyadvance.com/news/national/live-updates-federal-reserve-lifts-key-interest-rate-signals-more-hikes-despite-trump-s-pressure/article_577e31ff-9202-5028-92a1-554ea4efe118.html",
+          "source": "dailyadvance.com",
+          "date": "20261209T234500Z",
+          "lang": "English"
+        },
+        {
+          "title": "Federal watchdog says 3 Trump cabinet members violated the Hatch Act with anti - Mamdani remarks",
+          "url": "https://www.orlandosentinel.com/2026/12/09/hatch-act/",
+          "source": "orlandosentinel.com",
+          "date": "20261209T234500Z",
+          "lang": "English"
+        },
+        {
+          "title": "Why Kids With ADHD Are More Likely To Get Injured, And What To Do About It",
+          "url": "https://www.scoop.co.nz/stories/GE2612/S00021/why-kids-with-adhd-are-more-likely-to-get-injured-and-what-to-do-about-it.htm",
+          "source": "scoop.co.nz",
+          "date": "20261209T234500Z",
+          "lang": "English"
+        },
+        {
+          "title": "Nvidia files delayed quarter report as scrutiny mounts",
+          "url": "https://www.canberratimes.com.au/story/9406417/nvidia-files-delayed-quarter-report-as-scrutiny-mounts/",
+          "source": "canberratimes.com.au",
+          "date": "20261209T234500Z",
+          "lang": "English"
+        },
+        {
+          "title": "U . S . stocks volatile but end flat to slightly higher on FOMC interest rates move",
+          "url": "http://www.newzealandstar.com/news/279493569/u-s-stocks-volatile-but-end-flat-to-slightly-higher-on-fomc-interest-rates-move",
+          "source": "newzealandstar.com",
+          "date": "20261209T234500Z",
+          "lang": "English"
+        },
+        {
+          "title": "Jensen Huang to be paid $1 a year, Nvidia says in delayed filing",
+          "url": "https://www.theguardian.com/technology/2026/dec/09/jensen-huang-paid-1-a-year-nvidia-delayed-filing",
+          "source": "theguardian.com",
+          "date": "20261209T234500Z",
+          "lang": "English"
+        },
+        {
+          "title": "What the Fed interest rate hike really means for Black households",
+          "url": "https://thegrio.com/2026/12/09/what-the-feds-interest-rate-hike-really-means-for-black-households/",
+          "source": "thegrio.com",
+          "date": "20261209T234500Z",
+          "lang": "English"
+        }
+      ]
+    },
+    "google": {
+      "label": "Top stories, TW:zh-Hant edition",
+      "items": [
+        {
+          "title": "行政院修法刪非核家園、專家指3原則入法形同具文 曝下一步重點工作",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE96dmlVTXpVQTdMRW9ibzRHbUktcFZoem5oMlJXV3dyM1FmM194RDV3XzRBanBIYjVzbmlzbDNILWkzcTg5U21hTjcyeEFfNVFj0gFWQVVfeXFMTS1uWmctRjZOYlp3ZUFMSl90SEVremZ6Slh2RTFZb05YRUdETWFoOUN5NnVHRUtOSGlhdnVvM0tuV1l1LTRnYWRrU2tfZ1l6VmZGLXJtVkE?oc=5",
+          "source": "udn.com",
+          "date": "2026-12-10T04:37:29.000Z",
+          "lang": "Traditional Chinese"
+        },
+        {
+          "title": "傳王義川戰台南立委補選 政論讚議員嗅端倪",
+          "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxQbzRvNzhLMUtuNmlndmZvcnYwWDFqXzlUT2d1bjFnRHZUSTVlNHlTMF85S1ZJOUtKTEtXSUE2UDd6UzFzVnhNZm5xU0Vrc1Y5dW1GblRPMWtBaEFXanpzb0lQbFFFcDJMMzdId0o3VVVfbzg3NFZQellyMEtyWEtXcndNWGx6OTdNeG1IQ0RnaHJva1Yxdmh4TkFIWmpfWUxzTjgxSzdIUjVPT0plenZPLUlDM0ZRVTQ4V21GWnY4YlpTV0R3ZENaOUdYbE83NnRTZ1hMMU5MSjFiNXEyeV9FTFV5Y1M0VkppZXVzWXhQOFpTb2hpWlpGaGc1TjBmbmNhemk1Z1RSZWRmMXQ0cG5DM0w2Q0tfd0pSLTBJSDBTTGVxN1I0djhTbzlDX2xYN3lhbnFTUElVbzk?oc=5",
+          "source": "tw.news.yahoo.com",
+          "date": "2026-12-10T08:31:29.000Z",
+          "lang": "Traditional Chinese"
+        },
+        {
+          "title": "快訊／翻轉了？驗票結果出爐 當選人變落選人",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1yanFrRVh6b1hXQzV3TlpxTWRHTk9TdWo2QXNHSnFlNWFsYk9nb0VaT0lDNG9MakIxaS1fVGhRTVBqQ09QOElnMEV1eVFUUl9wVzcwcVIzUQ?oc=5",
+          "source": "news.ebc.net.tw",
+          "date": "2026-12-10T07:08:00.000Z",
+          "lang": "Traditional Chinese"
+        },
+        {
+          "title": "梁傑財案後華裔女遇襲列仇恨犯罪！紐約市長中英語發文：絕不容許",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5QLXlIRnVGdnA0WUpTNHk4T3MzTkFTQ21zM1p3YXVQWHNydlpTQjBGak42X2R2OTJpWnZuWktzN2YxMlNza0xSS0l0MWZoWFFE?oc=5",
+          "source": "udn.com",
+          "date": "2026-12-10T05:22:24.000Z",
+          "lang": "Traditional Chinese"
+        },
+        {
+          "title": "2縣市大雨特報！雨一路下到週六　專家估：下週「大範圍強冷空氣」南潰",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1OSWh4dHpDTzctcE5WZTdmYVZrQmxPLVJSZXdNZi16YzlDNUNhY1RIdFdsREFmUXdHa29VTjNaNFM1WWNsYjBpWNIBTEFVX3lxTFAweFdqUDZRdFN3NGtlUTJMUmEyYktnTVlJeUh4b1BvdUFJMFp1VEhGdUgzYklnSkJLSllEdERaaVkyWnhiSHludElDTkY?oc=5",
+          "source": "setn.com",
+          "date": "2026-12-09T22:40:00.000Z",
+          "lang": "Traditional Chinese"
+        },
+        {
+          "title": "半年內7教師離世 朝野立委要求教育部專案調查",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5oNjlEQWVsUldMM21HcjR1NkprdXMxalNwYTdRN08xd0hESWJXQ0dzVDNZWEVTODNLaktKNTFaNy1zcnZITlY3ZG9GUjV6bVYxaTZwcU83YWZxdVZPQWs0RkFzQVM3NERVNmfSAW9BVV95cUxPcGRMWDUtcnlhU05YZDgybHVjMnRzQnZ0eFdueU1RMWw1NFh2LVB5RnQtc1ZwcHpLakdaNERmdkplZy05SFlhQ0RUQnV4TThVUHpnYlh1akJ6OVZmRkRWanRXelJtS0JTenZBVXViY0U?oc=5",
+          "source": "news.ltn.com.tw",
+          "date": "2026-12-10T03:07:44.000Z",
+          "lang": "Traditional Chinese"
+        },
+        {
+          "title": "花蓮縣長驗票第4天爆「2大瑕疵」！ 投票名冊竟遭拆封",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBOdDdoQ3VWakROS3ZrcmhRR0JVclptWjEtMmpOWU8wS2pTaDFhN2hTQ0xpdUFBb2Y0TzE5c2JnT204dDUxTGlzN9IBTEFVX3lxTE1fVEdZQWNPVi0wWXVsVXRaaUNaU1RzVC0ycEE4LTJ2TVBCaS1VWmc1ODdINUU4ZG12aG9FT2ZvNERlajEzclNNWnRkeV8?oc=5",
+          "source": "setn.com",
+          "date": "2026-12-09T10:08:00.000Z",
+          "lang": "Traditional Chinese"
+        },
+        {
+          "title": "王鴻薇稱「國民黨立委不敢收抖內」林楚茵點名3藍委打臉",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9icnZFdjRaMVhTeGZVdW5kT0ZSNDQxbWNlVFcxLTNiMDh3cHZDODZPcTNxSWptUDEzbDRpWTNEVlJDRnBKRWU5MGlEQkFEelhqZzNtX3dlN1QtTFAzUExzeDdMN0xKM2JtalHSAW9BVV95cUxPdlpBZElDTHlrdmFwRkFTV1JQTHdRZkRqSTdIZWEtTXVLZkp4Wkk2Rk4wYktiVFpUQUdWQWRrOWV3cHV6R3FTYTlORXJoZy1RTDlXSUdlMmtqMnJFazB1N2VJVE1Pejd0MTBLTndydEk?oc=5",
+          "source": "news.ltn.com.tw",
+          "date": "2026-12-10T02:29:29.000Z",
+          "lang": "Traditional Chinese"
+        }
+      ]
+    }
+  }
+}
