@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updated": "2026-12-10T10:56:41.552Z",
+  "updated": "2026-12-10T14:31:41.489Z",
   "qid": "Q865",
   "name": "Taiwan",
   "status": "Partially recognised state; claimed by the People's Republic of China",
@@ -54,44 +54,24 @@
     "source": "MET Norway",
     "hours": [
       [
-        "2026-12-10T10",
-        19,
-        "cloudy"
-      ],
-      [
-        "2026-12-10T11",
-        19,
-        "cloudy"
-      ],
-      [
-        "2026-12-10T12",
-        18,
-        "cloudy"
-      ],
-      [
-        "2026-12-10T13",
-        19,
-        "cloudy"
-      ],
-      [
         "2026-12-10T14",
         19,
         "lightrain"
       ],
       [
         "2026-12-10T15",
-        18,
-        "heavyrain"
+        19,
+        "lightrain"
       ],
       [
         "2026-12-10T16",
-        18,
-        "heavyrain"
+        19,
+        "lightrain"
       ],
       [
         "2026-12-10T17",
         18,
-        "rain"
+        "lightrain"
       ],
       [
         "2026-12-10T18",
@@ -100,27 +80,27 @@
       ],
       [
         "2026-12-10T19",
-        18,
+        19,
         "lightrain"
       ],
       [
         "2026-12-10T20",
-        18,
+        19,
         "lightrain"
       ],
       [
         "2026-12-10T21",
-        18,
+        19,
         "lightrain"
       ],
       [
         "2026-12-10T22",
-        18,
-        "lightrain"
+        19,
+        "rain"
       ],
       [
         "2026-12-10T23",
-        18,
+        19,
         "cloudy"
       ],
       [
@@ -131,12 +111,12 @@
       [
         "2026-12-11T01",
         19,
-        "lightrain"
+        "cloudy"
       ],
       [
         "2026-12-11T02",
         20,
-        "lightrain"
+        "cloudy"
       ],
       [
         "2026-12-11T03",
@@ -145,48 +125,48 @@
       ],
       [
         "2026-12-11T04",
-        21,
-        "lightrain"
+        20,
+        "cloudy"
       ],
       [
         "2026-12-11T05",
         21,
-        "lightrain"
+        "heavyrain"
       ],
       [
         "2026-12-11T06",
-        20,
-        "lightrain"
+        19,
+        "heavyrain"
       ],
       [
         "2026-12-11T07",
-        20,
-        "cloudy"
+        19,
+        "rain"
       ],
       [
         "2026-12-11T08",
-        20,
+        19,
         "cloudy"
       ],
       [
         "2026-12-11T09",
-        20,
+        19,
         "cloudy"
       ],
       [
         "2026-12-11T10",
-        20,
+        19,
         "cloudy"
       ],
       [
         "2026-12-11T11",
-        20,
-        "cloudy"
+        19,
+        "partlycloudy_night"
       ],
       [
         "2026-12-11T12",
-        20,
-        "cloudy"
+        19,
+        "partlycloudy_night"
       ],
       [
         "2026-12-11T13",
@@ -210,7 +190,7 @@
       ],
       [
         "2026-12-11T17",
-        21,
+        20,
         "cloudy"
       ],
       [
@@ -236,41 +216,41 @@
       [
         "2026-12-11T22",
         20,
-        "lightrain"
+        "partlycloudy_day"
       ],
       [
         "2026-12-11T23",
-        20,
-        "lightrain"
+        21,
+        "partlycloudy_day"
       ],
       [
         "2026-12-12T00",
         21,
-        "lightrain"
+        "partlycloudy_day"
       ],
       [
         "2026-12-12T01",
         22,
-        "lightrain"
+        "lightrainshowers_day"
       ],
       [
         "2026-12-12T02",
-        22,
-        "lightrain"
-      ],
-      [
-        "2026-12-12T03",
         23,
         "lightrainshowers_day"
       ],
       [
+        "2026-12-12T03",
+        23,
+        "rain"
+      ],
+      [
         "2026-12-12T04",
-        24,
-        "lightrain"
+        23,
+        "rain"
       ],
       [
         "2026-12-12T05",
-        24,
+        22,
         "lightrain"
       ],
       [
@@ -286,12 +266,32 @@
       [
         "2026-12-12T08",
         23,
-        "partlycloudy_day"
+        "lightrain"
       ],
       [
         "2026-12-12T09",
         22,
         "lightrain"
+      ],
+      [
+        "2026-12-12T10",
+        22,
+        "lightrain"
+      ],
+      [
+        "2026-12-12T11",
+        22,
+        "lightrain"
+      ],
+      [
+        "2026-12-12T12",
+        22,
+        "lightrain"
+      ],
+      [
+        "2026-12-12T13",
+        23,
+        "cloudy"
       ]
     ]
   },
@@ -435,31 +435,24 @@
       "label": "Top stories, TW:zh-Hant edition",
       "items": [
         {
-          "title": "行政院修法刪非核家園、專家指3原則入法形同具文 曝下一步重點工作",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE96dmlVTXpVQTdMRW9ibzRHbUktcFZoem5oMlJXV3dyM1FmM194RDV3XzRBanBIYjVzbmlzbDNILWkzcTg5U21hTjcyeEFfNVFj0gFWQVVfeXFMTS1uWmctRjZOYlp3ZUFMSl90SEVremZ6Slh2RTFZb05YRUdETWFoOUN5NnVHRUtOSGlhdnVvM0tuV1l1LTRnYWRrU2tfZ1l6VmZGLXJtVkE?oc=5",
-          "source": "udn.com",
-          "date": "2026-12-10T04:37:29.000Z",
+          "title": "雲林驗票翻盤機率大嗎？用餘票袋藏「張嘉郡選票」 她提一狀況看最新進度：恐會暴動| 李瑋萱 | 新聞",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE91V09uaHl6aHBnMWVSVnFydTNpU3pDVjM2cEVKcWZEdnVCUmdNbzdtSnFHZVV4QUJQVE15WGFfWDVnNnpsX2xfcU4zQjBkZw?oc=5",
+          "source": "storm.mg",
+          "date": "2026-12-10T01:35:00.000Z",
           "lang": "Traditional Chinese"
         },
         {
-          "title": "傳王義川戰台南立委補選 政論讚議員嗅端倪",
-          "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxQbzRvNzhLMUtuNmlndmZvcnYwWDFqXzlUT2d1bjFnRHZUSTVlNHlTMF85S1ZJOUtKTEtXSUE2UDd6UzFzVnhNZm5xU0Vrc1Y5dW1GblRPMWtBaEFXanpzb0lQbFFFcDJMMzdId0o3VVVfbzg3NFZQellyMEtyWEtXcndNWGx6OTdNeG1IQ0RnaHJva1Yxdmh4TkFIWmpfWUxzTjgxSzdIUjVPT0plenZPLUlDM0ZRVTQ4V21GWnY4YlpTV0R3ZENaOUdYbE83NnRTZ1hMMU5MSjFiNXEyeV9FTFV5Y1M0VkppZXVzWXhQOFpTb2hpWlpGaGc1TjBmbmNhemk1Z1RSZWRmMXQ0cG5DM0w2Q0tfd0pSLTBJSDBTTGVxN1I0djhTbzlDX2xYN3lhbnFTUElVbzk?oc=5",
+          "title": "上海台辦正副主任禁入境！國台辦氣炸喊9字 梁文傑一句神回擊",
+          "url": "https://news.google.com/rss/articles/CBMihANBVV95cUxPVnp5b09oRVp1OGRNblRXN2dJbGxZV1ZlaXc3a2xrWTMxaTcyN0xuVXgza2NCRmR6RFVILUc1Vk9vUVlsd0lJSWFMeXlXa09nUDRqZ0xaN0YzU2tfdTNfTDdnS2xncjIxWGtKdF9WdFJUN3JZNEptakhSelhobkcxRWxKWlVsTjRBcVNrZUdDaGx6RWU3ckZ2cWRkNDNkZkthN1dHQmFHbllNWjFXZVNOVnBBTWZuR1E2azItUE5TSEQtRjJwQUQwNzI0cC12ODJ1WHpYU3FSczJRQk1BcnBaaGpKZjVta0lSaWJadndkTlpiTWpZcWwycHduekd1ZkwzMTRuQ3JDV2pyTEV6MWkwNmJpU1FGQk9ObUpkR0VTaWl6eGRmMDFTX0tlYm5oWGR1Rml5NHBGRE11NXJXTkJ5WU5XT3JiZWQ5bGJUNzZZV0FOV0hSb3dFYS1Bb3JmRmRKN0twRXdJZ042cWhtYmRtR18wU2R3X2l6blNXVFFCejFzekJE?oc=5",
           "source": "tw.news.yahoo.com",
-          "date": "2026-12-10T08:31:29.000Z",
+          "date": "2026-12-10T10:16:03.000Z",
           "lang": "Traditional Chinese"
         },
         {
-          "title": "快訊／翻轉了？驗票結果出爐 當選人變落選人",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1yanFrRVh6b1hXQzV3TlpxTWRHTk9TdWo2QXNHSnFlNWFsYk9nb0VaT0lDNG9MakIxaS1fVGhRTVBqQ09QOElnMEV1eVFUUl9wVzcwcVIzUQ?oc=5",
-          "source": "news.ebc.net.tw",
-          "date": "2026-12-10T07:08:00.000Z",
-          "lang": "Traditional Chinese"
-        },
-        {
-          "title": "梁傑財案後華裔女遇襲列仇恨犯罪！紐約市長中英語發文：絕不容許",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5QLXlIRnVGdnA0WUpTNHk4T3MzTkFTQ21zM1p3YXVQWHNydlpTQjBGak42X2R2OTJpWnZuWktzN2YxMlNza0xSS0l0MWZoWFFE?oc=5",
-          "source": "udn.com",
-          "date": "2026-12-10T05:22:24.000Z",
+          "title": "賴瑞隆首波小內閣出爐！「這3人」出任副市長：其一曾任韓市府秘書長",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5kMURaNW1XS3ZrbnhISzZUa3JHUWFNemtualVKYXJjaTBjS1dwb19GY2RiVWRxejY5NHBVT294djJxZ0V1aGxyQtIBTEFVX3lxTE1Ed0RMajRfRmNIZkVwbHlRTzJTOXpDTmJLMEV0NDRhX2pwai1FVFF3cV9sbDBGcG8wM0ZCc0tXZF9XUXhRTE1MU2tSblY?oc=5",
+          "source": "setn.com",
+          "date": "2026-12-10T11:19:00.000Z",
           "lang": "Traditional Chinese"
         },
         {
@@ -470,24 +463,31 @@
           "lang": "Traditional Chinese"
         },
         {
-          "title": "半年內7教師離世 朝野立委要求教育部專案調查",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5oNjlEQWVsUldMM21HcjR1NkprdXMxalNwYTdRN08xd0hESWJXQ0dzVDNZWEVTODNLaktKNTFaNy1zcnZITlY3ZG9GUjV6bVYxaTZwcU83YWZxdVZPQWs0RkFzQVM3NERVNmfSAW9BVV95cUxPcGRMWDUtcnlhU05YZDgybHVjMnRzQnZ0eFdueU1RMWw1NFh2LVB5RnQtc1ZwcHpLakdaNERmdkplZy05SFlhQ0RUQnV4TThVUHpnYlh1akJ6OVZmRkRWanRXelJtS0JTenZBVXViY0U?oc=5",
-          "source": "news.ltn.com.tw",
-          "date": "2026-12-10T03:07:44.000Z",
+          "title": "移民梁傑財紐約遇害：為何引發中國網絡討伐谷愛凌等亞裔名人？",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9FZGtxYTNiTTJaclFXYzgtUVYtUHBWTkt6Y2o1WkVTSFR5MXNJYkl1RHhpR0hrRkZsTUF1a1RkRmpEakJrNzEzVTh5WFE0Ujl5NjRqUXdvbWUwdDNxNFVVZWZpYnU0eGfSAWxBVV95cUxNSzFpb09vaHEyRzhQTTdCQ1Q2RTFKMXdKU2lWVm1SVEowcHV5TlFZbk1JYlJqZFRSVlZCYi1ES0FsMWk5MmctdGw1Zk9EYjVzQVpTcGVORUxkajd3ZFFjeDFUeG0wQXgxZ3pac3U?oc=5",
+          "source": "bbc.com",
+          "date": "2026-12-10T10:08:38.000Z",
           "lang": "Traditional Chinese"
         },
         {
-          "title": "花蓮縣長驗票第4天爆「2大瑕疵」！ 投票名冊竟遭拆封",
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBOdDdoQ3VWakROS3ZrcmhRR0JVclptWjEtMmpOWU8wS2pTaDFhN2hTQ0xpdUFBb2Y0TzE5c2JnT204dDUxTGlzN9IBTEFVX3lxTE1fVEdZQWNPVi0wWXVsVXRaaUNaU1RzVC0ycEE4LTJ2TVBCaS1VWmc1ODdINUU4ZG12aG9FT2ZvNERlajEzclNNWnRkeV8?oc=5",
-          "source": "setn.com",
-          "date": "2026-12-09T10:08:00.000Z",
+          "title": "行政院修法刪非核家園、專家指3原則入法形同具文 曝下一步重點工作",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE96dmlVTXpVQTdMRW9ibzRHbUktcFZoem5oMlJXV3dyM1FmM194RDV3XzRBanBIYjVzbmlzbDNILWkzcTg5U21hTjcyeEFfNVFj0gFWQVVfeXFMTS1uWmctRjZOYlp3ZUFMSl90SEVremZ6Slh2RTFZb05YRUdETWFoOUN5NnVHRUtOSGlhdnVvM0tuV1l1LTRnYWRrU2tfZ1l6VmZGLXJtVkE?oc=5",
+          "source": "udn.com",
+          "date": "2026-12-10T04:37:29.000Z",
           "lang": "Traditional Chinese"
         },
         {
-          "title": "王鴻薇稱「國民黨立委不敢收抖內」林楚茵點名3藍委打臉",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9icnZFdjRaMVhTeGZVdW5kT0ZSNDQxbWNlVFcxLTNiMDh3cHZDODZPcTNxSWptUDEzbDRpWTNEVlJDRnBKRWU5MGlEQkFEelhqZzNtX3dlN1QtTFAzUExzeDdMN0xKM2JtalHSAW9BVV95cUxPdlpBZElDTHlrdmFwRkFTV1JQTHdRZkRqSTdIZWEtTXVLZkp4Wkk2Rk4wYktiVFpUQUdWQWRrOWV3cHV6R3FTYTlORXJoZy1RTDlXSUdlMmtqMnJFazB1N2VJVE1Pejd0MTBLTndydEk?oc=5",
-          "source": "news.ltn.com.tw",
-          "date": "2026-12-10T02:29:29.000Z",
+          "title": "最快明天完成！花蓮縣長選舉驗票超過8成 剩62個票箱尚未清點",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAyZVJ2YnBVZTVMV3B5Mi00d0RzWjRjYVhGalVNT0cxMjlnakdGM3VIUktWUlVuQXNYU1R1ZFB2MFQ4aUpqN3g1YjFXbkNyeWpNRDEw0gFYQVVfeXFMTkxjTEdYdzBYX1RHSlBKTzhISXVzTHhFcTFydklhbUZ4V0QxbzhuQlQtNi1aY0xfaGx6UGpuUnZ5cFJCRXR1MGxpNjJFOGs1XzY2R3o4SXA3bQ?oc=5",
+          "source": "udn.com",
+          "date": "2026-12-10T12:14:23.000Z",
+          "lang": "Traditional Chinese"
+        },
+        {
+          "title": "時評》立委補選出奇兵- 中時社論- 言論",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5FbkdPS0RFUkZJaWNva2VIN1o0eEE0OVZNc213S05fUThNckRlZ1RnRGJtZ2VqeU4wV29GdTFuRlA4NXNBYjRWM3F1RU1OQTR0RVJEU3h4bDRfekhMajhIM2RLTlc1RHc?oc=5",
+          "source": "chinatimes.com",
+          "date": "2026-12-09T11:21:34.000Z",
           "lang": "Traditional Chinese"
         }
       ]
