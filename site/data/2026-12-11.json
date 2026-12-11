@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "updated": "2026-12-11T09:13:11.285Z",
+  "updated": "2026-12-11T11:55:37.984Z",
   "qid": "Q17063",
   "name": "Mayotte",
   "status": "Overseas department of France",
@@ -48,16 +48,6 @@
   "weather": {
     "source": "MET Norway",
     "hours": [
-      [
-        "2026-12-11T09",
-        30,
-        "rain"
-      ],
-      [
-        "2026-12-11T10",
-        30,
-        "rain"
-      ],
       [
         "2026-12-11T11",
         29,
@@ -287,6 +277,16 @@
         "2026-12-13T08",
         30,
         "rain"
+      ],
+      [
+        "2026-12-13T09",
+        30,
+        "rainshowers_day"
+      ],
+      [
+        "2026-12-13T10",
+        30,
+        "heavyrainshowers_day"
       ]
     ]
   },
