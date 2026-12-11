@@ -1,0 +1,332 @@
+{
+  "date": "2026-12-11",
+  "updated": "2026-12-11T09:13:11.285Z",
+  "qid": "Q17063",
+  "name": "Mayotte",
+  "status": "Overseas department of France",
+  "officialName": "Mayotte",
+  "code": "YT",
+  "flag": {
+    "svg": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag%20of%20Mayotte%20%28Local%29.svg",
+    "alt": "Flag of Mayotte"
+  },
+  "facts": {
+    "Capital": "Mamoudzou, Dzaoudzi",
+    "Continent": "Africa",
+    "Population": "320,901",
+    "Area": "374 km²",
+    "Languages": "Bushi, French, Maore",
+    "Currency": "euro",
+    "Time zones": "UTC+03:00",
+    "Calling code": "+262"
+  },
+  "map": "https://www.openstreetmap.org/?mlat=-12.843055555&mlon=45.138333333#map=5/-12.843055555/45.138333333",
+  "center": [
+    -12.843055555,
+    45.138333333
+  ],
+  "neighbours": [
+    {
+      "code": "KM",
+      "name": "Comoros"
+    },
+    {
+      "code": "MG",
+      "name": "Madagascar"
+    }
+  ],
+  "capital": {
+    "name": "Mamoudzou",
+    "lat": -12.781388888,
+    "lon": 45.231666666,
+    "tz": "Indian/Mayotte"
+  },
+  "hello": {
+    "text": "Bonjour",
+    "lang": "French"
+  },
+  "weather": {
+    "source": "MET Norway",
+    "hours": [
+      [
+        "2026-12-11T09",
+        30,
+        "rain"
+      ],
+      [
+        "2026-12-11T10",
+        30,
+        "rain"
+      ],
+      [
+        "2026-12-11T11",
+        29,
+        "heavyrain"
+      ],
+      [
+        "2026-12-11T12",
+        28,
+        "lightrainshowers_day"
+      ],
+      [
+        "2026-12-11T13",
+        29,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-11T14",
+        29,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-11T15",
+        28,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-11T16",
+        28,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-11T17",
+        27,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-11T18",
+        27,
+        "fair_night"
+      ],
+      [
+        "2026-12-11T19",
+        27,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-11T20",
+        27,
+        "fair_night"
+      ],
+      [
+        "2026-12-11T21",
+        27,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-11T22",
+        27,
+        "rainshowers_night"
+      ],
+      [
+        "2026-12-11T23",
+        25,
+        "rainshowers_night"
+      ],
+      [
+        "2026-12-12T00",
+        25,
+        "rainshowers_night"
+      ],
+      [
+        "2026-12-12T01",
+        25,
+        "lightrainshowers_night"
+      ],
+      [
+        "2026-12-12T02",
+        25,
+        "fair_day"
+      ],
+      [
+        "2026-12-12T03",
+        25,
+        "fair_day"
+      ],
+      [
+        "2026-12-12T04",
+        26,
+        "fair_day"
+      ],
+      [
+        "2026-12-12T05",
+        27,
+        "fair_day"
+      ],
+      [
+        "2026-12-12T06",
+        29,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-12T07",
+        31,
+        "lightrainshowers_day"
+      ],
+      [
+        "2026-12-12T08",
+        30,
+        "lightrainshowers_day"
+      ],
+      [
+        "2026-12-12T09",
+        31,
+        "rainshowers_day"
+      ],
+      [
+        "2026-12-12T10",
+        31,
+        "rainshowers_day"
+      ],
+      [
+        "2026-12-12T11",
+        30,
+        "lightrain"
+      ],
+      [
+        "2026-12-12T12",
+        30,
+        "lightrainshowers_day"
+      ],
+      [
+        "2026-12-12T13",
+        30,
+        "lightrainshowers_day"
+      ],
+      [
+        "2026-12-12T14",
+        29,
+        "fair_day"
+      ],
+      [
+        "2026-12-12T15",
+        28,
+        "fair_night"
+      ],
+      [
+        "2026-12-12T16",
+        28,
+        "fair_night"
+      ],
+      [
+        "2026-12-12T17",
+        27,
+        "fair_night"
+      ],
+      [
+        "2026-12-12T18",
+        27,
+        "fair_night"
+      ],
+      [
+        "2026-12-12T19",
+        27,
+        "fair_night"
+      ],
+      [
+        "2026-12-12T20",
+        27,
+        "fair_night"
+      ],
+      [
+        "2026-12-12T21",
+        27,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-12T22",
+        27,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-12T23",
+        26,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-13T00",
+        26,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-13T01",
+        26,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-13T02",
+        26,
+        "fair_day"
+      ],
+      [
+        "2026-12-13T03",
+        27,
+        "fair_day"
+      ],
+      [
+        "2026-12-13T04",
+        28,
+        "lightrainshowers_day"
+      ],
+      [
+        "2026-12-13T05",
+        28,
+        "lightrain"
+      ],
+      [
+        "2026-12-13T06",
+        29,
+        "lightrainshowers_day"
+      ],
+      [
+        "2026-12-13T07",
+        29,
+        "lightrainshowers_day"
+      ],
+      [
+        "2026-12-13T08",
+        30,
+        "rain"
+      ]
+    ]
+  },
+  "summary": {
+    "extract": "Mayotte, officially the Department of Mayotte, is an overseas department and region and single territorial collectivity of France. It is one of the overseas departments of France as well as one of the 18 regions of France, with the same status as the departments of Metropolitan France. It is an outermost region of the European Union and, as an overseas department of France, part of the eurozone.",
+    "url": "https://en.wikipedia.org/wiki/Mayotte"
+  },
+  "history": {
+    "title": "Mayotte: History",
+    "paragraphs": [
+      "In 1500, the Maore sultanate was established on the island. In 1503, Mayotte was observed and named (firstly Espirito Santo) by Portuguese explorers, but not colonized. The island has known several eras of wealth (especially during the 11th century at Acoua or between 9th and 12th centuries at Dembéni), being an important part of the Swahili coast culture. However, its sister island Anjouan was preferred by international traders due to its better suitability to large boats, and, for a long time, Mayotte remained poorly developed compared to the three other Comoros islands, often being targeted by pirates and Malagasy or Comorian raids.",
+      "In the early 19th century, Mayotte was controlled by a mercantile family that claimed Omani origins. The Sultans of Mayotte had political ties with the Anjouan Sultanate during this period. Mayotte was sparsely populated and mainly consisted of Comorian speakers that were politically aligned with the local sultan and the Malagasy who were autonomous.",
+      "In 1832, Mayotte was conquered by Andriantsoly, former king of Iboina on Madagascar; in 1833, it was conquered by the neighbouring sultanate of Mwali (Mohéli in French). On 19 November 1835, Mayotte was again conquered by the Ndzuwani Sultanate (Anjouan sultanate in French); a governor was installed with the unusual Islamic style of Qadi (from the Arabic قاض, meaning \"judge\"). However, in 1836, it regained its independence under a last local Sultan. Andriantsoly reconquered the island in 1836, but his depopulated and unfortified island was in a weak position towards the sultans of Comoros, Malagasy kings, and pirates. Seeking the help of a powerful ally, he began to negotiate with the French, installed in the nearby Malagasy island of Nosy Bé in 1840.",
+      "Mayotte was purchased by France in 1841, and integrated to the Crown. In the immediate aftermath, slavery was abolished and laborers were imported to the area to work in fields and plantations. The abolition of slavery led to several slave-owning elites leaving Mayotte as their authority was undermined. However, the freed slaves were often subsequently forced to work under harsher conditions for the French government or colonists in their plantations. Additionally, many of the imported laborers were victims of the slave trade."
+    ],
+    "url": "https://en.wikipedia.org/wiki/Mayotte#History"
+  },
+  "news": {
+    "local": {
+      "label": "No recent headlines found",
+      "items": []
+    },
+    "international": {
+      "label": "Last 7 days",
+      "items": [
+        {
+          "title": "Townsend voters elect two new Select Board members",
+          "url": "https://www.lowellsun.com/2026/12/09/townsend-voters-elect-two-new-select-board-members/",
+          "source": "lowellsun.com",
+          "date": "20261209T234500Z",
+          "lang": "English"
+        },
+        {
+          "title": "Ousted Madagascar Leader Faces Court Vote",
+          "url": "https://www.riotimesonline.com/madagascar-rajoelina-impeachment-vote-high-court/",
+          "source": "riotimesonline.com",
+          "date": "20261209T063000Z",
+          "lang": "English"
+        }
+      ]
+    }
+  }
+}
