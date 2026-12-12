@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "updated": "2026-12-12T05:53:10.199Z",
+  "updated": "2026-12-12T12:07:38.175Z",
   "qid": "Q25230",
   "name": "Guernsey",
   "status": "British Crown Dependency",
@@ -36,41 +36,6 @@
     "source": "MET Norway",
     "hours": [
       [
-        "2026-12-12T05",
-        12,
-        "lightrain"
-      ],
-      [
-        "2026-12-12T06",
-        12,
-        "lightrain"
-      ],
-      [
-        "2026-12-12T07",
-        13,
-        "cloudy"
-      ],
-      [
-        "2026-12-12T08",
-        13,
-        "lightrain"
-      ],
-      [
-        "2026-12-12T09",
-        13,
-        "lightrainshowers_day"
-      ],
-      [
-        "2026-12-12T10",
-        13,
-        "partlycloudy_day"
-      ],
-      [
-        "2026-12-12T11",
-        13,
-        "partlycloudy_day"
-      ],
-      [
         "2026-12-12T12",
         13,
         "partlycloudy_day"
@@ -83,17 +48,17 @@
       [
         "2026-12-12T14",
         13,
-        "cloudy"
+        "partlycloudy_day"
       ],
       [
         "2026-12-12T15",
         13,
-        "partlycloudy_day"
+        "cloudy"
       ],
       [
         "2026-12-12T16",
-        13,
-        "cloudy"
+        14,
+        "partlycloudy_night"
       ],
       [
         "2026-12-12T17",
@@ -103,7 +68,7 @@
       [
         "2026-12-12T18",
         13,
-        "rain"
+        "cloudy"
       ],
       [
         "2026-12-12T19",
@@ -123,37 +88,37 @@
       [
         "2026-12-12T22",
         13,
-        "partlycloudy_night"
+        "cloudy"
       ],
       [
         "2026-12-12T23",
         13,
-        "partlycloudy_night"
+        "cloudy"
       ],
       [
         "2026-12-13T00",
         13,
-        "lightrainshowers_night"
+        "cloudy"
       ],
       [
         "2026-12-13T01",
         13,
-        "lightrain"
+        "lightrainshowers_night"
       ],
       [
         "2026-12-13T02",
         13,
-        "lightrain"
+        "rain"
       ],
       [
         "2026-12-13T03",
-        13,
-        "fair_night"
+        14,
+        "partlycloudy_night"
       ],
       [
         "2026-12-13T04",
         13,
-        "partlycloudy_night"
+        "cloudy"
       ],
       [
         "2026-12-13T05",
@@ -168,7 +133,7 @@
       [
         "2026-12-13T07",
         12,
-        "cloudy"
+        "partlycloudy_night"
       ],
       [
         "2026-12-13T08",
@@ -238,7 +203,7 @@
       [
         "2026-12-13T21",
         12,
-        "partlycloudy_night"
+        "cloudy"
       ],
       [
         "2026-12-13T22",
@@ -257,22 +222,57 @@
       ],
       [
         "2026-12-14T01",
-        12,
+        13,
         "cloudy"
       ],
       [
         "2026-12-14T02",
-        12,
+        13,
         "cloudy"
       ],
       [
         "2026-12-14T03",
-        12,
+        13,
         "cloudy"
       ],
       [
         "2026-12-14T04",
+        13,
+        "cloudy"
+      ],
+      [
+        "2026-12-14T05",
         12,
+        "cloudy"
+      ],
+      [
+        "2026-12-14T06",
+        12,
+        "cloudy"
+      ],
+      [
+        "2026-12-14T07",
+        13,
+        "cloudy"
+      ],
+      [
+        "2026-12-14T08",
+        13,
+        "cloudy"
+      ],
+      [
+        "2026-12-14T09",
+        13,
+        "cloudy"
+      ],
+      [
+        "2026-12-14T10",
+        13,
+        "cloudy"
+      ],
+      [
+        "2026-12-14T11",
+        13,
         "cloudy"
       ]
     ]
