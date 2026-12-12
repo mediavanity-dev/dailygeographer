@@ -1,0 +1,508 @@
+{
+  "date": "2026-12-13",
+  "updated": "2026-12-12T22:10:11.405Z",
+  "qid": "Q928",
+  "name": "Philippines",
+  "status": "UN member state",
+  "officialName": "Republic of the Philippines",
+  "code": "PH",
+  "flag": {
+    "svg": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag%20of%20the%20Philippines.svg",
+    "alt": "Flag of Philippines"
+  },
+  "facts": {
+    "Capital": "Manila",
+    "Continent": "Asia",
+    "Population": "112,729,484",
+    "Area": "343,448 km²",
+    "Languages": "English, Filipino, Taglish",
+    "Currency": "Philippine peso",
+    "Time zones": "Asia/Manila, Philippine Standard Time",
+    "Calling code": "+63"
+  },
+  "map": "https://www.openstreetmap.org/?mlat=12.0&mlon=123.0#map=5/12.0/123.0",
+  "center": [
+    12,
+    123
+  ],
+  "neighbours": [
+    {
+      "code": "CN",
+      "name": "China"
+    },
+    {
+      "code": "ID",
+      "name": "Indonesia"
+    },
+    {
+      "code": "JP",
+      "name": "Japan"
+    },
+    {
+      "code": "MY",
+      "name": "Malaysia"
+    },
+    {
+      "code": "PW",
+      "name": "Palau"
+    },
+    {
+      "code": "TW",
+      "name": "Taiwan"
+    }
+  ],
+  "capital": {
+    "name": "Manila",
+    "lat": 14.595833333,
+    "lon": 120.977222222,
+    "tz": "Asia/Manila"
+  },
+  "hello": {
+    "text": "Kumusta",
+    "lang": "Filipino"
+  },
+  "weather": {
+    "source": "MET Norway",
+    "hours": [
+      [
+        "2026-12-12T21",
+        26,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-12T22",
+        26,
+        "fair_day"
+      ],
+      [
+        "2026-12-12T23",
+        27,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-13T00",
+        28,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-13T01",
+        29,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-13T02",
+        31,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-13T03",
+        32,
+        "fair_day"
+      ],
+      [
+        "2026-12-13T04",
+        33,
+        "fair_day"
+      ],
+      [
+        "2026-12-13T05",
+        34,
+        "fair_day"
+      ],
+      [
+        "2026-12-13T06",
+        34,
+        "fair_day"
+      ],
+      [
+        "2026-12-13T07",
+        33,
+        "fair_day"
+      ],
+      [
+        "2026-12-13T08",
+        33,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-13T09",
+        31,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-13T10",
+        30,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-13T11",
+        29,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-13T12",
+        29,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-13T13",
+        28,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-13T14",
+        28,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-13T15",
+        28,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-13T16",
+        27,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-13T17",
+        27,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-13T18",
+        27,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-13T19",
+        27,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-13T20",
+        26,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-13T21",
+        26,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-13T22",
+        26,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-13T23",
+        26,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-14T00",
+        28,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-14T01",
+        29,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-14T02",
+        30,
+        "fair_day"
+      ],
+      [
+        "2026-12-14T03",
+        32,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-14T04",
+        32,
+        "lightrainshowers_day"
+      ],
+      [
+        "2026-12-14T05",
+        33,
+        "lightrainshowers_day"
+      ],
+      [
+        "2026-12-14T06",
+        33,
+        "lightrainshowers_day"
+      ],
+      [
+        "2026-12-14T07",
+        33,
+        "lightrainshowers_day"
+      ],
+      [
+        "2026-12-14T08",
+        32,
+        "lightrainshowers_day"
+      ],
+      [
+        "2026-12-14T09",
+        32,
+        "fair_night"
+      ],
+      [
+        "2026-12-14T10",
+        31,
+        "fair_night"
+      ],
+      [
+        "2026-12-14T11",
+        30,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-14T12",
+        29,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-14T13",
+        28,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-14T14",
+        28,
+        "fair_night"
+      ],
+      [
+        "2026-12-14T15",
+        28,
+        "fair_night"
+      ],
+      [
+        "2026-12-14T16",
+        28,
+        "fair_night"
+      ],
+      [
+        "2026-12-14T17",
+        27,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-14T18",
+        27,
+        "fair_night"
+      ],
+      [
+        "2026-12-14T19",
+        27,
+        "fair_night"
+      ],
+      [
+        "2026-12-14T20",
+        27,
+        "fair_night"
+      ]
+    ]
+  },
+  "summary": {
+    "extract": "The Philippines, officially the Republic of the Philippines, is an archipelagic country in Southeast Asia. Located in the western Pacific Ocean, it consists of about 7,641 islands, with a total area of about 300,000 square kilometers. The islands are broadly categorized into three main geographical divisions: from north to south, Luzon, Visayas, and Mindanao. With a population of over 114 million, it is the world's thirteenth-most-populous country.",
+    "url": "https://en.wikipedia.org/wiki/Philippines"
+  },
+  "history": {
+    "title": "History of the Philippines",
+    "paragraphs": [
+      "The  history of the Philippines dates from the earliest hominin activity in the archipelago at least by 709,000 years ago. Homo luzonensis, a species of archaic humans, was present on the island of Luzon at least by 134,000 years ago. The earliest known anatomically modern human was from Tabon Caves in Palawan dating about 47,000 years. Negrito groups were the first inhabitants to settle in the prehistoric Philippines. These were followed by Austroasiatics, Papuans, and Austronesians. By around 3000 BCE, seafaring Austronesians, who form the majority of the current population, migrated southward from Taiwan.",
+      "Scholars generally believe that these ethnic and social groups eventually developed into various settlements or polities with varying degrees of economic specialization, social stratification, and political organization. Some of these settlements (mostly those located on major river deltas) achieved such a scale of social complexity that some scholars believe they should be considered early states. This includes the predecessors of modern-day population centers such as Manila, Tondo, Pangasinan, Cebu, Panay, Bohol, Butuan, Cotabato, Lanao, Zamboanga, and Sulu as well as some polities, such as Ma-i, whose possible location is either Mindoro or Laguna. These polities were influenced by Islamic, Indian, and Chinese cultures. Islam arrived from Arabia, while Indian Hindu-Buddhist religion, language, culture, literature, and philosophy arrived from the Indian subcontinent. Some polities were Sinified tributary states allied to China. These small maritime states flourished from the 1st millennium. These kingdoms traded with what are now called China, India, Japan, Thailand, Vietnam, and Indonesia. The remainder of the settlements were independent barangays allied with one of the larger states. These small states alternated from being part of or being influenced by larger Asian empires such as the Ming dynasty, Majapahit, and Brunei or rebelling and waging war against them.",
+      "The first recorded visit by Europeans is Ferdinand Magellan's expedition, which landed in Homonhon Island, now part of Guiuan, Eastern Samar, on March 16, 1521. They lost a battle against the army of Lapulapu, chief of Mactan, where Magellan was killed. The Spanish Philippines began with the Pacific expansion of New Spain and the arrival of Miguel López de Legazpi's expedition on February 13, 1565, from Mexico. He established the first permanent settlement in Cebu. Much of the archipelago came under Spanish rule, creating the first unified political structure known as the Philippines, named after King Philip II. Spanish colonial rule saw the introduction of Christianity, the code of law, and the oldest modern university in Asia. The Philippines was ruled under the Mexico-based Viceroyalty of New Spain. After this, the colony was directly governed by Spain, following Mexico's independence.",
+      "Spanish rule ended in 1898 with Spain's defeat in the Spanish–American War. The Philippines then became a territory of the United States. U.S. forces suppressed a revolution led by Emilio Aguinaldo. The United States established the Insular Government to rule the Philippines. In 1907, the elected Philippine Assembly was set up with popular elections. The U.S. promised independence in the Jones Act. The Philippine Commonwealth was established in 1935, as a 10-year interim step prior to full independence. However, in 1942 during World War II, Japan occupied the Philippines. The U.S. military overpowered the Japanese in 1945. The Treaty of Manila in 1946 established the independent Philippine Republic."
+    ],
+    "url": "https://en.wikipedia.org/wiki/History_of_the_Philippines"
+  },
+  "news": {
+    "local": {
+      "label": "Last 7 days",
+      "items": [
+        {
+          "title": "A report is not a witness",
+          "url": "https://tribune.net.ph/2026/12/10/a-report-is-not-a-witness",
+          "source": "tribune.net.ph",
+          "date": "20261210T150000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Until the Fat Lady sings",
+          "url": "https://tribune.net.ph/2026/12/10/until-the-fat-lady-sings-2",
+          "source": "tribune.net.ph",
+          "date": "20261210T150000Z",
+          "lang": "English"
+        },
+        {
+          "title": "WeFetch AI Corp . Tops 100M in Monthly AI Agent Traffic",
+          "url": "http://www.philippinetimes.com/news/279493865/wefetch-ai-corp-tops-100m-in-monthly-ai-agent-traffic",
+          "source": "philippinetimes.com",
+          "date": "20261209T234500Z",
+          "lang": "English"
+        },
+        {
+          "title": "South Korean Bill Extends Working Lives",
+          "url": "http://www.philippinetimes.com/news/279493805/south-korean-bill-extends-working-lives",
+          "source": "philippinetimes.com",
+          "date": "20261209T234500Z",
+          "lang": "English"
+        },
+        {
+          "title": "With Duterte in court, Lerma tells ICC of pain seeing killings cheered",
+          "url": "https://www.philstar.com/headlines/2026/12/09/2575755/duterte-court-lerma-tells-icc-pain-seeing-killings-cheered",
+          "source": "philstar.com",
+          "date": "20261209T151500Z",
+          "lang": "English"
+        },
+        {
+          "title": "Remulla vows no interference in probe of UP student death",
+          "url": "https://www.manilatimes.net/2026/12/06/news/%20/remulla-vows-no-interference-in-probe-of-up-students-death/2484393",
+          "source": "manilatimes.net",
+          "date": "20261206T073000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Parts of Metro Manila to have water interruptions this week",
+          "url": "https://www.manilatimes.net/2026/12/06/news/%20/parts-of-metro-manila-to-have-water-interruptions-this-week/2484385",
+          "source": "manilatimes.net",
+          "date": "20261206T073000Z",
+          "lang": "English"
+        },
+        {
+          "title": "What is hindering you?",
+          "url": "https://www.philstar.com/lifestyle/health-and-family/2026/12/06/2574976/what-hindering-you",
+          "source": "philstar.com",
+          "date": "20261206T041500Z",
+          "lang": "English"
+        }
+      ]
+    },
+    "international": {
+      "label": "Last 7 days",
+      "items": [
+        {
+          "title": "U . S . draw sets up Sweden showdown at 2027 Women World Cup",
+          "url": "https://www.wknofm.org/news-from-npr/2026-12-11/u-s-draw-sets-up-sweden-showdown-at-2027-womens-world-cup",
+          "source": "wknofm.org",
+          "date": "20261212T013000Z",
+          "lang": "English"
+        },
+        {
+          "title": "OPEC Fund for International Development: OPEC Fund approves record US$1 . 85 billion in fourth quarter financing",
+          "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70356372-opec-fund-for-international-development-opec-fund-approves-record-us-dollar-1-85-billion-in-fourth-quarter-financing-008.htm",
+          "source": "finanznachrichten.de",
+          "date": "20261210T150000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Meghan Markle Father Extradited To California For Charges",
+          "url": "https://kfyr.iheart.com/content/2026-12-09-meghan-markles-father-extradited-to-california-for-charges/",
+          "source": "kfyr.iheart.com",
+          "date": "20261209T234500Z",
+          "lang": "English"
+        },
+        {
+          "title": "Meghan Markle Father Returned to LA in Child Pornography Case",
+          "url": "https://mynewsla.com/life/2026/12/09/meghan-markles-father-returned-to-la-in-child-pornography-case/",
+          "source": "mynewsla.com",
+          "date": "20261209T234500Z",
+          "lang": "English"
+        },
+        {
+          "title": "Thomas Markle back in Los Angeles to face child pornography charges",
+          "url": "https://www.foxla.com/news/thomas-markle-heading-los-angeles-court-child-pornography-case",
+          "source": "foxla.com",
+          "date": "20261209T234500Z",
+          "lang": "English"
+        },
+        {
+          "title": "Meghan Markle father returned to LA ahead of court hearing – NBC Los Angeles",
+          "url": "https://www.nbclosangeles.com/news/local/meghan-markles-father-thomas-markle-child-pornography/3980562/",
+          "source": "nbclosangeles.com",
+          "date": "20261209T234500Z",
+          "lang": "English"
+        },
+        {
+          "title": "Southeast Asia Aviation Hubs: Kuala Lumpur Challenges Rivals",
+          "url": "https://eturbonews.com/southeast-asia-aviation-hubs-kuala-lumpur-bangkok-singapore/",
+          "source": "eturbonews.com",
+          "date": "20261209T234500Z",
+          "lang": "English"
+        },
+        {
+          "title": "Ed Schuyler Jr ., AP  Fast Eddie  who covered Ali, Tyson and Secretariat, dies at 91",
+          "url": "https://www.wsls.com/business/2026/12/09/ed-schuyler-jr-aps-fast-eddie-who-covered-ali-tyson-and-secretariat-dies-at-91/",
+          "source": "wsls.com",
+          "date": "20261209T234500Z",
+          "lang": "English"
+        }
+      ]
+    },
+    "google": {
+      "label": "Top stories, PH:en edition",
+      "items": [
+        {
+          "title": "Bicam approves amendments of several agencies’ 2027 proposed budget",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOT0E3RWd0clBxTnVqQ0VjQldrQ0oxNkdReWtJcWJRYzh6NTEyWDc5TkhveUJaaHFiNmJScUlUd0I5c0tMdnBHYkMzMlZ1a3ZVcU9KeWNITmJ1TjhYVEJUYzFreVBubG9YYUFud1JwT25GNmZDVmlNSWh0YVJ4UGpFMkpVYnIwZlFaVEVoaG5SX1ZjcnBNbnkyNTZkb3ptWXYzNy1XZ2VxUQ?oc=5",
+          "source": "newsinfo.inquirer.net",
+          "date": "2026-12-12T17:16:00.000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Families race to bring home Filipinos recruited in Dubai for Russia’s war",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPOVRiV2RBX3dOaGNsZVpIeTFJWVp6d0s3OE5IYU1mVGRnVFVtV3FvV3dfM1RYUnIyOFNicmVfSS05UENvNmlac0xRbHVUYzBla0ZibWxFWGtPZFZaSGlBX3pGaXFzYnNmVHh1VDJIeEVvUm81WVFlSjFEV2Y4RUJKSnlWb0xhaWNLcDNjRHhEZXNqWGcyRERiUkpmOGotVm9SMVNHdk8tZ2dqUS1Tbjg0UEY3S1FlbkxQ?oc=5",
+          "source": "rappler.com",
+          "date": "2026-12-12T03:30:00.000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Lacson seeks probe into analyst's P3-B bribery claim in Sara Duterte impeachment",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUHdCYkVPT0VVVEx3VHIzSGQ4SzlySXhqZDNKNmlxbW1XdU9Na2JGMlNJb3Q5MG9yeS1sWFdwb3BidWRRVXhVQTlmVTdVNHNOZEtoTzhSYm1QZEFtUGF6d215RE1RdHFRMkRDTFdBbmFQMEt1UDZUbnBGRU5UbG9UMnFUWFNzUEZXWENzcjBXMVp6MkNIbUZwSDRxU3JqckI1Y2gxRGpyMXU1LW04YnJFLTFpaUIycWE0TmpzR29iMXNwLVk?oc=5",
+          "source": "philstar.com",
+          "date": "2026-12-12T09:28:00.000Z",
+          "lang": "English"
+        },
+        {
+          "title": "DOH steps up ‘Iwas Paputok’ drive in Cagayan Valley as holidays approach",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTFIzcnVQUnpvUXRuVjlfdUMzb0ctalRRMFU2QUFCLU9qT3JBRzN5X0hpWG11TWZnQUI4YUtKXzRXVXVRY2owckpkbm1Fc0tmRWZ3ekg1ZzB0Z3AxWUpLR200SW9FTUFTUFpRZ200Q2tpVDhac1FhVUE1SWtfcmJ6MFZyQ2h0SWwybG9yOGNzUmZyWFh5eGRXUFZxaWVYSlJw?oc=5",
+          "source": "mb.com.ph",
+          "date": "2026-12-12T08:08:43.000Z",
+          "lang": "English"
+        },
+        {
+          "title": "SAFC offers income opportunities to returning OFWs",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMmVlYndqazJPREQySm1pRDJQdzRxek1oRXh0NnltLUNIb0FGajFkNHI2M2prYXBvcU85WUpzSWYzdktiUmJEX08tMm9NMF9GY0hiOE1KSURteV8tM0ZCZXZ5WTRRVGE3VWJ4bU9lWVhFb2g5LXRQalRzU005TmFqVjFBME13VUVBQ180T01oSThJRFFycEZ2V3J1Vnd5OGVnR3VB?oc=5",
+          "source": "manilastandard.net",
+          "date": "2026-12-12T11:40:35.000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Church-backed group asks senator-judges to decide based on evidence",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQR2dhQWNLanFMSUU3NDFmZ21aLUR3bHlxMFRyeUdqZDUyTjZ2RXdzZWt6a0lkcFJWMDVTNlZLZEplbU40b1o2b0hfVVF3SV9hczZyazZCT2VGZGJqalJBR2tIbkZCdWcyZ0Q3RTdpUUxnaDVmbU9oNUJ2czRnc2c5a3luRG5tZ2ZLcHJUT3B0bHVHalM2WUREMEczakxQeTA?oc=5",
+          "source": "pna.gov.ph",
+          "date": "2026-12-12T09:51:00.000Z",
+          "lang": "English"
+        },
+        {
+          "title": "UP fraternities call for probe of hazing case",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdmdmZ1RaRU5UZjcwTDQyOG1CeHZFOVFHc0xUUXhYM3NfTHE2enl3YXVlR0QwNmpvdjVkWENoaTlVdW9yMVEtLU9ZelRkQjhTMHctUUFlbkoxcWhfR1RqVkNzMXltdXFwVlk0dUhyZFlxNDhTZTdxMnN1ajBIUzJ0dlR2NUYtWERNRUgw0gGQAUFVX3lxTFB5cHZLYzdtOWw3UkpIM0xCZEtjdjg1T3NueURnYXZhVWlMd3ZqNTRMcVB5ckdJUFdnaUNxMWxXOUhrWjFIaXVZUXRZQU1KVzBFeGFUZTVSbVdfRnRBVjZobjdnbEs0ZGo2X2ZUeVVfM3BUa1hTSTUtMjc5N0dpUFZ6Zno4RVZrQURzTmdfRGoxdQ?oc=5",
+          "source": "newsinfo.inquirer.net",
+          "date": "2026-12-12T20:50:00.000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Noise Barrage Marks End of Anti-VAWC Campaign, Highlights State Neglect",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVmxLeEQ0R3JBc2o1dEZTYUxubTJOWUpPaklhVjBLVnpLTDkxNFpEdlhZMTlVWmoyNTVuZFhTQnc5bDcya2JjNHBBZUdXWVFPU2J5SGloR1RNNWpKMmZ4QjlxZU1JU3ZHSVdLaC1WU0xCTldFWHI5OEdWMFN6c0M5UlBSWURpU2EweUZOa05hN0ZHbVEtR2NjOU5tLUJfamZldnVPTEhyTQ?oc=5",
+          "source": "tribune.net.ph",
+          "date": "2026-12-12T19:06:38.000Z",
+          "lang": "English"
+        }
+      ]
+    }
+  }
+}
