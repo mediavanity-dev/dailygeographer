@@ -1,0 +1,304 @@
+{
+  "date": "2026-12-12",
+  "updated": "2026-12-12T05:53:10.199Z",
+  "qid": "Q25230",
+  "name": "Guernsey",
+  "status": "British Crown Dependency",
+  "officialName": "Bailiwick of Guernsey",
+  "code": "GG",
+  "flag": {
+    "svg": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag%20of%20Guernsey.svg",
+    "alt": "Flag of Guernsey"
+  },
+  "facts": {
+    "Capital": "Saint Peter Port",
+    "Continent": "Europe",
+    "Population": "67,787",
+    "Area": "78 km²",
+    "Languages": "English",
+    "Currency": "Guernsey pound, pound sterling",
+    "Time zones": "Europe/Guernsey, Greenwich Mean Time",
+    "Calling code": "+44"
+  },
+  "map": "https://www.openstreetmap.org/?mlat=49.45&mlon=-2.583333333#map=5/49.45/-2.583333333",
+  "center": [
+    49.45,
+    -2.583333333
+  ],
+  "neighbours": [],
+  "capital": {
+    "name": "Saint Peter Port",
+    "lat": 49.46,
+    "lon": -2.55194,
+    "tz": "Europe/Guernsey"
+  },
+  "weather": {
+    "source": "MET Norway",
+    "hours": [
+      [
+        "2026-12-12T05",
+        12,
+        "lightrain"
+      ],
+      [
+        "2026-12-12T06",
+        12,
+        "lightrain"
+      ],
+      [
+        "2026-12-12T07",
+        13,
+        "cloudy"
+      ],
+      [
+        "2026-12-12T08",
+        13,
+        "lightrain"
+      ],
+      [
+        "2026-12-12T09",
+        13,
+        "lightrainshowers_day"
+      ],
+      [
+        "2026-12-12T10",
+        13,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-12T11",
+        13,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-12T12",
+        13,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-12T13",
+        13,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-12T14",
+        13,
+        "cloudy"
+      ],
+      [
+        "2026-12-12T15",
+        13,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-12T16",
+        13,
+        "cloudy"
+      ],
+      [
+        "2026-12-12T17",
+        13,
+        "cloudy"
+      ],
+      [
+        "2026-12-12T18",
+        13,
+        "rain"
+      ],
+      [
+        "2026-12-12T19",
+        13,
+        "lightrain"
+      ],
+      [
+        "2026-12-12T20",
+        13,
+        "cloudy"
+      ],
+      [
+        "2026-12-12T21",
+        13,
+        "cloudy"
+      ],
+      [
+        "2026-12-12T22",
+        13,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-12T23",
+        13,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-13T00",
+        13,
+        "lightrainshowers_night"
+      ],
+      [
+        "2026-12-13T01",
+        13,
+        "lightrain"
+      ],
+      [
+        "2026-12-13T02",
+        13,
+        "lightrain"
+      ],
+      [
+        "2026-12-13T03",
+        13,
+        "fair_night"
+      ],
+      [
+        "2026-12-13T04",
+        13,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-13T05",
+        13,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-13T06",
+        13,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-13T07",
+        12,
+        "cloudy"
+      ],
+      [
+        "2026-12-13T08",
+        12,
+        "cloudy"
+      ],
+      [
+        "2026-12-13T09",
+        12,
+        "cloudy"
+      ],
+      [
+        "2026-12-13T10",
+        12,
+        "cloudy"
+      ],
+      [
+        "2026-12-13T11",
+        12,
+        "cloudy"
+      ],
+      [
+        "2026-12-13T12",
+        12,
+        "cloudy"
+      ],
+      [
+        "2026-12-13T13",
+        12,
+        "cloudy"
+      ],
+      [
+        "2026-12-13T14",
+        12,
+        "cloudy"
+      ],
+      [
+        "2026-12-13T15",
+        12,
+        "cloudy"
+      ],
+      [
+        "2026-12-13T16",
+        12,
+        "cloudy"
+      ],
+      [
+        "2026-12-13T17",
+        12,
+        "cloudy"
+      ],
+      [
+        "2026-12-13T18",
+        12,
+        "cloudy"
+      ],
+      [
+        "2026-12-13T19",
+        12,
+        "cloudy"
+      ],
+      [
+        "2026-12-13T20",
+        12,
+        "cloudy"
+      ],
+      [
+        "2026-12-13T21",
+        12,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-13T22",
+        12,
+        "cloudy"
+      ],
+      [
+        "2026-12-13T23",
+        12,
+        "cloudy"
+      ],
+      [
+        "2026-12-14T00",
+        12,
+        "cloudy"
+      ],
+      [
+        "2026-12-14T01",
+        12,
+        "cloudy"
+      ],
+      [
+        "2026-12-14T02",
+        12,
+        "cloudy"
+      ],
+      [
+        "2026-12-14T03",
+        12,
+        "cloudy"
+      ],
+      [
+        "2026-12-14T04",
+        12,
+        "cloudy"
+      ]
+    ]
+  },
+  "summary": {
+    "extract": "Guernsey, officially the Bailiwick of Guernsey is a self-governing British Crown Dependency off the coast of Normandy, France, comprising several islands of the Channel Islands. It has a total land area of 78 square kilometres (30 mi2) and an estimated total population of 67,336.",
+    "url": "https://en.wikipedia.org/wiki/Bailiwick_of_Guernsey"
+  },
+  "history": {
+    "title": "History of Guernsey",
+    "paragraphs": [
+      "The history of Guernsey dates to prehistoric times, with evidence of Neolithic occupation and later Roman occupation. Tradition credits Saint Sampson with introducing Christianity to the island.",
+      "Guernsey became part of the Duchy of Normandy and remained under the rule of William the Conqueror after he became king of England. In subsequent centuries, warfare and attacks by pirates and naval forces disrupted trade and prompted the construction of fortifications and the establishment of the Guernsey militia. After mainland Normandy came under French control in the thirteenth century, Guernsey remained under the English Crown.",
+      "During the English Civil War, most of Guernsey supported the Parliamentarians, while the garrison of Castle Cornet supported the Royalists. Privateering and maritime trade contributed to the island's prosperity during the Napoleonic Wars. Quarrying, horticulture, and tourism subsequently became important industries, while English gradually displaced Guernésiais as the principal language.",
+      "Guernsey was occupied by German troops during the Second World War. In the post-war period, its economy was rebuilt around tourism, agriculture and trade, followed by the growth of the finance industry."
+    ],
+    "url": "https://en.wikipedia.org/wiki/History_of_Guernsey"
+  },
+  "news": {
+    "local": {
+      "label": "No recent headlines found",
+      "items": []
+    },
+    "international": {
+      "label": "No recent headlines found",
+      "items": []
+    }
+  }
+}
