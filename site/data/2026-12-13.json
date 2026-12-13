@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "updated": "2026-12-12T22:10:11.405Z",
+  "updated": "2026-12-13T09:57:11.190Z",
   "qid": "Q928",
   "name": "Philippines",
   "status": "UN member state",
@@ -65,66 +65,6 @@
     "source": "MET Norway",
     "hours": [
       [
-        "2026-12-12T21",
-        26,
-        "clearsky_night"
-      ],
-      [
-        "2026-12-12T22",
-        26,
-        "fair_day"
-      ],
-      [
-        "2026-12-12T23",
-        27,
-        "clearsky_day"
-      ],
-      [
-        "2026-12-13T00",
-        28,
-        "clearsky_day"
-      ],
-      [
-        "2026-12-13T01",
-        29,
-        "partlycloudy_day"
-      ],
-      [
-        "2026-12-13T02",
-        31,
-        "partlycloudy_day"
-      ],
-      [
-        "2026-12-13T03",
-        32,
-        "fair_day"
-      ],
-      [
-        "2026-12-13T04",
-        33,
-        "fair_day"
-      ],
-      [
-        "2026-12-13T05",
-        34,
-        "fair_day"
-      ],
-      [
-        "2026-12-13T06",
-        34,
-        "fair_day"
-      ],
-      [
-        "2026-12-13T07",
-        33,
-        "fair_day"
-      ],
-      [
-        "2026-12-13T08",
-        33,
-        "clearsky_day"
-      ],
-      [
         "2026-12-13T09",
         31,
         "clearsky_night"
@@ -161,7 +101,7 @@
       ],
       [
         "2026-12-13T16",
-        27,
+        28,
         "clearsky_night"
       ],
       [
@@ -201,7 +141,7 @@
       ],
       [
         "2026-12-14T00",
-        28,
+        27,
         "clearsky_day"
       ],
       [
@@ -216,8 +156,8 @@
       ],
       [
         "2026-12-14T03",
-        32,
-        "clearsky_day"
+        31,
+        "fair_day"
       ],
       [
         "2026-12-14T04",
@@ -237,12 +177,12 @@
       [
         "2026-12-14T07",
         33,
-        "lightrainshowers_day"
+        "clearsky_day"
       ],
       [
         "2026-12-14T08",
         32,
-        "lightrainshowers_day"
+        "fair_day"
       ],
       [
         "2026-12-14T09",
@@ -252,7 +192,7 @@
       [
         "2026-12-14T10",
         31,
-        "fair_night"
+        "clearsky_night"
       ],
       [
         "2026-12-14T11",
@@ -272,7 +212,7 @@
       [
         "2026-12-14T14",
         28,
-        "fair_night"
+        "clearsky_night"
       ],
       [
         "2026-12-14T15",
@@ -281,8 +221,8 @@
       ],
       [
         "2026-12-14T16",
-        28,
-        "fair_night"
+        27,
+        "clearsky_night"
       ],
       [
         "2026-12-14T17",
@@ -301,8 +241,68 @@
       ],
       [
         "2026-12-14T20",
-        27,
+        26,
         "fair_night"
+      ],
+      [
+        "2026-12-14T21",
+        26,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-14T22",
+        26,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-14T23",
+        26,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-15T00",
+        28,
+        "fair_day"
+      ],
+      [
+        "2026-12-15T01",
+        29,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-15T02",
+        31,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-15T03",
+        32,
+        "fair_day"
+      ],
+      [
+        "2026-12-15T04",
+        33,
+        "fair_day"
+      ],
+      [
+        "2026-12-15T05",
+        33,
+        "lightrainshowers_day"
+      ],
+      [
+        "2026-12-15T06",
+        33,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-15T07",
+        33,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-15T08",
+        32,
+        "clearsky_day"
       ]
     ]
   },
@@ -322,7 +322,7 @@
   },
   "news": {
     "local": {
-      "label": "Last 7 days",
+      "label": "Last month",
       "items": [
         {
           "title": "A report is not a witness",
@@ -447,59 +447,59 @@
       "label": "Top stories, PH:en edition",
       "items": [
         {
-          "title": "Bicam approves amendments of several agencies’ 2027 proposed budget",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOT0E3RWd0clBxTnVqQ0VjQldrQ0oxNkdReWtJcWJRYzh6NTEyWDc5TkhveUJaaHFiNmJScUlUd0I5c0tMdnBHYkMzMlZ1a3ZVcU9KeWNITmJ1TjhYVEJUYzFreVBubG9YYUFud1JwT25GNmZDVmlNSWh0YVJ4UGpFMkpVYnIwZlFaVEVoaG5SX1ZjcnBNbnkyNTZkb3ptWXYzNy1XZ2VxUQ?oc=5",
-          "source": "newsinfo.inquirer.net",
-          "date": "2026-12-12T17:16:00.000Z",
-          "lang": "English"
-        },
-        {
-          "title": "Families race to bring home Filipinos recruited in Dubai for Russia’s war",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPOVRiV2RBX3dOaGNsZVpIeTFJWVp6d0s3OE5IYU1mVGRnVFVtV3FvV3dfM1RYUnIyOFNicmVfSS05UENvNmlac0xRbHVUYzBla0ZibWxFWGtPZFZaSGlBX3pGaXFzYnNmVHh1VDJIeEVvUm81WVFlSjFEV2Y4RUJKSnlWb0xhaWNLcDNjRHhEZXNqWGcyRERiUkpmOGotVm9SMVNHdk8tZ2dqUS1Tbjg0UEY3S1FlbkxQ?oc=5",
-          "source": "rappler.com",
-          "date": "2026-12-12T03:30:00.000Z",
-          "lang": "English"
-        },
-        {
-          "title": "Lacson seeks probe into analyst's P3-B bribery claim in Sara Duterte impeachment",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUHdCYkVPT0VVVEx3VHIzSGQ4SzlySXhqZDNKNmlxbW1XdU9Na2JGMlNJb3Q5MG9yeS1sWFdwb3BidWRRVXhVQTlmVTdVNHNOZEtoTzhSYm1QZEFtUGF6d215RE1RdHFRMkRDTFdBbmFQMEt1UDZUbnBGRU5UbG9UMnFUWFNzUEZXWENzcjBXMVp6MkNIbUZwSDRxU3JqckI1Y2gxRGpyMXU1LW04YnJFLTFpaUIycWE0TmpzR29iMXNwLVk?oc=5",
+          "title": "UP yet to suspend Upsilon amid Basti Roque hazing death probe",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcEktWVdCU2FHX3ZSdS11cEJUdU1GNTZsTTNsenNaUHdQVzBJMTVLdFhubm5YeXlZOEI0eER3aE9yRFVVSGdtQnRydnQtZ2Q5YXRfelk5dXRKcGdJUVVXeXNsYjBkeHExMDVMVkdtSVlUaFFvNGMtWmVTclF1cE5uYmNUc19oZGgtZlRHQjM2TGw1aWIxZW02bEloeGdHM3ktdWs4czh0TlFKNU9YdHfSAbQBQVVfeXFMTW1lTnNPdnFFeVVIT1RXRmhORlNab1hiUHV5bkVYSTRDYWN4TzY1d05YbTRfOVQxTjQ5bXVzcTd5QVJkMk1xcXc0Y1hwMEtsS3JBa2FvZDFsbDhiT19FNUZwdWh2aGNsMEJjTjUzd2U0ME5EN1F1VVUxU1dtS2tfUjVYc2JHaEVNdE1WbDVPNjRPcGZmcWcxOXZhaVFKdUVQUElKT1ZRbXV5a0t1bjEzS3pBU19C?oc=5",
           "source": "philstar.com",
-          "date": "2026-12-12T09:28:00.000Z",
+          "date": "2026-12-13T07:05:00.000Z",
           "lang": "English"
         },
         {
-          "title": "DOH steps up ‘Iwas Paputok’ drive in Cagayan Valley as holidays approach",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTFIzcnVQUnpvUXRuVjlfdUMzb0ctalRRMFU2QUFCLU9qT3JBRzN5X0hpWG11TWZnQUI4YUtKXzRXVXVRY2owckpkbm1Fc0tmRWZ3ekg1ZzB0Z3AxWUpLR200SW9FTUFTUFpRZ200Q2tpVDhac1FhVUE1SWtfcmJ6MFZyQ2h0SWwybG9yOGNzUmZyWFh5eGRXUFZxaWVYSlJw?oc=5",
-          "source": "mb.com.ph",
-          "date": "2026-12-12T08:08:43.000Z",
+          "title": "After Senate cuts DPWH projects, House makes its case at bicam",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbExNS2ZSb2VOQnFpU3Y0QzBnT3R2RlFYaHlkdnNPbXJvNHEzemJROUZLR19mRnlrQ3BDcDR3WllfOFVlazdabC1MdENBVzUwWlF5a202RjhUTGtOMHdsZlNPcnAyaDA3Sm5YYTJsZW1mVGtmNzBWMWlnU0RscTQwU3V0U09PN3J1aWY0V0hQRkVpQVhfdEwyU2MzWEpoU3pBRjlDZEhFVnlzalp2Q3VaUDhn0gG4AUFVX3lxTFBIbTFILW1LY0FCOG5YNms1Nlg3Z0k5NU1LUk9kSWgwcjFVYkNpZ05XN2lsV3dkUGVIa010NFg4R1JCaG5sTldSSEpOeFdhbGFSRUdUdS1hZC14QWFKSXl4VWVsRjVKUnM3cDdUTWNxdjBrOEtGY1E3VmtXM2JiVFNQR1BGbEhsQmQ4UkFjUGx4aFZ4VVVTME1YTnNpNjc0UmcycEJ2LXJXZDJuc0J5Yi1IRHdVYmJ5MTQ?oc=5",
+          "source": "philstar.com",
+          "date": "2026-12-13T04:15:00.000Z",
           "lang": "English"
         },
         {
-          "title": "SAFC offers income opportunities to returning OFWs",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMmVlYndqazJPREQySm1pRDJQdzRxek1oRXh0NnltLUNIb0FGajFkNHI2M2prYXBvcU85WUpzSWYzdktiUmJEX08tMm9NMF9GY0hiOE1KSURteV8tM0ZCZXZ5WTRRVGE3VWJ4bU9lWVhFb2g5LXRQalRzU005TmFqVjFBME13VUVBQ180T01oSThJRFFycEZ2V3J1Vnd5OGVnR3VB?oc=5",
-          "source": "manilastandard.net",
-          "date": "2026-12-12T11:40:35.000Z",
-          "lang": "English"
-        },
-        {
-          "title": "Church-backed group asks senator-judges to decide based on evidence",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQR2dhQWNLanFMSUU3NDFmZ21aLUR3bHlxMFRyeUdqZDUyTjZ2RXdzZWt6a0lkcFJWMDVTNlZLZEplbU40b1o2b0hfVVF3SV9hczZyazZCT2VGZGJqalJBR2tIbkZCdWcyZ0Q3RTdpUUxnaDVmbU9oNUJ2czRnc2c5a3luRG5tZ2ZLcHJUT3B0bHVHalM2WUREMEczakxQeTA?oc=5",
-          "source": "pna.gov.ph",
-          "date": "2026-12-12T09:51:00.000Z",
-          "lang": "English"
-        },
-        {
-          "title": "UP fraternities call for probe of hazing case",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdmdmZ1RaRU5UZjcwTDQyOG1CeHZFOVFHc0xUUXhYM3NfTHE2enl3YXVlR0QwNmpvdjVkWENoaTlVdW9yMVEtLU9ZelRkQjhTMHctUUFlbkoxcWhfR1RqVkNzMXltdXFwVlk0dUhyZFlxNDhTZTdxMnN1ajBIUzJ0dlR2NUYtWERNRUgw0gGQAUFVX3lxTFB5cHZLYzdtOWw3UkpIM0xCZEtjdjg1T3NueURnYXZhVWlMd3ZqNTRMcVB5ckdJUFdnaUNxMWxXOUhrWjFIaXVZUXRZQU1KVzBFeGFUZTVSbVdfRnRBVjZobjdnbEs0ZGo2X2ZUeVVfM3BUa1hTSTUtMjc5N0dpUFZ6Zno4RVZrQURzTmdfRGoxdQ?oc=5",
+          "title": "Romblon seeks probe into rising sea turtle deaths",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVVVGVmk0a050UVA2NFhYa1JFR2R5QU4tVHFQTjlqdkhmUjBEOGFxeDJ4a1lLM3Rkb1c0UlJ4eVQ2YXc4V2k3TU94T19IWEJaNXZBajlkd1JyczQ5d0pucXNQS19aalE1b2sxLTVvU3VSZGw0a3IyRDgyaDRsVHFGZWVaTkpRUVhKZHQxZ01tS3XSAZYBQVVfeXFMTThGcHh6dWNDUWxxbnZwbGpPSmpWX29zWUZtUzF3ZE5GNkFWOWtvd3lxREpNSE9ZbTAzQ2FNbHFkQVc2anZiNW1vR2RZSlk5M0FGbWh4RkFiTFNqWUt0V0tKcHFmZEhXaFZzdk1DeDhxV04waXhHS1VVLTZHbzc0S0RUSkZYQXhlMkIwVDZxd3hoNWZ1ZGlB?oc=5",
           "source": "newsinfo.inquirer.net",
-          "date": "2026-12-12T20:50:00.000Z",
+          "date": "2026-12-13T01:31:00.000Z",
           "lang": "English"
         },
         {
-          "title": "Noise Barrage Marks End of Anti-VAWC Campaign, Highlights State Neglect",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVmxLeEQ0R3JBc2o1dEZTYUxubTJOWUpPaklhVjBLVnpLTDkxNFpEdlhZMTlVWmoyNTVuZFhTQnc5bDcya2JjNHBBZUdXWVFPU2J5SGloR1RNNWpKMmZ4QjlxZU1JU3ZHSVdLaC1WU0xCTldFWHI5OEdWMFN6c0M5UlBSWURpU2EweUZOa05hN0ZHbVEtR2NjOU5tLUJfamZldnVPTEhyTQ?oc=5",
-          "source": "tribune.net.ph",
-          "date": "2026-12-12T19:06:38.000Z",
+          "title": "Biggest winners, losers in 2027 budget bicam",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBuWFhUekFFRFhscGxJckMtOXlsZldvakgzNG5namdMeEtXWW81ZGlJb19TWGlIVWJ0TVFvNjVsX0xZMUY5R2JoWTFOUlZhRGRTUFViWFNNOXJPQUVaQVRWaTdOZ1pVZFV4eDQzRmFnbktjUHdyeVFSdQ?oc=5",
+          "source": "rappler.com",
+          "date": "2026-12-13T02:15:37.000Z",
+          "lang": "English"
+        },
+        {
+          "title": "DFA verifies identity of Filipino reportedly killed in combat in Ukraine",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWV9Xb3pqaENRWVFReFJmMTJycWI0U3FYVGNua2NsZWxSQXhvOHdnVU1NNEcxQkpUbUNSSXlnZ1Z2aFZIVU9uRlQ3NXRZNXI0OEJILUFEWWZwbVZGbUZtWHM5cW84WlNhSC1wbXlhYjBoLThGYWs1cnJOVUdtbzNfRHEySjJnWEpKS0x0Y2U2T2NHdGpaTzJwaVRzQlNYTmtCMDAwb213?oc=5",
+          "source": "pna.gov.ph",
+          "date": "2026-12-13T04:54:45.000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Easterlies to bring rains, thunderstorms across PH Sunday",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOLVVOaVh3S1p1S2Z4bVNWUHpwalFKeDNDRWVleVJHZ0xIdEdlY3k2RXRnWFVMWG5SXzBqUU0wU2lTRTdTYVVGZjdWdndya2NON3BvT19ieS1ycHNUVl9SZmtXUUh0Z0RHWWQ3NzVnVXR6aDQ0emFnM2ZTQ08zLXJPWlBYVGVwWlJESU9vbzJEcmdaNGN1Szk1aTQtMmzSAaIBQVVfeXFMUHJhMHRfXzN5NHU5ZUxoM0hPN0dZUzdKdWE2bW55MjQxeVl4NHdWQVdKMjl6VGdlUkJyeUhLdHdHanY0YTFzVFZGbVA0bDY3eEpBVGFZcHdZU2Nydmh5bDVyREFRVUhVV3hNeC1JTE9hQ0h3UmpBcUliaVF5clJ4dEZTMmdxN25VczFhQ01ZYjNLdlVrTU9nUUprZktKUWlQZEZn?oc=5",
+          "source": "newsinfo.inquirer.net",
+          "date": "2026-12-13T00:33:00.000Z",
+          "lang": "English"
+        },
+        {
+          "title": "AFP chief honors Kalayaan troops, leads Christmas gift-giving for kids",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRGdPRERrdjNxSnJHV0NOdEx1cHRaZHdFdHNxR2V4YWlWdFdmanV6bTNQd1V3enF2ZFlwVmY3NzQ4eWt6ZENzTWpNcUpKSF9BVi1iZjFvNV9SMUo2ZGJDMjg2WnJnVzNqVm41LXYtLTA3YzFqNEEtaGxOaTlrMFhkeDdES09wX3Jpb01wMXd1V0dNVy1aU2VGcWdSSEMtNmVMUWc?oc=5",
+          "source": "pna.gov.ph",
+          "date": "2026-12-13T08:29:00.000Z",
+          "lang": "English"
+        },
+        {
+          "title": "DA distributes ₱4.56-M fuel aid to 912 Quirino farmers",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRU9NdFNIdjJDY0VmWVM2YlIyU2VpanVlZV9wcmZaOFZQUmtkMV83RjEtVkpuU3A0d0hFaW9TNEhqcHd5MXRlem5EbE9kaGVQQURjaGtueEM4Mmk5WkhSa3FOczlfdkZTRGFSWi13empmZWw3cTk2c2hHNG5jUFlpN0hYRGxiTVBXM1pUTjZGUU1DeG1XRGVpam5JNHI?oc=5",
+          "source": "pia.gov.ph",
+          "date": "2026-12-13T06:21:07.000Z",
           "lang": "English"
         }
       ]
