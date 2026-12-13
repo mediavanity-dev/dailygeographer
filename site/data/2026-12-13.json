@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "updated": "2026-12-13T09:57:11.190Z",
+  "updated": "2026-12-13T13:21:28.449Z",
   "qid": "Q928",
   "name": "Philippines",
   "status": "UN member state",
@@ -64,21 +64,6 @@
   "weather": {
     "source": "MET Norway",
     "hours": [
-      [
-        "2026-12-13T09",
-        31,
-        "clearsky_night"
-      ],
-      [
-        "2026-12-13T10",
-        30,
-        "clearsky_night"
-      ],
-      [
-        "2026-12-13T11",
-        29,
-        "clearsky_night"
-      ],
       [
         "2026-12-13T12",
         29,
@@ -303,6 +288,21 @@
         "2026-12-15T08",
         32,
         "clearsky_day"
+      ],
+      [
+        "2026-12-15T09",
+        31,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-15T10",
+        30,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-15T11",
+        29,
+        "fair_night"
       ]
     ]
   },
@@ -322,7 +322,7 @@
   },
   "news": {
     "local": {
-      "label": "Last month",
+      "label": "Last 7 days",
       "items": [
         {
           "title": "A report is not a witness",
@@ -357,27 +357,6 @@
           "url": "https://www.philstar.com/headlines/2026/12/09/2575755/duterte-court-lerma-tells-icc-pain-seeing-killings-cheered",
           "source": "philstar.com",
           "date": "20261209T151500Z",
-          "lang": "English"
-        },
-        {
-          "title": "Remulla vows no interference in probe of UP student death",
-          "url": "https://www.manilatimes.net/2026/12/06/news/%20/remulla-vows-no-interference-in-probe-of-up-students-death/2484393",
-          "source": "manilatimes.net",
-          "date": "20261206T073000Z",
-          "lang": "English"
-        },
-        {
-          "title": "Parts of Metro Manila to have water interruptions this week",
-          "url": "https://www.manilatimes.net/2026/12/06/news/%20/parts-of-metro-manila-to-have-water-interruptions-this-week/2484385",
-          "source": "manilatimes.net",
-          "date": "20261206T073000Z",
-          "lang": "English"
-        },
-        {
-          "title": "What is hindering you?",
-          "url": "https://www.philstar.com/lifestyle/health-and-family/2026/12/06/2574976/what-hindering-you",
-          "source": "philstar.com",
-          "date": "20261206T041500Z",
           "lang": "English"
         }
       ]
@@ -447,31 +426,31 @@
       "label": "Top stories, PH:en edition",
       "items": [
         {
-          "title": "UP yet to suspend Upsilon amid Basti Roque hazing death probe",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcEktWVdCU2FHX3ZSdS11cEJUdU1GNTZsTTNsenNaUHdQVzBJMTVLdFhubm5YeXlZOEI0eER3aE9yRFVVSGdtQnRydnQtZ2Q5YXRfelk5dXRKcGdJUVVXeXNsYjBkeHExMDVMVkdtSVlUaFFvNGMtWmVTclF1cE5uYmNUc19oZGgtZlRHQjM2TGw1aWIxZW02bEloeGdHM3ktdWs4czh0TlFKNU9YdHfSAbQBQVVfeXFMTW1lTnNPdnFFeVVIT1RXRmhORlNab1hiUHV5bkVYSTRDYWN4TzY1d05YbTRfOVQxTjQ5bXVzcTd5QVJkMk1xcXc0Y1hwMEtsS3JBa2FvZDFsbDhiT19FNUZwdWh2aGNsMEJjTjUzd2U0ME5EN1F1VVUxU1dtS2tfUjVYc2JHaEVNdE1WbDVPNjRPcGZmcWcxOXZhaVFKdUVQUElKT1ZRbXV5a0t1bjEzS3pBU19C?oc=5",
-          "source": "philstar.com",
-          "date": "2026-12-13T07:05:00.000Z",
+          "title": "Marcos wants better services for Filipinos in 2027",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNT3BlNUJKNWpnRnVVYS1CZDN5N2pHZlpjNFduRDNESGpjWE0teTY2eEZKQ2RDcVQ1NXFNV3BtVDFETFYyT0FodWk3TXZGN2RiQVRIVmZkM1RPem1seHZtWHV0aWdzbi1WWEVhX05GVkh5dERVSU5ZMXFudTJxSFpZbVVjUGVoQQ?oc=5",
+          "source": "mb.com.ph",
+          "date": "2026-12-13T09:47:06.000Z",
           "lang": "English"
         },
         {
-          "title": "After Senate cuts DPWH projects, House makes its case at bicam",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbExNS2ZSb2VOQnFpU3Y0QzBnT3R2RlFYaHlkdnNPbXJvNHEzemJROUZLR19mRnlrQ3BDcDR3WllfOFVlazdabC1MdENBVzUwWlF5a202RjhUTGtOMHdsZlNPcnAyaDA3Sm5YYTJsZW1mVGtmNzBWMWlnU0RscTQwU3V0U09PN3J1aWY0V0hQRkVpQVhfdEwyU2MzWEpoU3pBRjlDZEhFVnlzalp2Q3VaUDhn0gG4AUFVX3lxTFBIbTFILW1LY0FCOG5YNms1Nlg3Z0k5NU1LUk9kSWgwcjFVYkNpZ05XN2lsV3dkUGVIa010NFg4R1JCaG5sTldSSEpOeFdhbGFSRUdUdS1hZC14QWFKSXl4VWVsRjVKUnM3cDdUTWNxdjBrOEtGY1E3VmtXM2JiVFNQR1BGbEhsQmQ4UkFjUGx4aFZ4VVVTME1YTnNpNjc0UmcycEJ2LXJXZDJuc0J5Yi1IRHdVYmJ5MTQ?oc=5",
-          "source": "philstar.com",
-          "date": "2026-12-13T04:15:00.000Z",
-          "lang": "English"
-        },
-        {
-          "title": "Romblon seeks probe into rising sea turtle deaths",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVVVGVmk0a050UVA2NFhYa1JFR2R5QU4tVHFQTjlqdkhmUjBEOGFxeDJ4a1lLM3Rkb1c0UlJ4eVQ2YXc4V2k3TU94T19IWEJaNXZBajlkd1JyczQ5d0pucXNQS19aalE1b2sxLTVvU3VSZGw0a3IyRDgyaDRsVHFGZWVaTkpRUVhKZHQxZ01tS3XSAZYBQVVfeXFMTThGcHh6dWNDUWxxbnZwbGpPSmpWX29zWUZtUzF3ZE5GNkFWOWtvd3lxREpNSE9ZbTAzQ2FNbHFkQVc2anZiNW1vR2RZSlk5M0FGbWh4RkFiTFNqWUt0V0tKcHFmZEhXaFZzdk1DeDhxV04waXhHS1VVLTZHbzc0S0RUSkZYQXhlMkIwVDZxd3hoNWZ1ZGlB?oc=5",
+          "title": "2027 budget: Erwin Tulfo sees long bicam talks on ayuda, infra, educ",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUzltRkh2MUVuWnlXN2dDVmp3WDRsWE03cU5KNjNySE92TTJhV3dmOU55b0tIMEh6dkRDY3BVajU5VVlfMmNSbE5oM01Pd3ZsNzlMOEoyNGpsRmpweTdnd0RrRk02RUFRbWhBNGc1OVJJcVlGSkNvbHV0R2ZlaHVwMnBEMmxKVlNjM2dtR0xHaFBCbnludXVDamZieHoydGwxMVJCVXp30gGrAUFVX3lxTFBfSkRjSnlHUERpYjVncFRUTDk4bFE2OFNfTnpfN2RacUNRYkxOVzFheklrRFllMHdNMWRsaTljZGVldlotdG1zWlRjdUZvalVsVXNRcXpmYVB2aDFEYjI2bWNvdzc1VnBRb05YSVR5Z3BZV3pnZEhlSE1UMllmRVhZdDFIazRLZVR4NktvMEdob2VhN3VrcmhhZkxwcm5DWW1MOTVRbWE3Zk1scw?oc=5",
           "source": "newsinfo.inquirer.net",
-          "date": "2026-12-13T01:31:00.000Z",
+          "date": "2026-12-13T04:54:00.000Z",
           "lang": "English"
         },
         {
-          "title": "Biggest winners, losers in 2027 budget bicam",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBuWFhUekFFRFhscGxJckMtOXlsZldvakgzNG5namdMeEtXWW81ZGlJb19TWGlIVWJ0TVFvNjVsX0xZMUY5R2JoWTFOUlZhRGRTUFViWFNNOXJPQUVaQVRWaTdOZ1pVZFV4eDQzRmFnbktjUHdyeVFSdQ?oc=5",
-          "source": "rappler.com",
-          "date": "2026-12-13T02:15:37.000Z",
+          "title": "Senate won't restore noncompliant DPWH projects in budget bicam – Lacson",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcUF3dV81c1VTYmx1Y0JFOFgtdjJRYm5lSVM2cEVfZjA0UlZERDkxUU0wQ2RBak5VbVgzdy0xTU01ZEFsSUZmUXBFMHRQR0VtbE1MQ2pqNm4xVE5MWlBmbzJZcUIxWTkxT3ZRY3VGNmc0LS1LY1diZHlvM2ZkcFlfcjRxbHNtdXhBYjJhTmNhWUNEb1k0VVB1WTgwaGZ2TjUzVThNbVpXV3RLWWJqS3g0eVcwVG5CSE50eDZWNtIBwwFBVV95cUxNQnFpZmFJTTFvdDMwZTlvRFlKcWYwNE1DWVpGMERlX2tlZkhUQk9mTUhxRU8tYUhsSVZGaXhkeXZkQ1ZqaHJha0JXa085Y0tLb3lSZ2Y1WkQ4emtRclZQc2dVaEFEVEdZZTJRdS1vd1hZcGxWbEM5eEQxcXo3NFAyWXpvZ1NSaFlydjFfSUhYcDdkckFUX0lyZFA5UWZoWnNJSWhwOHhId1ptaV8yMVVIeUFtN0dldnpFcG9BaWFud3pRaVk?oc=5",
+          "source": "philstar.com",
+          "date": "2026-12-13T07:31:00.000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Quezon fisherfolk receive P36-million worth of fisheries assistance",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeDIxYW9ScGdXa1hpVVFPeHk4TnNjNTd1VkpHWmg2YzFMY05oc3FQME1MeHozTUVUWm42bWxQNll2VHBPOXRGM2o0V1hYOXhlVDUwaDBkd1oyUTZHbTg0M2JrVFgzeVJWRDczWnRsN2lHVlo0NkNFbHR5bllWWE5uTmZ5V09qNU4wOFRtbDY4WjdFSTR2WWxLdmd3QkJIRUhTZG1QSzEzOFdBcUZNVHdpbk4tZER0Z9IBvAFBVV95cUxQS0hmUjdSVXpKY2F4R0tycmc0MHlYcjZpRVdMaFZfQW1OclhNbGRVMEJFdWVlQk4ybzlvRDZySDdxLTFweFVnX3F1NFFJanBNRWk3X2ItY3hLWjEzZDRNdUZfdkNYMkJTemJLQXlhajBWM3dvZXNIZTY1WUxNNG5YXzNnMzNLajdGWVF2T3NSQlg0NFZud0cxeHMwa2VKMjlUZFF5SWRaWnZ5SWF2ZjZzaEk3bHBWb1AzNDB0UQ?oc=5",
+          "source": "philstar.com",
+          "date": "2026-12-13T09:44:00.000Z",
           "lang": "English"
         },
         {
@@ -489,17 +468,17 @@
           "lang": "English"
         },
         {
+          "title": "Action against practices that normalize violence against women sought",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaFoyR3N0czdpLWNkU2pKWVVyZGNzd1pXd25PV2R1V1VicE41V2VvUERfUnpGMjNqWkxVQXE4SnNtUnRCa2dwNnYxOTBaVFI4YmtidWNHa0xYQ1lBMnRTeC15MUVFYkc4aklyZ2ZuMFgwMXdHM05NN0hFQmJIbmJzbEVmaE83YWxtVHFhUlNzT1hRWTlUUkttRktqNGZqWEE?oc=5",
+          "source": "mb.com.ph",
+          "date": "2026-12-13T06:33:33.000Z",
+          "lang": "English"
+        },
+        {
           "title": "AFP chief honors Kalayaan troops, leads Christmas gift-giving for kids",
           "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRGdPRERrdjNxSnJHV0NOdEx1cHRaZHdFdHNxR2V4YWlWdFdmanV6bTNQd1V3enF2ZFlwVmY3NzQ4eWt6ZENzTWpNcUpKSF9BVi1iZjFvNV9SMUo2ZGJDMjg2WnJnVzNqVm41LXYtLTA3YzFqNEEtaGxOaTlrMFhkeDdES09wX3Jpb01wMXd1V0dNVy1aU2VGcWdSSEMtNmVMUWc?oc=5",
           "source": "pna.gov.ph",
           "date": "2026-12-13T08:29:00.000Z",
-          "lang": "English"
-        },
-        {
-          "title": "DA distributes ₱4.56-M fuel aid to 912 Quirino farmers",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRU9NdFNIdjJDY0VmWVM2YlIyU2VpanVlZV9wcmZaOFZQUmtkMV83RjEtVkpuU3A0d0hFaW9TNEhqcHd5MXRlem5EbE9kaGVQQURjaGtueEM4Mmk5WkhSa3FOczlfdkZTRGFSWi13empmZWw3cTk2c2hHNG5jUFlpN0hYRGxiTVBXM1pUTjZGUU1DeG1XRGVpam5JNHI?oc=5",
-          "source": "pia.gov.ph",
-          "date": "2026-12-13T06:21:07.000Z",
           "lang": "English"
         }
       ]
