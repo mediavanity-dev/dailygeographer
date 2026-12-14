@@ -1,0 +1,305 @@
+{
+  "date": "2026-12-14",
+  "updated": "2026-12-14T07:54:18.166Z",
+  "qid": "Q16641",
+  "name": "American Samoa",
+  "status": "Unincorporated territory of the United States",
+  "officialName": "American Samoa",
+  "code": "AS",
+  "flag": {
+    "svg": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag%20of%20American%20Samoa.svg",
+    "alt": "Flag of American Samoa"
+  },
+  "facts": {
+    "Capital": "Pago Pago",
+    "Continent": "Insular Oceania",
+    "Population": "49,710",
+    "Area": "199 km²",
+    "Languages": "English, Samoan",
+    "Currency": "United States dollar",
+    "Time zones": "Pacific/Pago_Pago, Samoa Time Zone, UTC−11:00",
+    "Calling code": "+1684"
+  },
+  "map": "https://www.openstreetmap.org/?mlat=-14.295833&mlon=-170.7075#map=5/-14.295833/-170.7075",
+  "center": [
+    -14.295833,
+    -170.7075
+  ],
+  "neighbours": [],
+  "capital": {
+    "name": "Pago Pago",
+    "lat": -14.279444444,
+    "lon": -170.700555555,
+    "tz": "Pacific/Pago_Pago"
+  },
+  "hello": {
+    "text": "Talofa",
+    "lang": "Samoan"
+  },
+  "weather": {
+    "source": "MET Norway",
+    "hours": [
+      [
+        "2026-12-14T07",
+        27,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-14T08",
+        27,
+        "fair_night"
+      ],
+      [
+        "2026-12-14T09",
+        27,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-14T10",
+        26,
+        "lightrainshowers_night"
+      ],
+      [
+        "2026-12-14T11",
+        26,
+        "lightrainshowers_night"
+      ],
+      [
+        "2026-12-14T12",
+        26,
+        "lightrain"
+      ],
+      [
+        "2026-12-14T13",
+        26,
+        "lightrain"
+      ],
+      [
+        "2026-12-14T14",
+        26,
+        "lightrain"
+      ],
+      [
+        "2026-12-14T15",
+        26,
+        "lightrain"
+      ],
+      [
+        "2026-12-14T16",
+        26,
+        "lightrainshowers_night"
+      ],
+      [
+        "2026-12-14T17",
+        26,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-14T18",
+        27,
+        "lightrainshowers_day"
+      ],
+      [
+        "2026-12-14T19",
+        27,
+        "lightrainshowers_day"
+      ],
+      [
+        "2026-12-14T20",
+        26,
+        "cloudy"
+      ],
+      [
+        "2026-12-14T21",
+        27,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-14T22",
+        27,
+        "lightrain"
+      ],
+      [
+        "2026-12-14T23",
+        27,
+        "lightrain"
+      ],
+      [
+        "2026-12-15T00",
+        27,
+        "cloudy"
+      ],
+      [
+        "2026-12-15T01",
+        27,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-15T02",
+        27,
+        "cloudy"
+      ],
+      [
+        "2026-12-15T03",
+        27,
+        "cloudy"
+      ],
+      [
+        "2026-12-15T04",
+        27,
+        "cloudy"
+      ],
+      [
+        "2026-12-15T05",
+        27,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-15T06",
+        27,
+        "lightrainshowers_night"
+      ],
+      [
+        "2026-12-15T07",
+        26,
+        "lightrainshowers_night"
+      ],
+      [
+        "2026-12-15T08",
+        26,
+        "rainshowers_night"
+      ],
+      [
+        "2026-12-15T09",
+        26,
+        "lightrainshowers_night"
+      ],
+      [
+        "2026-12-15T10",
+        26,
+        "lightrainshowers_night"
+      ],
+      [
+        "2026-12-15T11",
+        26,
+        "lightrainshowers_night"
+      ],
+      [
+        "2026-12-15T12",
+        26,
+        "lightrainshowers_night"
+      ],
+      [
+        "2026-12-15T13",
+        26,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-15T14",
+        26,
+        "fair_night"
+      ],
+      [
+        "2026-12-15T15",
+        26,
+        "fair_night"
+      ],
+      [
+        "2026-12-15T16",
+        26,
+        "cloudy"
+      ],
+      [
+        "2026-12-15T17",
+        26,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-15T18",
+        26,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-15T19",
+        26,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-15T20",
+        26,
+        "lightrainshowers_day"
+      ],
+      [
+        "2026-12-15T21",
+        26,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-15T22",
+        26,
+        "lightrainshowers_day"
+      ],
+      [
+        "2026-12-15T23",
+        26,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-16T00",
+        26,
+        "lightrainshowers_day"
+      ],
+      [
+        "2026-12-16T01",
+        26,
+        "lightrainshowers_day"
+      ],
+      [
+        "2026-12-16T02",
+        26,
+        "fair_day"
+      ],
+      [
+        "2026-12-16T03",
+        26,
+        "fair_day"
+      ],
+      [
+        "2026-12-16T04",
+        26,
+        "fair_day"
+      ],
+      [
+        "2026-12-16T05",
+        26,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-16T06",
+        26,
+        "clearsky_night"
+      ]
+    ]
+  },
+  "summary": {
+    "extract": "American Samoa is a self-governing, unincorporated and unorganized territory of the United States located in the south Pacific Ocean, within the Polynesia subregion of Oceania. It is 40 miles (64 km) southeast of the island country of Samoa, east of the International Date Line and the French territory of Wallis and Futuna, west of the Cook Islands, north of Tonga, and some 310 miles (500 km) south of Tokelau. American Samoa is the southernmost territory of the United States, situated 2,200 miles (3,500 km) southwest of the U.S. state of Hawaii, and one of two U.S. territories south of the Equator, along with the uninhabited Jarvis Island.",
+    "url": "https://en.wikipedia.org/wiki/American_Samoa"
+  },
+  "history": {
+    "title": "History of American Samoa",
+    "paragraphs": [
+      "The islands of Samoa were originally inhabited by humans as early as 1000 BC. After being invaded by European colonists in the 18th century, by the 20th and 21st century, the islands were incorporated into Samoa (Western Samoa, Independent Samoa) and American Samoa (Eastern Samoa)."
+    ],
+    "url": "https://en.wikipedia.org/wiki/History_of_American_Samoa"
+  },
+  "news": {
+    "local": {
+      "label": "No recent headlines found",
+      "items": []
+    },
+    "international": {
+      "label": "No recent headlines found",
+      "items": []
+    }
+  }
+}
