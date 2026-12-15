@@ -9,7 +9,7 @@ const topo = JSON.parse(readFileSync(process.argv[2], 'utf8'));
 const places = JSON.parse(readFileSync(new URL('../countries.json', import.meta.url), 'utf8'));
 const UA = { 'User-Agent': 'dailygeographer.com build (https://dailygeographer.com)' };
 
-// ISO numeric codes and centres from Wikidata.
+// ISO numeric codes and centers from Wikidata.
 const q = `SELECT ?c ?num (SAMPLE(?co) AS ?coord) WHERE { VALUES ?c { ${places.map((p) => `wd:${p.qid}`).join(' ')} }
   OPTIONAL { ?c wdt:P299 ?num } OPTIONAL { ?c wdt:P625 ?co } } GROUP BY ?c ?num`;
 const rows = (await (await fetch(`https://query.wikidata.org/sparql?format=json&query=${encodeURIComponent(q)}`, { headers: UA })).json()).results.bindings;

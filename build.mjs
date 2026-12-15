@@ -62,9 +62,9 @@ const CROWN = 'British Crown Dependency', AU = 'External territory of Australia'
 const NL_CC = 'Constituent country of the Kingdom of the Netherlands';
 const STATUS = {
   DK: 'UN member state', // membership sits on the Danish Realm item in Wikidata
-  PS: 'UN observer state, recognised by most UN members', VA: 'UN observer state',
-  TW: 'Partially recognised state; claimed by the People\'s Republic of China',
-  XK: 'Partially recognised state; claimed by Serbia',
+  PS: 'UN observer state, recognized by most UN members', VA: 'UN observer state',
+  TW: 'Partially recognized state; claimed by the People\'s Republic of China',
+  XK: 'Partially recognized state; claimed by Serbia',
   EH: 'Non-self-governing territory (UN list); disputed between Morocco and the Sahrawi Republic',
   FK: `${BOT}; claimed by Argentina`, GI: `${BOT}; claimed by Spain`,
   AI: BOT, BM: BOT, KY: BOT, MS: BOT, PN: BOT, SH: BOT, TC: BOT, VG: BOT,
@@ -249,7 +249,7 @@ async function getNeighbours(qid) {
     return [...new Set(rows.map((r) => r.n.value.split('/').pop()))].map((q) => byQid.get(q)).filter(Boolean)
       .map((m) => ({ code: m.code, name: m.name })).sort((a, b) => a.name.localeCompare(b.name));
   } catch (err) {
-    console.warn('Neighbours failed:', err.message);
+    console.warn('Neighbors failed:', err.message);
     return undefined;
   }
 }

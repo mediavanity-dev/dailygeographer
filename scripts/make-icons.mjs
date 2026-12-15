@@ -2,7 +2,7 @@
 // App Store icons must be square and fully opaque (no alpha); iOS rounds the corners itself.
 //   npm i -D sharp      then    node scripts/make-icons.mjs
 // Capacitor 8's template uses one 1024px universal icon (AppIcon-512@2x.png) and three 2732px splash images.
-// Draw the icon as something recognisable at 60px: one bold motif in the app's colours, no small text.
+// Draw the icon as something recognizable at 60px: one bold motif in the app's colors, no small text.
 import sharp from 'sharp';
 import { readFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
@@ -10,7 +10,7 @@ import { fileURLToPath } from 'node:url';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const assets = join(root, 'ios', 'App', 'App', 'Assets.xcassets');
-const BG = '#1f5f8b';   // the icon's colour, so the launch screen and the icon match
+const BG = '#1f5f8b';   // the icon's color, so the launch screen and the icon match
 
 const svg = readFileSync(join(root, 'icons', 'icon.svg'), 'utf8');
 const square = svg.replace(/ rx="\d+"/, '');            // full-bleed background for the icon
