@@ -1,0 +1,359 @@
+{
+  "date": "2026-12-15",
+  "updated": "2026-12-15T10:07:16.346Z",
+  "qid": "Q691",
+  "name": "Papua New Guinea",
+  "status": "UN member state",
+  "officialName": "Papua New Guinea",
+  "code": "PG",
+  "flag": {
+    "svg": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag%20of%20Papua%20New%20Guinea.svg",
+    "alt": "Flag of Papua New Guinea"
+  },
+  "facts": {
+    "Capital": "Port Moresby",
+    "Continent": "Oceania",
+    "Population": "8,935,000",
+    "Area": "462,840 km²",
+    "Languages": "English, Hiri Motu, Papua New Guinean Sign Language, Tok Pisin",
+    "Currency": "kina",
+    "Time zones": "Pacific/Port_Moresby, UTC+10:00, UTC+11:00",
+    "Calling code": "+675"
+  },
+  "map": "https://www.openstreetmap.org/?mlat=-6.3&mlon=147.0#map=5/-6.3/147.0",
+  "center": [
+    -6.3,
+    147
+  ],
+  "neighbours": [
+    {
+      "code": "AU",
+      "name": "Australia"
+    },
+    {
+      "code": "FM",
+      "name": "Federated States of Micronesia"
+    },
+    {
+      "code": "ID",
+      "name": "Indonesia"
+    },
+    {
+      "code": "SB",
+      "name": "Solomon Islands"
+    }
+  ],
+  "capital": {
+    "name": "Port Moresby",
+    "lat": -9.478888888,
+    "lon": 147.149444444,
+    "tz": "Pacific/Port_Moresby"
+  },
+  "hello": {
+    "text": "Gude",
+    "lang": "Tok Pisin"
+  },
+  "weather": {
+    "source": "MET Norway",
+    "hours": [
+      [
+        "2026-12-15T10",
+        29,
+        "fair_night"
+      ],
+      [
+        "2026-12-15T11",
+        29,
+        "fair_night"
+      ],
+      [
+        "2026-12-15T12",
+        29,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-15T13",
+        28,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-15T14",
+        28,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-15T15",
+        28,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-15T16",
+        27,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-15T17",
+        27,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-15T18",
+        27,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-15T19",
+        27,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-15T20",
+        27,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-15T21",
+        28,
+        "fair_day"
+      ],
+      [
+        "2026-12-15T22",
+        30,
+        "fair_day"
+      ],
+      [
+        "2026-12-15T23",
+        31,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-16T00",
+        32,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-16T01",
+        32,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-16T02",
+        32,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-16T03",
+        31,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-16T04",
+        31,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-16T05",
+        31,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-16T06",
+        32,
+        "lightrainshowers_day"
+      ],
+      [
+        "2026-12-16T07",
+        31,
+        "lightrain"
+      ],
+      [
+        "2026-12-16T08",
+        30,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-16T09",
+        30,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-16T10",
+        30,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-16T11",
+        29,
+        "fair_night"
+      ],
+      [
+        "2026-12-16T12",
+        29,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-16T13",
+        29,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-16T14",
+        28,
+        "fair_night"
+      ],
+      [
+        "2026-12-16T15",
+        28,
+        "fair_night"
+      ],
+      [
+        "2026-12-16T16",
+        28,
+        "fair_night"
+      ],
+      [
+        "2026-12-16T17",
+        28,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-16T18",
+        27,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-16T19",
+        27,
+        "cloudy"
+      ],
+      [
+        "2026-12-16T20",
+        27,
+        "rain"
+      ],
+      [
+        "2026-12-16T21",
+        26,
+        "rain"
+      ],
+      [
+        "2026-12-16T22",
+        27,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-16T23",
+        30,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-17T00",
+        31,
+        "cloudy"
+      ],
+      [
+        "2026-12-17T01",
+        32,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-17T02",
+        31,
+        "cloudy"
+      ],
+      [
+        "2026-12-17T03",
+        31,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-17T04",
+        31,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-17T05",
+        30,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-17T06",
+        29,
+        "lightrainshowers_day"
+      ],
+      [
+        "2026-12-17T07",
+        30,
+        "lightrainshowers_day"
+      ],
+      [
+        "2026-12-17T08",
+        30,
+        "fair_night"
+      ],
+      [
+        "2026-12-17T09",
+        29,
+        "clearsky_night"
+      ]
+    ]
+  },
+  "summary": {
+    "extract": "Papua New Guinea (PNG), officially the Independent State of Papua New Guinea, is an island nation in Oceania that comprises the eastern half of the island of New Guinea and offshore islands in Melanesia, a region of the southwestern Pacific Ocean north of Australia. It has a land border with Indonesia to the west and maritime borders with Australia to the south and the Solomon Islands to the east. Its capital is Port Moresby. The country's 462,840 km2 (178,700 mi2) includes a large mainland and hundreds of islands.",
+    "url": "https://en.wikipedia.org/wiki/Papua_New_Guinea"
+  },
+  "history": {
+    "title": "History of Papua New Guinea",
+    "paragraphs": [
+      "The prehistory of Papua New Guinea can be traced to about 50,000–60,000 years ago, when people first migrated towards the Australian continent. Agriculture was established at least 7000 years ago in the New Guinea Highlands. Extensive trade networks operated throughout the region, and successive waves of migration included the spread of Austronesian languages around 3000 years ago, and the rise of the Lapita culture.",
+      "In 1545 the Spanish explorer Yñigo Ortiz de Retez was the first person to give the name \"New Guinea\" to the main island. European colonisation began in the 1880s when the eastern portion of New Guinea was divided between the German Empire and the British Empire. In WWI, the Allies took control of German New Guinea. After the war ended, the League of Nations gave Australia a mandate to administer the former German territory. In 1949, an Act was passed by the Parliament of Australia to form the administrative union of the Territory of Papua and New Guinea. On 16 September 1975, the Territory gained independence from Australia and became a sovereign state known as the Independent State of Papua New Guinea."
+    ],
+    "url": "https://en.wikipedia.org/wiki/History_of_Papua_New_Guinea"
+  },
+  "news": {
+    "local": {
+      "label": "No recent headlines found",
+      "items": []
+    },
+    "international": {
+      "label": "Last 7 days",
+      "items": [
+        {
+          "title": "Fiji town records no November rain for first time in 100 years",
+          "url": "https://www.freemalaysiatoday.com/category/world/2026/12/15/fiji-town-records-no-november-rain-for-first-time-in-100-years",
+          "source": "freemalaysiatoday.com",
+          "date": "20261215T043000Z",
+          "lang": "English"
+        },
+        {
+          "title": "M5 . 0 earthquake strikes near NEW GUINEA, PAPUA NEW GUINEA",
+          "url": "https://cedarnews.net/newstasks/1275926/m5-0-earthquake-strikes-near-new-guinea-papua-new-guinea/",
+          "source": "cedarnews.net",
+          "date": "20261213T030000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Ghana draws Haiti in Women World Cup Play - offs",
+          "url": "https://www.myjoyonline.com/ghana-draws-haiti-in-womens-world-cup-play-offs/",
+          "source": "myjoyonline.com",
+          "date": "20261210T150000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Papua New Guinea Joins USP As 13th Member Country",
+          "url": "https://www.scoop.co.nz/stories/WO2612/S00084/papua-new-guinea-joins-usp-as-13th-member-country.htm",
+          "source": "scoop.co.nz",
+          "date": "20261209T063000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Marubeni to purchase LNG from Papua LNG project",
+          "url": "https://www.lngindustry.com/liquid-natural-gas/08122026/marubeni-to-purchase-lng-from-papua-lng-project/",
+          "source": "lngindustry.com",
+          "date": "20261208T171500Z",
+          "lang": "English"
+        }
+      ]
+    }
+  }
+}
