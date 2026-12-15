@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "updated": "2026-12-15T10:07:16.346Z",
+  "updated": "2026-12-15T16:23:41.672Z",
   "qid": "Q691",
   "name": "Papua New Guinea",
   "status": "UN member state",
@@ -57,36 +57,6 @@
     "source": "MET Norway",
     "hours": [
       [
-        "2026-12-15T10",
-        29,
-        "fair_night"
-      ],
-      [
-        "2026-12-15T11",
-        29,
-        "fair_night"
-      ],
-      [
-        "2026-12-15T12",
-        29,
-        "partlycloudy_night"
-      ],
-      [
-        "2026-12-15T13",
-        28,
-        "partlycloudy_night"
-      ],
-      [
-        "2026-12-15T14",
-        28,
-        "partlycloudy_night"
-      ],
-      [
-        "2026-12-15T15",
-        28,
-        "partlycloudy_night"
-      ],
-      [
         "2026-12-15T16",
         27,
         "partlycloudy_night"
@@ -114,7 +84,7 @@
       [
         "2026-12-15T21",
         28,
-        "fair_day"
+        "partlycloudy_day"
       ],
       [
         "2026-12-15T22",
@@ -144,7 +114,7 @@
       [
         "2026-12-16T03",
         31,
-        "partlycloudy_day"
+        "fair_day"
       ],
       [
         "2026-12-16T04",
@@ -158,13 +128,13 @@
       ],
       [
         "2026-12-16T06",
-        32,
-        "lightrainshowers_day"
+        31,
+        "cloudy"
       ],
       [
         "2026-12-16T07",
         31,
-        "lightrain"
+        "partlycloudy_day"
       ],
       [
         "2026-12-16T08",
@@ -178,13 +148,13 @@
       ],
       [
         "2026-12-16T10",
-        30,
+        29,
         "partlycloudy_night"
       ],
       [
         "2026-12-16T11",
         29,
-        "fair_night"
+        "partlycloudy_night"
       ],
       [
         "2026-12-16T12",
@@ -199,17 +169,17 @@
       [
         "2026-12-16T14",
         28,
-        "fair_night"
+        "partlycloudy_night"
       ],
       [
         "2026-12-16T15",
         28,
-        "fair_night"
+        "partlycloudy_night"
       ],
       [
         "2026-12-16T16",
         28,
-        "fair_night"
+        "partlycloudy_night"
       ],
       [
         "2026-12-16T17",
@@ -229,22 +199,22 @@
       [
         "2026-12-16T20",
         27,
-        "rain"
+        "partlycloudy_day"
       ],
       [
         "2026-12-16T21",
-        26,
-        "rain"
+        28,
+        "cloudy"
       ],
       [
         "2026-12-16T22",
-        27,
-        "partlycloudy_day"
+        29,
+        "cloudy"
       ],
       [
         "2026-12-16T23",
         30,
-        "partlycloudy_day"
+        "cloudy"
       ],
       [
         "2026-12-17T00",
@@ -258,12 +228,12 @@
       ],
       [
         "2026-12-17T02",
-        31,
-        "cloudy"
+        32,
+        "partlycloudy_day"
       ],
       [
         "2026-12-17T03",
-        31,
+        30,
         "partlycloudy_day"
       ],
       [
@@ -273,13 +243,13 @@
       ],
       [
         "2026-12-17T05",
-        30,
+        31,
         "partlycloudy_day"
       ],
       [
         "2026-12-17T06",
         29,
-        "lightrainshowers_day"
+        "partlycloudy_day"
       ],
       [
         "2026-12-17T07",
@@ -294,7 +264,37 @@
       [
         "2026-12-17T09",
         29,
+        "fair_night"
+      ],
+      [
+        "2026-12-17T10",
+        29,
         "clearsky_night"
+      ],
+      [
+        "2026-12-17T11",
+        29,
+        "fair_night"
+      ],
+      [
+        "2026-12-17T12",
+        29,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-17T13",
+        28,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-17T14",
+        28,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-17T15",
+        28,
+        "partlycloudy_night"
       ]
     ]
   },
