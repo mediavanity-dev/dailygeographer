@@ -1,0 +1,496 @@
+{
+  "date": "2026-12-16",
+  "updated": "2026-12-16T06:00:08.969Z",
+  "qid": "Q159",
+  "name": "Russia",
+  "status": "UN member state",
+  "officialName": "Russia",
+  "code": "RU",
+  "flag": {
+    "svg": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag%20of%20Russia.svg",
+    "alt": "Flag of Russia"
+  },
+  "facts": {
+    "Capital": "Moscow",
+    "Continent": "Europe, Eurasia, Asia",
+    "Population": "146,119,928",
+    "Area": "17,098,246 km²",
+    "Languages": "Abaza, Adyghe, Aghul, Avar, Azerbaijani, Bashkir, Buryat, Chechen, Chuvash, Crimean Tatar, Dargwa, Erzya, Ingush, Kabardian, Kalmyk, Karachay-Balkar, Khakas, Komi, Kumyk, Lak, Lezgian, Mari, Moksha, Nogai, Ossetian, Russian, Rutulian, Southern Altai, Tabasaran, Tat, Tatar, Tsakhur, Tuvan, Udmurt, Ukrainian, Yakut",
+    "Currency": "Russian ruble",
+    "Time zones": "UTC+02:00",
+    "Calling code": "+7"
+  },
+  "map": "https://www.openstreetmap.org/?mlat=66.416666666&mlon=94.25#map=5/66.416666666/94.25",
+  "center": [
+    66.416666666,
+    94.25
+  ],
+  "neighbours": [
+    {
+      "code": "AZ",
+      "name": "Azerbaijan"
+    },
+    {
+      "code": "BY",
+      "name": "Belarus"
+    },
+    {
+      "code": "CN",
+      "name": "China"
+    },
+    {
+      "code": "EE",
+      "name": "Estonia"
+    },
+    {
+      "code": "FI",
+      "name": "Finland"
+    },
+    {
+      "code": "GE",
+      "name": "Georgia"
+    },
+    {
+      "code": "JP",
+      "name": "Japan"
+    },
+    {
+      "code": "KZ",
+      "name": "Kazakhstan"
+    },
+    {
+      "code": "LV",
+      "name": "Latvia"
+    },
+    {
+      "code": "LT",
+      "name": "Lithuania"
+    },
+    {
+      "code": "MN",
+      "name": "Mongolia"
+    },
+    {
+      "code": "KP",
+      "name": "North Korea"
+    },
+    {
+      "code": "NO",
+      "name": "Norway"
+    },
+    {
+      "code": "PL",
+      "name": "Poland"
+    },
+    {
+      "code": "SE",
+      "name": "Sweden"
+    },
+    {
+      "code": "UA",
+      "name": "Ukraine"
+    },
+    {
+      "code": "US",
+      "name": "United States"
+    }
+  ],
+  "capital": {
+    "name": "Moscow",
+    "lat": 55.750555555,
+    "lon": 37.6175,
+    "tz": "Europe/Moscow"
+  },
+  "hello": {
+    "text": "Здравствуйте",
+    "say": "Zdravstvuyte",
+    "lang": "Russian"
+  },
+  "weather": {
+    "source": "MET Norway",
+    "hours": [
+      [
+        "2026-12-16T05",
+        -9,
+        "cloudy"
+      ],
+      [
+        "2026-12-16T06",
+        -8,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-16T07",
+        -8,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-16T08",
+        -9,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-16T09",
+        -9,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-16T10",
+        -10,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-16T11",
+        -11,
+        "cloudy"
+      ],
+      [
+        "2026-12-16T12",
+        -10,
+        "fair_day"
+      ],
+      [
+        "2026-12-16T13",
+        -10,
+        "cloudy"
+      ],
+      [
+        "2026-12-16T14",
+        -10,
+        "cloudy"
+      ],
+      [
+        "2026-12-16T15",
+        -9,
+        "cloudy"
+      ],
+      [
+        "2026-12-16T16",
+        -9,
+        "cloudy"
+      ],
+      [
+        "2026-12-16T17",
+        -8,
+        "cloudy"
+      ],
+      [
+        "2026-12-16T18",
+        -8,
+        "cloudy"
+      ],
+      [
+        "2026-12-16T19",
+        -8,
+        "cloudy"
+      ],
+      [
+        "2026-12-16T20",
+        -7,
+        "cloudy"
+      ],
+      [
+        "2026-12-16T21",
+        -7,
+        "cloudy"
+      ],
+      [
+        "2026-12-16T22",
+        -7,
+        "cloudy"
+      ],
+      [
+        "2026-12-16T23",
+        -6,
+        "cloudy"
+      ],
+      [
+        "2026-12-17T00",
+        -6,
+        "cloudy"
+      ],
+      [
+        "2026-12-17T01",
+        -5,
+        "cloudy"
+      ],
+      [
+        "2026-12-17T02",
+        -5,
+        "cloudy"
+      ],
+      [
+        "2026-12-17T03",
+        -5,
+        "cloudy"
+      ],
+      [
+        "2026-12-17T04",
+        -4,
+        "cloudy"
+      ],
+      [
+        "2026-12-17T05",
+        -4,
+        "lightsnow"
+      ],
+      [
+        "2026-12-17T06",
+        -3,
+        "lightsnow"
+      ],
+      [
+        "2026-12-17T07",
+        -3,
+        "cloudy"
+      ],
+      [
+        "2026-12-17T08",
+        -3,
+        "cloudy"
+      ],
+      [
+        "2026-12-17T09",
+        -2,
+        "cloudy"
+      ],
+      [
+        "2026-12-17T10",
+        -2,
+        "lightsnow"
+      ],
+      [
+        "2026-12-17T11",
+        -2,
+        "cloudy"
+      ],
+      [
+        "2026-12-17T12",
+        -1,
+        "cloudy"
+      ],
+      [
+        "2026-12-17T13",
+        -1,
+        "cloudy"
+      ],
+      [
+        "2026-12-17T14",
+        0,
+        "cloudy"
+      ],
+      [
+        "2026-12-17T15",
+        0,
+        "cloudy"
+      ],
+      [
+        "2026-12-17T16",
+        0,
+        "cloudy"
+      ],
+      [
+        "2026-12-17T17",
+        0,
+        "cloudy"
+      ],
+      [
+        "2026-12-17T18",
+        1,
+        "cloudy"
+      ],
+      [
+        "2026-12-17T19",
+        1,
+        "cloudy"
+      ],
+      [
+        "2026-12-17T20",
+        1,
+        "cloudy"
+      ],
+      [
+        "2026-12-17T21",
+        1,
+        "cloudy"
+      ],
+      [
+        "2026-12-17T22",
+        1,
+        "cloudy"
+      ],
+      [
+        "2026-12-17T23",
+        1,
+        "cloudy"
+      ],
+      [
+        "2026-12-18T00",
+        1,
+        "cloudy"
+      ],
+      [
+        "2026-12-18T01",
+        1,
+        "cloudy"
+      ],
+      [
+        "2026-12-18T02",
+        2,
+        "cloudy"
+      ],
+      [
+        "2026-12-18T03",
+        1,
+        "cloudy"
+      ],
+      [
+        "2026-12-18T04",
+        1,
+        "cloudy"
+      ]
+    ]
+  },
+  "summary": {
+    "extract": "Russia, or the Russian Federation, is a country in Eastern Europe and North Asia. It is the largest country in the world, spanning eleven time zones and sharing land borders with fourteen countries. With a population of over 140 million, Russia is the most populous country in Europe and the ninth-most populous in the world. It is a highly urbanised country, with three-quarters of its population living in urban areas. Moscow, the most populous metropolitan area in Europe, is the capital and largest city of Russia, while Saint Petersburg is its second-largest city and a major cultural centre.",
+    "url": "https://en.wikipedia.org/wiki/Russia"
+  },
+  "history": {
+    "title": "History of Russia",
+    "paragraphs": [
+      "The history of Russia begins with the histories of the East Slavs. The traditional start date of specifically Russian history is the establishment of the Rus' state in the north in the year 862, ruled by Varangians. In 882, Prince Oleg of Novgorod seized Kiev, uniting the northern and southern lands of the Eastern Slavs under one authority, moving the governance center to Kiev by the end of the 10th century, and maintaining northern and southern parts with significant autonomy from each other. The state adopted Christianity from the Byzantine Empire in 988, beginning the synthesis of Byzantine, Slavic and Scandinavian cultures that defined Russian culture for the next millennium. Kievan Rus' ultimately disintegrated as a state due to the Mongol invasions in 1237–1240. After the 13th century, Moscow emerged as a significant political and cultural force, driving the gathering of Russian territories. By the end of the 15th century, many of the petty principalities around Moscow had been united with the Grand Duchy of Moscow, which took full control of its own sovereignty under Ivan the Great.",
+      "Ivan the Terrible transformed the Grand Duchy into the Tsardom of Russia in 1547.  However, the death of Ivan's son Feodor I without issue in 1598 created a succession crisis and led Russia into a period of chaos and civil war known as the Time of Troubles, ending with the coronation of Michael Romanov as the first Tsar of the Romanov dynasty in 1613.  During the rest of the seventeenth century, Russia completed the  exploration and conquest of Siberia, claiming lands as far as the Pacific Ocean by the end of the century.  Domestically, Russia faced numerous uprisings of the various ethnic groups under their control, as exemplified by the Cossack leader Stenka Razin, who led a revolt in 1670–1671. In 1721, in the wake of the Great Northern War, Tsar Peter the Great renamed the state as the Russian Empire; he is also noted for establishing St. Petersburg as the new capital of his Empire, and for his introducing Western European culture to Russia. In 1762, Russia came under the control of Catherine the Great, who continued the westernizing policies of Peter the Great, and ushered in the era of the Russian Enlightenment.  Catherine's grandson, Alexander I, repulsed an invasion by the French Emperor Napoleon, leading Russia into the status of one of the great powers.",
+      "Peasant revolts intensified during the nineteenth century, culminating with Alexander II abolishing Russian serfdom in 1861.  In the following decades, reform efforts such as the Stolypin reforms of 1906–1914, the constitution of 1906, and the State Duma (1906–1917) attempted to open and liberalize the economy and political system, but the emperors refused to relinquish autocratic rule and resisted sharing their power. A combination of economic breakdown, mismanagement over Russia's involvement in World War I, and discontent with the autocratic system of government triggered the Russian Revolution in 1917. The end of the monarchy initially brought into office a coalition of liberals and moderate socialists, but their failed policies led to the October Revolution. In 1922, Soviet Russia, along with the Ukrainian SSR, Byelorussian SSR, and Transcaucasian SFSR signed the Treaty on the Creation of the USSR, officially merging all four republics to form the Soviet Union as a single state. Between 1922 and 1991 the history of Russia essentially became the history of the Soviet Union. During this period, the Soviet Union was one of the victors in World War II after recovering from a surprise invasion in 1941 by Nazi Germany and its collaborators, which had previously signed a non-aggression pact with the Soviet Union. The Soviet Union's network of satellite states in Eastern Europe, which were brought into its sphere of influence in the closing stages of World War II, helped the country become a superpower competing with fellow superpower the United States and other Western countries in the Cold War.",
+      "By the mid-1980s, with the weaknesses of Soviet economic and political structures becoming acute, Mikhail Gorbachev embarked on major reforms, which eventually led to the weakening of the communist party and dissolution of the Soviet Union, leaving Russia again on its own and marking the start of the history of post-Soviet Russia. The Russian Soviet Federative Socialist Republic renamed itself as the Russian Federation and became the primary successor state to the Soviet Union. Russia retained its nuclear arsenal but lost its superpower status. Scrapping the central planning and state-ownership of property of the Soviet era in the 1990s, new leaders, led by President Vladimir Putin, took political and economic power after 2000 and engaged in an assertive foreign policy. Coupled with economic growth, Russia has since regained significant global status as a world power. Russia's 2014 annexation of the Crimean Peninsula led to economic sanctions imposed by the United States and the European Union. Russia's 2022 invasion of Ukraine led to significantly expanded sanctions. Under Putin's leadership, corruption in Russia is rated as the worst in Europe, and Russia's human rights situation has been increasingly criticized by international observers."
+    ],
+    "url": "https://en.wikipedia.org/wiki/History_of_Russia"
+  },
+  "news": {
+    "local": {
+      "label": "No recent headlines found",
+      "items": []
+    },
+    "international": {
+      "label": "Last 24 hours",
+      "items": [
+        {
+          "title": "Zelenskiy says he would be willing to step down if Russia ends the war",
+          "url": "https://www.thehindubusinessline.com/news/world/zelenskiy-says-he-would-be-willing-to-step-down-if-russia-ends-the-war/article71820846.ece",
+          "source": "thehindubusinessline.com",
+          "date": "20261216T053000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Vanuatu cannot afford to ignore climate science: Regenvanu",
+          "url": "https://www.postcourier.com.pg/vanuatu-cannot-afford-to-ignore-climate-science-regenvanu/",
+          "source": "postcourier.com.pg",
+          "date": "20261216T053000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Progressive Charlestown",
+          "url": "https://www.progressive-charlestown.com/search?updated-max=2026-12-13T23:59:00-05:00&max-results=15",
+          "source": "progressive-charlestown.com",
+          "date": "20261216T053000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Brazilian President Lula says G20 Summit ignored climate change, warns against fossil fuel dependence",
+          "url": "https://www.orissapost.com/brazilian-president-lula-says-g20-summit-ignored-climate-change-warns-against-fossil-fuel-dependence/",
+          "source": "orissapost.com",
+          "date": "20261216T053000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Trump  totally reject global AI rules, favours US - China approach",
+          "url": "https://www.ghanamma.com/2026/12/16/trump-totally-rejects-global-ai-rules-favours-us-china-approach-4/",
+          "source": "ghanamma.com",
+          "date": "20261216T053000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Trump At G20: Says Putin Wants A Deal, But Zelensky Doesnt; Zelensky Accuses US Of Helping Putin Save Face",
+          "url": "https://www.i24news.tv/en/news/international/artc-trump-at-g20-says-putin-wants-a-deal-but-zelensky-doesn-t-zelensky-accuses-us-of-helping-putin-save-face",
+          "source": "i24news.tv",
+          "date": "20261216T053000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Grand jury refused to indict ex - FBI chief Comey in classified leak case, prosecutor says",
+          "url": "https://www.butlereagle.com/20261215/grand-jury-refused-to-indict-ex-fbi-chief-comey-in-classified-leak-case-prosecutor-says/",
+          "source": "butlereagle.com",
+          "date": "20261216T053000Z",
+          "lang": "English"
+        },
+        {
+          "title": "I believe Putin wants peace deal, Zelenskyy doesnt, says Trump",
+          "url": "http://www.floridastatesman.com/news/279506608/i-believe-putin-wants-peace-deal-zelenskyy-doesnt-says-trump",
+          "source": "floridastatesman.com",
+          "date": "20261216T053000Z",
+          "lang": "English"
+        }
+      ]
+    },
+    "google": {
+      "label": "Top stories, RU:ru edition",
+      "items": [
+        {
+          "title": "Трамп сделал неожиданное заявление о завершении СВО",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9hMldWVmhjMllFVEpnZEQ5c2Z0bTRMemRxZmJMaF9ld1Q3RVpLbnFqWGNYbmptazRBU29NSUxzdGpEQkFwOHZj?oc=5",
+          "source": "ura.news",
+          "date": "2026-12-15T16:39:00.000Z",
+          "lang": "Russian"
+        },
+        {
+          "title": "Ракетная опасность объявлена на территории Прикамья: где еще действует особый режим",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5pUDcwTk1ySW14RWFiU3gweW40S2hwRVlwMXgzQUhIbThVTXlGU0RnT05qUzhKYVlxelloMVNrRmEwYXNVMVpv?oc=5",
+          "source": "ura.news",
+          "date": "2026-12-16T01:13:00.000Z",
+          "lang": "Russian"
+        },
+        {
+          "title": "Россия и Украина провели первый этап крупнейшего обмена пленными",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOamFXSURmQVprd1BBYmZtVU8xWFhvNG5iS1EySl9JUFkzMUFEeUE1Tm5sLTd4RFktYWw0Y2FuMDQ1Z2xKOEFNcDdCV3F0X2hMQVhQX2pseFFqSk9oRnUyRDZsMW9rMU1TVE4tZzVYOFl1RVNCS0t6a1h1ZDdDZ01hZWxB?oc=5",
+          "source": "vedomosti.ru",
+          "date": "2026-12-15T14:13:52.000Z",
+          "lang": "Russian"
+        },
+        {
+          "title": "«Мы хотим этого»: Мерц обратился с новым требованием к России",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWUxjdEpfaXRMVXFManFIX0hYYWlRTVpQTjFTUGNjam1DcjB1UGVVZUhtUC1hUUtaZHBoaU1JVllab3VvVjJkVThBUnZheXNQV0VUUy1MektqLVRJVVExSGQ2dXE3Tmh0TFdfdzZfOG0zVjBsZ0FEQjFfWXZGdm96WmJoa1dKQUdCcHZhTnNnbl9RYjY5M3FfUFlLMnl3ajVuaG5fT1QxMjdleHhJVmM3cg?oc=5",
+          "source": "rtvi.com",
+          "date": "2026-12-14T20:40:01.000Z",
+          "lang": "Russian"
+        },
+        {
+          "title": "О чем рассказал Мишустин на встрече с Путиным",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeVM5OTVrQURFSmxGbUp0emlnaGFtTmhyWHg0V2RDT1dDUkZFQjlZV2V1RjJzMXBXZ1MyaDk4UmdrTEhhdVdNVVRuaXo1WDVqU1M5Z3dnTkpBcGVJZGRFZVlMYlVsYTlabmo0RTFrZDE1VHlwcWNXWnM3dGduVFNEYlVNV3dFOHRCdVRWVFRtX0M0cUU?oc=5",
+          "source": "vedomosti.ru",
+          "date": "2026-12-15T18:56:32.000Z",
+          "lang": "Russian"
+        },
+        {
+          "title": "Пять работников промпредприятия пострадали при ракетной атаке в Пермском крае",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE83VFpCR183al9wODJwdkR3RzdUdVdTSDlqeXg2aDNPcWtxSHprcC1QeWJ3ZXU5QmNNQkd1bkR6Um90VzhHeGpFcktXX0FiYjTSAUtBVV95cUxPU1dwYjVueDBMdzIxZ2xsb2hob1ZqMjFyZTFWYzFxUjNGVmVnTXZnLUdIQk90X1BBZHl4bFN0QXhGM3JSUEo2S2pyZmc?oc=5",
+          "source": "interfax.ru",
+          "date": "2026-12-16T04:04:00.000Z",
+          "lang": "Russian"
+        },
+        {
+          "title": "Каждую шестую малоимущую семью лишат социальных пособий, чтобы сэкономить деньги для войны",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTm1jTjVjZ3ZGLURFVkg5LUYteHBURUg2dUZfdUhyeHdOYnpMSG15WXpvMUNIaC1haEg2MUFCdHZ4aWY0cEF3cy1RQ3NuOTM5aEZoM1Raa012R1dPckI2cWRoRzJJRzV4bDgzMVhPRjd4dWY4emFtV3Z2MTVPMFVsZERYdFl3bHFXTEZCVlkzbkllSDhoTEJOSVBYZTItYmt0V0hHdWprSUxGaWxERUp0QXpXVFhWRjBUVmRNc0xIVF81NF9ZZWVwMQ?oc=5",
+          "source": "ru.themoscowtimes.com",
+          "date": "2026-12-15T05:32:57.000Z",
+          "lang": "Russian"
+        },
+        {
+          "title": "Охота за «Рассветом»: в ЕС ввели санкции против русского аналога Starlink",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNT0pZWG9tQlFlNzY2MmtxNFBSRG02ZDJTYXl1TUlOdkcyX0gxcFQ1Uy1Hby11VjM1WUMxZ3oxS05DUDlVY0QzUll6Rl9Zei1HbkRHbW1jZ0E5cjAxZ1BWZ1hrdkpVRjA1QUFvVUVSam5yOE1sbGM1eVYteExpZU9VQXBCZk9EcDM0OWkwLXJHUjBQTG1rQ29fUUVWdmQ0S1NNYkF2SGpXYWV4TGZTYlHSAbIBQVVfeXFMTXdtUmp2Rjgwd3U3V2NYVmdvT3VDQzN0WkdxLWRUZ084aDRGZV95NG5LbExmLUxtc1ozUkNtZVo5eWNuRUJqUHlobzB2TWdnMmhMcGtWRWlFQWtubHdGU2wwVEZUVjkxdXpUVHZzZkVfOHhUbjh6Mm94OUNlb2VBWEFWRzFUS2lWdzNfa2tIMVFLZGk1aVMxMnVGbzN0VWhxdFZXSXFzQzRPM2NoZ1d4eXhyQQ?oc=5",
+          "source": "eadaily.com",
+          "date": "2026-12-15T14:18:00.000Z",
+          "lang": "Russian"
+        }
+      ]
+    }
+  }
+}
