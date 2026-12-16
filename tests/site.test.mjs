@@ -4,6 +4,7 @@ import { mkdtempSync, readFileSync, readdirSync, existsSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { build, esc, pastPlaces, slug } from '../scripts/build-site.mjs';
+import { countPlaces } from '../scripts/how-many-countries.mjs';
 
 test('addresses are plain', () => {
   assert.equal(slug("Côte d'Ivoire"), 'cote-divoire');
@@ -15,6 +16,12 @@ test('every place on the list has its own address', () => {
   const all = JSON.parse(readFileSync(new URL('../site/places.json', import.meta.url), 'utf8')).map((p) => slug(p.name));
   assert.equal(new Set(all).size, all.length);
   assert.ok(all.every(Boolean));
+});
+
+test('the counts on the how-many-countries page add up', () => {
+  const all = JSON.parse(readFileSync(new URL('../countries.json', import.meta.url), 'utf8')), c = countPlaces(all);
+  assert.deepEqual([c.un.length, c.observers.length, c.partial.length, c.territories.length], [193, 2, 2, 46]);
+  assert.equal(249 - 7 + 1, all.length);
 });
 
 test('today and tomorrow are left out, and a repeat keeps its newest day', () => {

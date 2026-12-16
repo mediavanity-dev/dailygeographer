@@ -1,6 +1,7 @@
 // Builds _site/, what GitHub Pages serves: a copy of site/ plus plain HTML that search engines can read.
 //  - places/<name>/  one page for each place whose day has passed (never today's or tomorrow's: no spoilers)
 //  - places/         the list of those places
+//  - how-many-countries/  the guide in scripts/how-many-countries.mjs, counted from countries.json
 //  - index.html      the same page, with a short section under the app; today's answer and the past names are
 //                    inside closed <details>, because the site hides names a reader hasn't met yet
 //  - sitemap.xml     all of the above
@@ -10,6 +11,7 @@ import { cpSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } f
 import { dirname, join } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { flagEmoji, frame } from '../site/js/map.js';
+import { howManyBody } from './how-many-countries.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const SITE = 'https://dailygeographer.com/';
@@ -72,7 +74,7 @@ const shell = ({ path, title, description, body }) => `<!doctype html>
   <main>
 ${body}
   </main>
-  <p class="note small"><a href="/places/">Places so far</a> · <a href="/support.html">Support</a> · <a href="/privacy.html">Privacy</a></p>
+  <p class="note small"><a href="/places/">Places so far</a> · <a href="/how-many-countries/">How many countries are there?</a> · <a href="/support.html">Support</a> · <a href="/privacy.html">Privacy</a></p>
 </div>
 </body>
 </html>
@@ -109,6 +111,7 @@ export function homeSection(today, past) {
     <section class="card">
       <h2>How it works</h2>
       <p>The Daily Geographer brings you one of the world's 243 countries and territories each day. Guess it from six clues, or go straight to the page: where it is, the time and weather there now, its facts, its history and the day's headlines. Each place comes round once before any repeats.</p>
+      <p>Why 243? See <a href="/how-many-countries/">how many countries there are</a>.</p>
     </section>
     ${today ? `<section class="panel"><details><summary><h2>Show the answer for ${words(today.date, { month: 'long', day: 'numeric' })}</h2></summary><div class="body"><p><strong>${esc(today.name)}</strong></p>${first ? `<p>${esc(first)}</p><p class="note small">From Wikipedia, CC BY-SA.</p>` : ''}</div></details></section>` : ''}
     <section class="panel"><details><summary><h2>Show recent places (gives away past answers)</h2></summary><div class="body">${list(past.slice(0, 7))}<p><a href="/places/">All ${past.length} places so far</a></p></div></details></section>
@@ -133,11 +136,15 @@ export function build(out = join(root, '_site'), today = new Date().toISOString(
     description: `The ${past.length} countries and territories The Daily Geographer has visited so far, each with a map, facts and neighbors. A new one every day.`,
     body: `    <div class="past"><h1>Places so far</h1><p class="lede">${past.length} of 243 countries and territories, newest first. This list gives away past answers. <a href="/">Guess today's place</a> first if you like.</p>${list(past)}</div>` }));
 
+  write('how-many-countries', shell({ path: 'how-many-countries/', title: 'How many countries are there? 193, 195, 243 or 249',
+    description: 'The usual answer is 195: 193 United Nations members and two observer states. Here is why you also see 193, 197 and 249, and the full list of 243 places where people live.',
+    body: howManyBody(JSON.parse(readFileSync(join(root, 'countries.json'), 'utf8')), { esc, slugs }) }));
+
   const html = readFileSync(join(src, 'index.html'), 'utf8'), view = '<main id="view"><p class="status">Loading…</p></main>';
   if (!html.includes(view)) throw new Error('index.html: the place for the search-engine section was not found');
   writeFileSync(join(out, 'index.html'), html.replace(view, () => view + homeSection(days.find((d) => d.date === today), past))
     .replace('needs JavaScript.', 'needs JavaScript for the game. You can still read about <a href="/places/">the places so far</a>.'));
-  const urls = [['', today], ['places/', past[0]?.date], ['support.html'], ['privacy.html'], ...past.map((d) => [`places/${slug(d.name)}/`, d.date])];
+  const urls = [['', today], ['places/', past[0]?.date], ['how-many-countries/'], ['support.html'], ['privacy.html'], ...past.map((d) => [`places/${slug(d.name)}/`, d.date])];
   writeFileSync(join(out, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(([u, m]) => `  <url><loc>${SITE}${u}</loc>${m ? `<lastmod>${m}</lastmod>` : ''}</url>`).join('\n')}\n</urlset>\n`);
   return past.length;
 }

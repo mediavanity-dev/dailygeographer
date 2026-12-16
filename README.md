@@ -20,6 +20,7 @@ No server and no database. A scheduled GitHub Action runs `build.mjs`, which wri
 | `site/index.html` | The whole page (HTML, CSS and JS in one file) |
 | `site/data/YYYY-MM-DD.json` | One file per day, written by the build. Don't edit by hand |
 | `scripts/build-site.mjs` | Run at each deploy: copies `site/` to `_site/` (what Pages serves) and adds plain pages for search engines: `places/<name>/` for each past day, a section under the home page, the sitemap. Today's answer stays inside a closed section |
+| `scripts/how-many-countries.mjs` | The page `/how-many-countries/`, counted from `countries.json`. If the list changes, the build (and the daily update) stops until this page's wording is reviewed; recheck its outside figures about once a year |
 | `build.mjs` | Picks the day's place and fetches facts, summary, history and news (Node, no dependencies) |
 | `countries.json` | The rotation list: 243 places (ISO 3166-1 with a permanent population, plus Kosovo), each with a political status |
 | `rotation.json` | Who has appeared this cycle, so each place appears once per cycle |

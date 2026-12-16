@@ -1253,7 +1253,7 @@
     "qid": "Q1246",
     "title": "Kosovo",
     "name": "Kosovo",
-    "status": "Partially recognised state; claimed by Serbia",
+    "status": "Partially recognized state; claimed by Serbia",
     "fips": [
       "KV"
     ],
@@ -1825,7 +1825,7 @@
     "qid": "Q219060",
     "title": "Palestine",
     "name": "Palestine",
-    "status": "UN observer state, recognised by most UN members",
+    "status": "UN observer state, recognized by most UN members",
     "fips": [
       "WE",
       "GZ"
@@ -2372,7 +2372,7 @@
     "qid": "Q865",
     "title": "Taiwan",
     "name": "Taiwan",
-    "status": "Partially recognised state; claimed by the People's Republic of China",
+    "status": "Partially recognized state; claimed by the People's Republic of China",
     "fips": [
       "TW"
     ],
