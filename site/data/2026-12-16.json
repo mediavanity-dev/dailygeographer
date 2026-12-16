@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "updated": "2026-12-16T10:07:28.335Z",
+  "updated": "2026-12-16T17:09:43.438Z",
   "qid": "Q159",
   "name": "Russia",
   "status": "UN member state",
@@ -110,36 +110,6 @@
     "source": "MET Norway",
     "hours": [
       [
-        "2026-12-16T10",
-        -8,
-        "cloudy"
-      ],
-      [
-        "2026-12-16T11",
-        -8,
-        "clearsky_day"
-      ],
-      [
-        "2026-12-16T12",
-        -9,
-        "partlycloudy_day"
-      ],
-      [
-        "2026-12-16T13",
-        -9,
-        "cloudy"
-      ],
-      [
-        "2026-12-16T14",
-        -9,
-        "cloudy"
-      ],
-      [
-        "2026-12-16T15",
-        -8,
-        "cloudy"
-      ],
-      [
         "2026-12-16T16",
         -8,
         "cloudy"
@@ -151,32 +121,32 @@
       ],
       [
         "2026-12-16T18",
-        -8,
+        -7,
         "cloudy"
       ],
       [
         "2026-12-16T19",
-        -8,
+        -7,
         "cloudy"
       ],
       [
         "2026-12-16T20",
-        -8,
+        -7,
         "cloudy"
       ],
       [
         "2026-12-16T21",
-        -8,
+        -7,
         "cloudy"
       ],
       [
         "2026-12-16T22",
-        -7,
+        -6,
         "cloudy"
       ],
       [
         "2026-12-16T23",
-        -7,
+        -6,
         "cloudy"
       ],
       [
@@ -186,7 +156,7 @@
       ],
       [
         "2026-12-17T01",
-        -6,
+        -5,
         "cloudy"
       ],
       [
@@ -202,7 +172,7 @@
       [
         "2026-12-17T04",
         -4,
-        "cloudy"
+        "lightsnow"
       ],
       [
         "2026-12-17T05",
@@ -222,7 +192,7 @@
       [
         "2026-12-17T08",
         -2,
-        "cloudy"
+        "lightsnow"
       ],
       [
         "2026-12-17T09",
@@ -291,27 +261,27 @@
       ],
       [
         "2026-12-17T22",
-        2,
+        1,
         "cloudy"
       ],
       [
         "2026-12-17T23",
-        2,
+        1,
         "cloudy"
       ],
       [
         "2026-12-18T00",
-        2,
+        1,
         "cloudy"
       ],
       [
         "2026-12-18T01",
-        2,
+        1,
         "cloudy"
       ],
       [
         "2026-12-18T02",
-        2,
+        1,
         "cloudy"
       ],
       [
@@ -331,21 +301,51 @@
       ],
       [
         "2026-12-18T06",
-        2,
+        1,
         "cloudy"
       ],
       [
         "2026-12-18T07",
-        2,
+        1,
         "cloudy"
       ],
       [
         "2026-12-18T08",
-        2,
+        1,
         "cloudy"
       ],
       [
         "2026-12-18T09",
+        1,
+        "cloudy"
+      ],
+      [
+        "2026-12-18T10",
+        1,
+        "cloudy"
+      ],
+      [
+        "2026-12-18T11",
+        1,
+        "lightsleet"
+      ],
+      [
+        "2026-12-18T12",
+        1,
+        "lightsleet"
+      ],
+      [
+        "2026-12-18T13",
+        1,
+        "cloudy"
+      ],
+      [
+        "2026-12-18T14",
+        1,
+        "cloudy"
+      ],
+      [
+        "2026-12-18T15",
         1,
         "cloudy"
       ]
@@ -367,66 +367,123 @@
   },
   "news": {
     "local": {
-      "label": "No recent headlines found",
-      "items": []
+      "label": "Last 24 hours",
+      "items": [
+        {
+          "title": "Hyundai Starts Bayon Production in Turkey as Hybrid Pivot to Avoid EU Emissions Fines",
+          "url": "https://pravdareport.com/news/auto/177188-hyundai-bayon-production-turkey-hybrid-transition/",
+          "source": "pravdareport.com",
+          "date": "20261216T073000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Китай и США договорились о сотрудничестве по чипам",
+          "url": "https://www.interfax.ru/world/1135946",
+          "source": "interfax.ru",
+          "date": "20261216T073000Z",
+          "lang": "Russian"
+        },
+        {
+          "title": "Житель Улан - Удэ расчленил знакомого и убил сожительницу | Байкал - Дейли - Новости Бурятии и Улан - Удэ в реальном времени",
+          "url": "https://www.baikal-daily.ru/news/20/536422/",
+          "source": "baikal-daily.ru",
+          "date": "20261216T073000Z",
+          "lang": "Russian"
+        },
+        {
+          "title": "Сериал  Гарри Поттер  от HBO может получить больше семи сезонов",
+          "url": "https://www.playground.ru/misc/news/serial_garri_potter_ot_hbo_mozhet_poluchit_bolshe_semi_sezonov-1900065",
+          "source": "playground.ru",
+          "date": "20261216T073000Z",
+          "lang": "Russian"
+        },
+        {
+          "title": "Две страны заблокировали путь Украины в ЕС",
+          "url": "https://lenta.ru/news/2026/12/16/dve-strany-zablokirovali-put-ukrainy-v-es/",
+          "source": "lenta.ru",
+          "date": "20261216T073000Z",
+          "lang": "Russian"
+        },
+        {
+          "title": "Вклад « Доход Плюс » Уралсиба – в Топ - 10 рейтинга краткосрочных вкладов",
+          "url": "https://sia.ru/?section=484&action=show_news&id=16835959",
+          "source": "sia.ru",
+          "date": "20261216T073000Z",
+          "lang": "Russian"
+        },
+        {
+          "title": "На Украине застрелили убийцу двух полицейских при задержании:: Новости дня / ВЗГЛЯД",
+          "url": "https://vz.ru/news/2026/12/16/1489604.html",
+          "source": "vz.ru",
+          "date": "20261216T073000Z",
+          "lang": "Russian"
+        },
+        {
+          "title": "Минпромторг предложил маркировать товары трансграничной онлайн - торговли",
+          "url": "https://www.pnp.ru/economics/minpromtorg-predlozhil-markirovat-tovary-transgranichnoy-onlayn-torgovli.html",
+          "source": "pnp.ru",
+          "date": "20261216T073000Z",
+          "lang": "Russian"
+        }
+      ]
     },
     "international": {
       "label": "Last 24 hours",
       "items": [
         {
-          "title": "Zelenskiy says he would be willing to step down if Russia ends the war",
-          "url": "https://www.thehindubusinessline.com/news/world/zelenskiy-says-he-would-be-willing-to-step-down-if-russia-ends-the-war/article71820846.ece",
-          "source": "thehindubusinessline.com",
-          "date": "20261216T053000Z",
+          "title": "Leak of united kingdom ambassador note on Trump could lead to criminal sanctions – Burnham",
+          "url": "https://www.times-series.co.uk/news/national/26821881.leak-uk-ambassadors-note-trump-lead-criminal-sanctions---burnham/",
+          "source": "times-series.co.uk",
+          "date": "20261216T073000Z",
           "lang": "English"
         },
         {
-          "title": "Vanuatu cannot afford to ignore climate science: Regenvanu",
-          "url": "https://www.postcourier.com.pg/vanuatu-cannot-afford-to-ignore-climate-science-regenvanu/",
-          "source": "postcourier.com.pg",
-          "date": "20261216T053000Z",
+          "title": "Russia and Ukraine say theyve exchanged 500 prisoners from each side",
+          "url": "https://www.wclk.com/2026-12-16/russia-and-ukraine-say-theyve-exchanged-500-prisoners-from-each-side",
+          "source": "wclk.com",
+          "date": "20261216T073000Z",
           "lang": "English"
         },
         {
-          "title": "Progressive Charlestown",
-          "url": "https://www.progressive-charlestown.com/search?updated-max=2026-12-13T23:59:00-05:00&max-results=15",
-          "source": "progressive-charlestown.com",
-          "date": "20261216T053000Z",
+          "title": "Russia and Ukraine say theyve exchanged 500 prisoners from each side in the first stage of a swap",
+          "url": "https://kdhnews.com/news/nation/russia-and-ukraine-say-theyve-exchanged-500-prisoners-from-each-side-in-the-first-stage/article_7012f2cc-ccc8-5d35-8439-d662f81b0595.html",
+          "source": "kdhnews.com",
+          "date": "20261216T073000Z",
           "lang": "English"
         },
         {
-          "title": "Brazilian President Lula says G20 Summit ignored climate change, warns against fossil fuel dependence",
-          "url": "https://www.orissapost.com/brazilian-president-lula-says-g20-summit-ignored-climate-change-warns-against-fossil-fuel-dependence/",
-          "source": "orissapost.com",
-          "date": "20261216T053000Z",
+          "title": "美國 「 政 、 經 」 備忘錄 – 開欄文 - 時事論壇",
+          "url": "https://city.udn.com/2976/7295372?raid=7301531",
+          "source": "city.udn.com",
+          "date": "20261216T073000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Leak of united kingdom ambassador note on Trump could lead to criminal sanctions – Burnham | Dumbarton and Vale of Leven Reporter",
+          "url": "https://www.dumbartonreporter.co.uk/news/national/26821881.leak-uk-ambassadors-note-trump-lead-criminal-sanctions---burnham/",
+          "source": "dumbartonreporter.co.uk",
+          "date": "20261216T073000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Asia Pacific Emerging as a Home for AI - powered Entrepreneurship, with Eight Markets in the Global Top 30: Visa Report",
+          "url": "http://www.asiabulletin.com/news/279506523/asia-pacific-emerging-as-a-home-for-ai-powered-entrepreneurship-with-eight-markets-in-the-global-top-30-visa-report",
+          "source": "asiabulletin.com",
+          "date": "20261216T073000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Zhuhai Airshow impresses again with Chinese aerospace prowess",
+          "url": "http://www.asiabulletin.com/news/279506637/zhuhai-airshow-impresses-again-with-chinese-aerospace-prowess",
+          "source": "asiabulletin.com",
+          "date": "20261216T073000Z",
           "lang": "English"
         },
         {
           "title": "Trump  totally reject global AI rules, favours US - China approach",
-          "url": "https://www.ghanamma.com/2026/12/16/trump-totally-rejects-global-ai-rules-favours-us-china-approach-4/",
+          "url": "https://www.ghanamma.com/2026/12/16/trump-totally-rejects-global-ai-rules-favours-us-china-approach-6/",
           "source": "ghanamma.com",
-          "date": "20261216T053000Z",
-          "lang": "English"
-        },
-        {
-          "title": "Trump At G20: Says Putin Wants A Deal, But Zelensky Doesnt; Zelensky Accuses US Of Helping Putin Save Face",
-          "url": "https://www.i24news.tv/en/news/international/artc-trump-at-g20-says-putin-wants-a-deal-but-zelensky-doesn-t-zelensky-accuses-us-of-helping-putin-save-face",
-          "source": "i24news.tv",
-          "date": "20261216T053000Z",
-          "lang": "English"
-        },
-        {
-          "title": "Grand jury refused to indict ex - FBI chief Comey in classified leak case, prosecutor says",
-          "url": "https://www.butlereagle.com/20261215/grand-jury-refused-to-indict-ex-fbi-chief-comey-in-classified-leak-case-prosecutor-says/",
-          "source": "butlereagle.com",
-          "date": "20261216T053000Z",
-          "lang": "English"
-        },
-        {
-          "title": "I believe Putin wants peace deal, Zelenskyy doesnt, says Trump",
-          "url": "http://www.floridastatesman.com/news/279506608/i-believe-putin-wants-peace-deal-zelenskyy-doesnt-says-trump",
-          "source": "floridastatesman.com",
-          "date": "20261216T053000Z",
+          "date": "20261216T073000Z",
           "lang": "English"
         }
       ]
@@ -435,59 +492,59 @@
       "label": "Top stories, RU:ru edition",
       "items": [
         {
-          "title": "При ракетном ударе по Пермскому краю пострадали люди: карта атак БПЛА на 16 декабря",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBnMVZyWDBiTGV1R0NGTWZLY0w0eUVvT3hFOVh2YV93bWVEcGVsay1hYmFpa1RMdjVjUGp0QlBIWVRxN2ZpN19WSzAyWWc?oc=5",
-          "source": "ura.news",
-          "date": "2026-12-16T05:48:00.000Z",
-          "lang": "Russian"
-        },
-        {
-          "title": "Трамп назвал Зеленского плохим лидером и призвал провести выборы на Украине",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQnNMczBXOWRwWk0zbkVaZFk4a0FmMkgzcTNOcTA2ZU8zNWxFempiZ3gxbFhZM29PNEV3OEc2SllTRE5HLV9tdG1YaVdnR3JZQ25JYnJ6dlpZRUNuTDVJM216bUl2bzJrX0UtVEt1dGpNZHVUUDBEQi1GTkdtWEs5Mm4yVjE4QjZSVkF3cnVHVTlnWTBESE80?oc=5",
+          "title": "Фото. Возвращение «железного Феликса»: судьба монументов Дзержинскому",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQkJXNWFUb3pyeW1zbUgtUmtPaGlkb2pFWlFXaml1N3pzR1MyMjJNY1lCVVVTTm52U0lZR2RPeGQwZFdXNnV3VlBmQVE2RWhuUlpjdWYxYzFYT2NQRWpnMzZsalMybVpENTVoS1RoNC1aNEF5Q2hhUjB5XzNScEl3bW85cXJTSGVuQk5oVDN2ZjZybloyTnlF?oc=5",
           "source": "vedomosti.ru",
-          "date": "2026-12-16T04:28:28.000Z",
+          "date": "2026-12-16T11:45:48.000Z",
           "lang": "Russian"
         },
         {
-          "title": "Украина выпустила 224 БПЛА по российским регионам",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBQNkJMSzJuVGNtSzgwd0hwVDlBRXk4TmM2WnF5YmlWREJGUUtzdGkyVGF5VVlDVGJUdERvYzd1WmpHaTJpM3pF?oc=5",
+          "title": "Итоги масштабного обмена военнопленными между Россией и Украиной",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVTZnQ2J5ajJ3aGFTcThBelY1dmRkSEtlUndPLVNBTFd4LVpja2JUbTdxQ01yMUF4RXp5R3BaNDNYbmdjdVl0ejVKWmQ3WVdlOE9KUXZCd2tyaVdMVTNBV0RaLWx1em9hTjRLV1VHbDBveW9MRmdjSGdub1J4dXhpUV8tNHRLbS1hbkNLQUNGMzU?oc=5",
+          "source": "vedomosti.ru",
+          "date": "2026-12-16T13:28:59.000Z",
+          "lang": "Russian"
+        },
+        {
+          "title": "Мост «Вантовый» рухнул после удара ВС РФ",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFByX1lIZHpmT253X2E5WmNZRXZkOS1YYl82LVVudUplSUROU21vdk1HelVZeFpKRGNQN1YxbFUzMjg1a2h4QWpn?oc=5",
           "source": "ura.news",
-          "date": "2026-12-16T05:51:00.000Z",
+          "date": "2026-12-16T14:34:00.000Z",
           "lang": "Russian"
         },
         {
-          "title": "ВС РФ ударили по «Южмашу», ТЭЦ в Киеве и сухогрузу с военным грузом",
+          "title": "Эрдоган ответил на вопрос о передаче российских С-400 другой стране",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE92WG1LNk5zNEZZOGhkaEo4dTZ0emh3cjdDd2NUN2xCN0JwanNZaEdzQWxMVmZ1NzhkZHdXd3JzUUx2STAydlpEVG1KeERrYlZCcUJPZnVlR2tfUkZtcENvSlI0QWNoUmFNVV8yVTVWVU1WQzBNU3FvcDllalJkZ9IBgwFBVV95cUxQU1d0VmNrUGprcVFsRC05cDJzUVdHdGlpSExrY2pyRkJ6eExmQ3dGWDN1WWtSQk5xSkMtWnhISUg3ZGlZQWNpbW9hYVRlUC1nb1JCbkJhckg2VlFFN0pQNU9DeVVobEdsTk1JUWNtS19iTTVxcGRuTW5XSTVFLXpoUnd2QQ?oc=5",
+          "source": "lenta.news",
+          "date": "2026-12-16T14:48:22.000Z",
+          "lang": "Russian"
+        },
+        {
+          "title": "Об итогах саммита «Группы двадцати»",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1BcDdUMVBTUmhqejFqQzZ4S1F1MUp0YmFLZElzMnNyR1AtUUVJMU9RMmtkRDBfbHhwUHhGcUlabDlxdzdfV2w1Q2p6LXBCYVd3bHM2ZU9qMHR3dw?oc=5",
+          "source": "mid.ru",
+          "date": "2026-12-16T08:52:11.000Z",
+          "lang": "Russian"
+        },
+        {
+          "title": "ВС РФ ударили по «Южмашу», ТЭЦ в Киеве и сухогрузу с вооружением",
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8yaG1IWXR4Y05BTE5FMWI5bzhVUHBEUWMyaXpFclFaTG1mS3E4d1ZBZjAzSm01RDhueDVST3NZTTk4MGlsNmFlNGJESXhQcTM5TC03NdIBU0FVX3lxTE1kYnhiNTgtT0phXzFjakF5dlp2QnY4dnBPd2VRRG14WnVrUHNQTm9XSmE2RkxJUjZwNDhhQXNsTFNxVWNoSGhUaXUwVzZ2UjA1MlBB?oc=5",
           "source": "business-gazeta.ru",
           "date": "2026-12-16T06:23:00.000Z",
           "lang": "Russian"
         },
         {
-          "title": "Бразилия не признала совместную декларацию по итогам саммита G20",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbHpjYl91N2lnNmFpS18tdmpacHNiajhxTUlGWk5wNTgzZTBtTUJreDUweXh5ZlpyTDB5VUVJdTlZMFlXNWZaV2RWa1RHV1RfaUh6c01pREM3Nk01R2RuUXY4cGFIZ3p2QkxOZUZDVzVNR2J0am0tb2JQRi1YWGV1LXhib19aQQ?oc=5",
-          "source": "vedomosti.ru",
-          "date": "2026-12-16T03:29:37.000Z",
+          "title": "Журналист Акинченко вернулся в Россию после задержания в США",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1Ldld6ZkRVWnZuQnl6dEpqWFhYc281Z3JFVTQ0OHBtb0NHVF83LU9DWHBXckpwck93OEs3bVU5Q3gwemNScXJN?oc=5",
+          "source": "ura.news",
+          "date": "2026-12-16T15:06:00.000Z",
           "lang": "Russian"
         },
         {
-          "title": "«Ракеты не помидоры» — кому достанутся российские С-400 после отказа Турции?",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQmlfZ3dOVU1ybDRRMkphRmNJVTlReGlPMy1mTmE3ZE5QRFdoQUVfWk1kUjlGNS14eVNVOEtjbUxGUUtLZ2R2eDJUMHhKWVBTLXU0REY1MFFvR1F1N0h4Qnd1V2J1YlA2SU9fSzVXTFlBTjBOQWJCOUw5TjV3QU1rUHFIUm5NaFY3bnZ2S2FZYlNmSmlhX3U1WnluNUEtb2JyblJpMFVnQ2JsaTYyOXA3ONIBtAFBVV95cUxPb0VnSk9TOFFIVEtjSGdYMEMxYUlNNGt6XzdMV3haVk83d1EycHJDOGlpeWhpMUwzTEV5Nlk4Z0RBX3h0NHJvY1l0WXp3WUVKUVl2VFVfald6SEpJbm1XWDdkaHhjYzhzcFZHYmFERHpyNmd2YVY5Zk9MelRJMTNVTU91QVNMMlN6d3VnSk4tYkJzVUxESUJWTV9ueDRvLTVydFYwclV6Wk1iWldMR1pWWV9HUHE?oc=5",
-          "source": "eadaily.com",
-          "date": "2026-12-16T08:17:00.000Z",
-          "lang": "Russian"
-        },
-        {
-          "title": "Взрыв газа в Верхней Салде",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1uNFdLbEZfaHNBc2VsZ0UzcE9GNWstNFQweG1qNGZXc3h4X09OVmdnS1BXNHYtZnF0QnZQZzMweDZXdHA1eUVpOW1haVRWdTF3T0E?oc=5",
-          "source": "interfax.ru",
-          "date": "2026-12-15T17:34:53.000Z",
-          "lang": "Russian"
-        },
-        {
-          "title": "Взрыв бытового газа обрушил три этажа жилого дома — один человек погиб, двое пострадали",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPM2wzYkdpdmVtTmRKZmFZRDg4WVNndVBGX1N6cDNQR3RpQ3BfbXozczRnd2R5N3VFRnd2aXF6d2NON3k0WGxnem1MbHg1em9oeUppTGdqMWIxbEoyVjdQOGNNQlN1VUdqYVVaM01qalBfUkg0cFhtVlRPS3ZPdG9oR1A4emF2WGxCemh0d3lyeS1YMTlmRVZiOVR6RUR3bHJBTkkwSldtMHBtdXJQN0w1UUtfU1hNd9IBvgFBVV95cUxOc0FkQnJiS2wxOUxwYVViQXV3U0VFSVB6Z1lJbnhBbmd3SW9jdk41MzNJMUVLY1VNUDk4cU9aTGxLQ0szakE5dlVFclEzTlEyaC1CM2Vsc3JSakhOOTVUdmRvVG9raHE2M0ZQUjcwNWlGUDFta2NjdldBbEFtaGs0bFhYcmZObFM4MXk5NWFZUmUybEw1NEJTaHdsb3R6cHRLOEJmUktxRXIyVzh5ZnliV0xmVlk5dEFpNlVQNURB?oc=5",
-          "source": "kazanfirst.ru",
-          "date": "2026-12-15T17:02:37.000Z",
+          "title": "Из украинского плена освобождены 19 бойцов из Кудымкара и Пермского края",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1Wb2c1ZmFYY09vaWQ5aWNtb0NkQ1cyaVRUNXl2dUw4YjhCUzZkVk5oOUdpZGdhR19KcDl3a01lemhkbFZFdlRieVpDQQ?oc=5",
+          "source": "parmanews.ru",
+          "date": "2026-12-16T12:52:40.000Z",
           "lang": "Russian"
         }
       ]
