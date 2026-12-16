@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "updated": "2026-12-16T06:00:08.969Z",
+  "updated": "2026-12-16T10:07:28.335Z",
   "qid": "Q159",
   "name": "Russia",
   "status": "UN member state",
@@ -110,63 +110,38 @@
     "source": "MET Norway",
     "hours": [
       [
-        "2026-12-16T05",
-        -9,
-        "cloudy"
-      ],
-      [
-        "2026-12-16T06",
-        -8,
-        "partlycloudy_day"
-      ],
-      [
-        "2026-12-16T07",
-        -8,
-        "partlycloudy_day"
-      ],
-      [
-        "2026-12-16T08",
-        -9,
-        "partlycloudy_day"
-      ],
-      [
-        "2026-12-16T09",
-        -9,
-        "partlycloudy_day"
-      ],
-      [
         "2026-12-16T10",
-        -10,
-        "partlycloudy_day"
+        -8,
+        "cloudy"
       ],
       [
         "2026-12-16T11",
-        -11,
-        "cloudy"
+        -8,
+        "clearsky_day"
       ],
       [
         "2026-12-16T12",
-        -10,
-        "fair_day"
+        -9,
+        "partlycloudy_day"
       ],
       [
         "2026-12-16T13",
-        -10,
+        -9,
         "cloudy"
       ],
       [
         "2026-12-16T14",
-        -10,
+        -9,
         "cloudy"
       ],
       [
         "2026-12-16T15",
-        -9,
+        -8,
         "cloudy"
       ],
       [
         "2026-12-16T16",
-        -9,
+        -8,
         "cloudy"
       ],
       [
@@ -186,12 +161,12 @@
       ],
       [
         "2026-12-16T20",
-        -7,
+        -8,
         "cloudy"
       ],
       [
         "2026-12-16T21",
-        -7,
+        -8,
         "cloudy"
       ],
       [
@@ -201,7 +176,7 @@
       ],
       [
         "2026-12-16T23",
-        -6,
+        -7,
         "cloudy"
       ],
       [
@@ -211,7 +186,7 @@
       ],
       [
         "2026-12-17T01",
-        -5,
+        -6,
         "cloudy"
       ],
       [
@@ -232,7 +207,7 @@
       [
         "2026-12-17T05",
         -4,
-        "lightsnow"
+        "cloudy"
       ],
       [
         "2026-12-17T06",
@@ -242,11 +217,11 @@
       [
         "2026-12-17T07",
         -3,
-        "cloudy"
+        "lightsnow"
       ],
       [
         "2026-12-17T08",
-        -3,
+        -2,
         "cloudy"
       ],
       [
@@ -256,22 +231,22 @@
       ],
       [
         "2026-12-17T10",
-        -2,
-        "lightsnow"
+        -1,
+        "cloudy"
       ],
       [
         "2026-12-17T11",
-        -2,
+        -1,
         "cloudy"
       ],
       [
         "2026-12-17T12",
-        -1,
+        0,
         "cloudy"
       ],
       [
         "2026-12-17T13",
-        -1,
+        0,
         "cloudy"
       ],
       [
@@ -286,12 +261,12 @@
       ],
       [
         "2026-12-17T16",
-        0,
+        1,
         "cloudy"
       ],
       [
         "2026-12-17T17",
-        0,
+        1,
         "cloudy"
       ],
       [
@@ -316,22 +291,22 @@
       ],
       [
         "2026-12-17T22",
-        1,
+        2,
         "cloudy"
       ],
       [
         "2026-12-17T23",
-        1,
+        2,
         "cloudy"
       ],
       [
         "2026-12-18T00",
-        1,
+        2,
         "cloudy"
       ],
       [
         "2026-12-18T01",
-        1,
+        2,
         "cloudy"
       ],
       [
@@ -341,11 +316,36 @@
       ],
       [
         "2026-12-18T03",
-        1,
+        2,
         "cloudy"
       ],
       [
         "2026-12-18T04",
+        2,
+        "cloudy"
+      ],
+      [
+        "2026-12-18T05",
+        2,
+        "cloudy"
+      ],
+      [
+        "2026-12-18T06",
+        2,
+        "cloudy"
+      ],
+      [
+        "2026-12-18T07",
+        2,
+        "cloudy"
+      ],
+      [
+        "2026-12-18T08",
+        2,
+        "cloudy"
+      ],
+      [
+        "2026-12-18T09",
         1,
         "cloudy"
       ]
@@ -435,59 +435,59 @@
       "label": "Top stories, RU:ru edition",
       "items": [
         {
-          "title": "Трамп сделал неожиданное заявление о завершении СВО",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9hMldWVmhjMllFVEpnZEQ5c2Z0bTRMemRxZmJMaF9ld1Q3RVpLbnFqWGNYbmptazRBU29NSUxzdGpEQkFwOHZj?oc=5",
+          "title": "При ракетном ударе по Пермскому краю пострадали люди: карта атак БПЛА на 16 декабря",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBnMVZyWDBiTGV1R0NGTWZLY0w0eUVvT3hFOVh2YV93bWVEcGVsay1hYmFpa1RMdjVjUGp0QlBIWVRxN2ZpN19WSzAyWWc?oc=5",
           "source": "ura.news",
-          "date": "2026-12-15T16:39:00.000Z",
+          "date": "2026-12-16T05:48:00.000Z",
           "lang": "Russian"
         },
         {
-          "title": "Ракетная опасность объявлена на территории Прикамья: где еще действует особый режим",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5pUDcwTk1ySW14RWFiU3gweW40S2hwRVlwMXgzQUhIbThVTXlGU0RnT05qUzhKYVlxelloMVNrRmEwYXNVMVpv?oc=5",
+          "title": "Трамп назвал Зеленского плохим лидером и призвал провести выборы на Украине",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQnNMczBXOWRwWk0zbkVaZFk4a0FmMkgzcTNOcTA2ZU8zNWxFempiZ3gxbFhZM29PNEV3OEc2SllTRE5HLV9tdG1YaVdnR3JZQ25JYnJ6dlpZRUNuTDVJM216bUl2bzJrX0UtVEt1dGpNZHVUUDBEQi1GTkdtWEs5Mm4yVjE4QjZSVkF3cnVHVTlnWTBESE80?oc=5",
+          "source": "vedomosti.ru",
+          "date": "2026-12-16T04:28:28.000Z",
+          "lang": "Russian"
+        },
+        {
+          "title": "Украина выпустила 224 БПЛА по российским регионам",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBQNkJMSzJuVGNtSzgwd0hwVDlBRXk4TmM2WnF5YmlWREJGUUtzdGkyVGF5VVlDVGJUdERvYzd1WmpHaTJpM3pF?oc=5",
           "source": "ura.news",
-          "date": "2026-12-16T01:13:00.000Z",
+          "date": "2026-12-16T05:51:00.000Z",
           "lang": "Russian"
         },
         {
-          "title": "Россия и Украина провели первый этап крупнейшего обмена пленными",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOamFXSURmQVprd1BBYmZtVU8xWFhvNG5iS1EySl9JUFkzMUFEeUE1Tm5sLTd4RFktYWw0Y2FuMDQ1Z2xKOEFNcDdCV3F0X2hMQVhQX2pseFFqSk9oRnUyRDZsMW9rMU1TVE4tZzVYOFl1RVNCS0t6a1h1ZDdDZ01hZWxB?oc=5",
+          "title": "ВС РФ ударили по «Южмашу», ТЭЦ в Киеве и сухогрузу с военным грузом",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8yaG1IWXR4Y05BTE5FMWI5bzhVUHBEUWMyaXpFclFaTG1mS3E4d1ZBZjAzSm01RDhueDVST3NZTTk4MGlsNmFlNGJESXhQcTM5TC03NdIBU0FVX3lxTE1kYnhiNTgtT0phXzFjakF5dlp2QnY4dnBPd2VRRG14WnVrUHNQTm9XSmE2RkxJUjZwNDhhQXNsTFNxVWNoSGhUaXUwVzZ2UjA1MlBB?oc=5",
+          "source": "business-gazeta.ru",
+          "date": "2026-12-16T06:23:00.000Z",
+          "lang": "Russian"
+        },
+        {
+          "title": "Бразилия не признала совместную декларацию по итогам саммита G20",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbHpjYl91N2lnNmFpS18tdmpacHNiajhxTUlGWk5wNTgzZTBtTUJreDUweXh5ZlpyTDB5VUVJdTlZMFlXNWZaV2RWa1RHV1RfaUh6c01pREM3Nk01R2RuUXY4cGFIZ3p2QkxOZUZDVzVNR2J0am0tb2JQRi1YWGV1LXhib19aQQ?oc=5",
           "source": "vedomosti.ru",
-          "date": "2026-12-15T14:13:52.000Z",
+          "date": "2026-12-16T03:29:37.000Z",
           "lang": "Russian"
         },
         {
-          "title": "«Мы хотим этого»: Мерц обратился с новым требованием к России",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWUxjdEpfaXRMVXFManFIX0hYYWlRTVpQTjFTUGNjam1DcjB1UGVVZUhtUC1hUUtaZHBoaU1JVllab3VvVjJkVThBUnZheXNQV0VUUy1MektqLVRJVVExSGQ2dXE3Tmh0TFdfdzZfOG0zVjBsZ0FEQjFfWXZGdm96WmJoa1dKQUdCcHZhTnNnbl9RYjY5M3FfUFlLMnl3ajVuaG5fT1QxMjdleHhJVmM3cg?oc=5",
-          "source": "rtvi.com",
-          "date": "2026-12-14T20:40:01.000Z",
-          "lang": "Russian"
-        },
-        {
-          "title": "О чем рассказал Мишустин на встрече с Путиным",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeVM5OTVrQURFSmxGbUp0emlnaGFtTmhyWHg0V2RDT1dDUkZFQjlZV2V1RjJzMXBXZ1MyaDk4UmdrTEhhdVdNVVRuaXo1WDVqU1M5Z3dnTkpBcGVJZGRFZVlMYlVsYTlabmo0RTFrZDE1VHlwcWNXWnM3dGduVFNEYlVNV3dFOHRCdVRWVFRtX0M0cUU?oc=5",
-          "source": "vedomosti.ru",
-          "date": "2026-12-15T18:56:32.000Z",
-          "lang": "Russian"
-        },
-        {
-          "title": "Пять работников промпредприятия пострадали при ракетной атаке в Пермском крае",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE83VFpCR183al9wODJwdkR3RzdUdVdTSDlqeXg2aDNPcWtxSHprcC1QeWJ3ZXU5QmNNQkd1bkR6Um90VzhHeGpFcktXX0FiYjTSAUtBVV95cUxPU1dwYjVueDBMdzIxZ2xsb2hob1ZqMjFyZTFWYzFxUjNGVmVnTXZnLUdIQk90X1BBZHl4bFN0QXhGM3JSUEo2S2pyZmc?oc=5",
-          "source": "interfax.ru",
-          "date": "2026-12-16T04:04:00.000Z",
-          "lang": "Russian"
-        },
-        {
-          "title": "Каждую шестую малоимущую семью лишат социальных пособий, чтобы сэкономить деньги для войны",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTm1jTjVjZ3ZGLURFVkg5LUYteHBURUg2dUZfdUhyeHdOYnpMSG15WXpvMUNIaC1haEg2MUFCdHZ4aWY0cEF3cy1RQ3NuOTM5aEZoM1Raa012R1dPckI2cWRoRzJJRzV4bDgzMVhPRjd4dWY4emFtV3Z2MTVPMFVsZERYdFl3bHFXTEZCVlkzbkllSDhoTEJOSVBYZTItYmt0V0hHdWprSUxGaWxERUp0QXpXVFhWRjBUVmRNc0xIVF81NF9ZZWVwMQ?oc=5",
-          "source": "ru.themoscowtimes.com",
-          "date": "2026-12-15T05:32:57.000Z",
-          "lang": "Russian"
-        },
-        {
-          "title": "Охота за «Рассветом»: в ЕС ввели санкции против русского аналога Starlink",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNT0pZWG9tQlFlNzY2MmtxNFBSRG02ZDJTYXl1TUlOdkcyX0gxcFQ1Uy1Hby11VjM1WUMxZ3oxS05DUDlVY0QzUll6Rl9Zei1HbkRHbW1jZ0E5cjAxZ1BWZ1hrdkpVRjA1QUFvVUVSam5yOE1sbGM1eVYteExpZU9VQXBCZk9EcDM0OWkwLXJHUjBQTG1rQ29fUUVWdmQ0S1NNYkF2SGpXYWV4TGZTYlHSAbIBQVVfeXFMTXdtUmp2Rjgwd3U3V2NYVmdvT3VDQzN0WkdxLWRUZ084aDRGZV95NG5LbExmLUxtc1ozUkNtZVo5eWNuRUJqUHlobzB2TWdnMmhMcGtWRWlFQWtubHdGU2wwVEZUVjkxdXpUVHZzZkVfOHhUbjh6Mm94OUNlb2VBWEFWRzFUS2lWdzNfa2tIMVFLZGk1aVMxMnVGbzN0VWhxdFZXSXFzQzRPM2NoZ1d4eXhyQQ?oc=5",
+          "title": "«Ракеты не помидоры» — кому достанутся российские С-400 после отказа Турции?",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQmlfZ3dOVU1ybDRRMkphRmNJVTlReGlPMy1mTmE3ZE5QRFdoQUVfWk1kUjlGNS14eVNVOEtjbUxGUUtLZ2R2eDJUMHhKWVBTLXU0REY1MFFvR1F1N0h4Qnd1V2J1YlA2SU9fSzVXTFlBTjBOQWJCOUw5TjV3QU1rUHFIUm5NaFY3bnZ2S2FZYlNmSmlhX3U1WnluNUEtb2JyblJpMFVnQ2JsaTYyOXA3ONIBtAFBVV95cUxPb0VnSk9TOFFIVEtjSGdYMEMxYUlNNGt6XzdMV3haVk83d1EycHJDOGlpeWhpMUwzTEV5Nlk4Z0RBX3h0NHJvY1l0WXp3WUVKUVl2VFVfald6SEpJbm1XWDdkaHhjYzhzcFZHYmFERHpyNmd2YVY5Zk9MelRJMTNVTU91QVNMMlN6d3VnSk4tYkJzVUxESUJWTV9ueDRvLTVydFYwclV6Wk1iWldMR1pWWV9HUHE?oc=5",
           "source": "eadaily.com",
-          "date": "2026-12-15T14:18:00.000Z",
+          "date": "2026-12-16T08:17:00.000Z",
+          "lang": "Russian"
+        },
+        {
+          "title": "Взрыв газа в Верхней Салде",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1uNFdLbEZfaHNBc2VsZ0UzcE9GNWstNFQweG1qNGZXc3h4X09OVmdnS1BXNHYtZnF0QnZQZzMweDZXdHA1eUVpOW1haVRWdTF3T0E?oc=5",
+          "source": "interfax.ru",
+          "date": "2026-12-15T17:34:53.000Z",
+          "lang": "Russian"
+        },
+        {
+          "title": "Взрыв бытового газа обрушил три этажа жилого дома — один человек погиб, двое пострадали",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPM2wzYkdpdmVtTmRKZmFZRDg4WVNndVBGX1N6cDNQR3RpQ3BfbXozczRnd2R5N3VFRnd2aXF6d2NON3k0WGxnem1MbHg1em9oeUppTGdqMWIxbEoyVjdQOGNNQlN1VUdqYVVaM01qalBfUkg0cFhtVlRPS3ZPdG9oR1A4emF2WGxCemh0d3lyeS1YMTlmRVZiOVR6RUR3bHJBTkkwSldtMHBtdXJQN0w1UUtfU1hNd9IBvgFBVV95cUxOc0FkQnJiS2wxOUxwYVViQXV3U0VFSVB6Z1lJbnhBbmd3SW9jdk41MzNJMUVLY1VNUDk4cU9aTGxLQ0szakE5dlVFclEzTlEyaC1CM2Vsc3JSakhOOTVUdmRvVG9raHE2M0ZQUjcwNWlGUDFta2NjdldBbEFtaGs0bFhYcmZObFM4MXk5NWFZUmUybEw1NEJTaHdsb3R6cHRLOEJmUktxRXIyVzh5ZnliV0xmVlk5dEFpNlVQNURB?oc=5",
+          "source": "kazanfirst.ru",
+          "date": "2026-12-15T17:02:37.000Z",
           "lang": "Russian"
         }
       ]
