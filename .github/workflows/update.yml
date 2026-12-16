@@ -39,9 +39,11 @@ jobs:
           # Someone may have pushed while the build ran; replay on top, keeping this run's data if both touched it.
           git pull --rebase -X theirs
           git push
+      - name: Build the pages search engines read
+        run: node scripts/build-site.mjs
       - uses: actions/upload-pages-artifact@v5
         with:
-          path: site
+          path: _site
 
   deploy:
     needs: build

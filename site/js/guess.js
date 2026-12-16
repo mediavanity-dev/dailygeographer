@@ -48,7 +48,7 @@ export async function clues(day) {
   return [
     ['Where and how many', [f.Continent ? `In ${f.Continent}.` : null, num(f.Population) ? `About ${about(num(f.Population))} people live here.` : null].filter(Boolean).join(' ') || 'No clue here today; try another.'],
     ['Size and neighbors', [num(f.Area) ? `It covers about ${about(num(f.Area))} km².` : null,
-      nb ? (nb.length ? `It shares land borders with ${nb.length} place${nb.length === 1 ? '' : 's'}.` : 'It has no land borders with another place on the list.') : null].filter(Boolean).join(' ') || 'No clue here today; try another.'],
+      nb ? (nb.length ? `It has ${nb.length} neighbor${nb.length === 1 ? '' : 's'}, by land or sea.` : 'It has no land borders with another place on the list.') : null].filter(Boolean).join(' ') || 'No clue here today; try another.'],
     ['Languages', langs.length ? `Official ${langs.length === 1 ? 'language' : 'languages'}: ${langs.slice(0, 6).join(', ')}${langs.length > 6 ? ` and ${langs.length - 6} more` : ''}.` : 'No official language is listed.'],
     ['Money and standing', [f.Currency ? `Currency: ${f.Currency}.` : null, day.status ? `${day.status}.` : null].filter(Boolean).join(' ')],
     ['Shape', capital ? `The capital starts with “${capital[0]}”.` : 'Its outline:', await shape(day.code, day.center)],

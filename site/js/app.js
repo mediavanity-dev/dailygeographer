@@ -114,7 +114,7 @@ function mapCard(day, index) {
   return el('section', { className: 'card' },
     el('h2', { textContent: 'Where it is' }),
     box,
-    nb ? (nb.length ? el('div', { className: 'chips' }, el('span', { className: 'chips-label', textContent: 'Borders' }),
+    nb ? (nb.length ? el('div', { className: 'chips' }, el('span', { className: 'chips-label', textContent: 'Neighbors' }),
       ...nb.map((n) => seen.has(n.code) && seen.get(n.code) !== day.date
         ? el('a', { className: 'chip', href: `#/day/${seen.get(n.code)}`, title: `Open its day` }, `${flagEmoji(n.code)} ${n.name}`)
         : el('span', { className: 'chip off', title: 'Not featured yet' }, `${flagEmoji(n.code)} ${n.name}`)))
