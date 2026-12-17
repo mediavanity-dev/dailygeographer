@@ -1,0 +1,310 @@
+{
+  "date": "2026-12-17",
+  "updated": "2026-12-17T00:12:29.467Z",
+  "qid": "Q672",
+  "name": "Tuvalu",
+  "status": "UN member state",
+  "officialName": "Tuvalu",
+  "code": "TV",
+  "flag": {
+    "svg": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag%20of%20Tuvalu.svg",
+    "alt": "Flag of Tuvalu"
+  },
+  "facts": {
+    "Capital": "Funafuti",
+    "Continent": "Oceania, Insular Oceania",
+    "Population": "10,643",
+    "Area": "26 km²",
+    "Languages": "English, Tuvaluan",
+    "Currency": "Australian dollar, Tuvaluan dollar",
+    "Time zones": "Pacific/Funafuti, UTC+12:00",
+    "Calling code": "+688"
+  },
+  "map": "https://www.openstreetmap.org/?mlat=-7.475&mlon=178.005556#map=5/-7.475/178.005556",
+  "center": [
+    -7.475,
+    178.005556
+  ],
+  "neighbours": [],
+  "capital": {
+    "name": "Funafuti",
+    "lat": -8.504777777,
+    "lon": 179.117361111,
+    "tz": "Pacific/Funafuti"
+  },
+  "hello": {
+    "text": "Talofa",
+    "lang": "Tuvaluan"
+  },
+  "weather": {
+    "source": "MET Norway",
+    "hours": [
+      [
+        "2026-12-17T00",
+        29,
+        "cloudy"
+      ],
+      [
+        "2026-12-17T01",
+        30,
+        "cloudy"
+      ],
+      [
+        "2026-12-17T02",
+        30,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-17T03",
+        30,
+        "fair_day"
+      ],
+      [
+        "2026-12-17T04",
+        30,
+        "fair_day"
+      ],
+      [
+        "2026-12-17T05",
+        30,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-17T06",
+        30,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-17T07",
+        30,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-17T08",
+        30,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-17T09",
+        30,
+        "rainshowers_night"
+      ],
+      [
+        "2026-12-17T10",
+        28,
+        "lightrain"
+      ],
+      [
+        "2026-12-17T11",
+        28,
+        "lightrain"
+      ],
+      [
+        "2026-12-17T12",
+        28,
+        "lightrain"
+      ],
+      [
+        "2026-12-17T13",
+        28,
+        "heavyrain"
+      ],
+      [
+        "2026-12-17T14",
+        28,
+        "cloudy"
+      ],
+      [
+        "2026-12-17T15",
+        28,
+        "lightrainshowers_night"
+      ],
+      [
+        "2026-12-17T16",
+        28,
+        "rain"
+      ],
+      [
+        "2026-12-17T17",
+        28,
+        "rainshowers_night"
+      ],
+      [
+        "2026-12-17T18",
+        28,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-17T19",
+        28,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-17T20",
+        28,
+        "lightrainshowers_day"
+      ],
+      [
+        "2026-12-17T21",
+        29,
+        "lightrainshowers_day"
+      ],
+      [
+        "2026-12-17T22",
+        29,
+        "lightrainshowers_day"
+      ],
+      [
+        "2026-12-17T23",
+        28,
+        "heavyrain"
+      ],
+      [
+        "2026-12-18T00",
+        27,
+        "lightrain"
+      ],
+      [
+        "2026-12-18T01",
+        28,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-18T02",
+        28,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-18T03",
+        28,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-18T04",
+        28,
+        "lightrainshowers_day"
+      ],
+      [
+        "2026-12-18T05",
+        28,
+        "cloudy"
+      ],
+      [
+        "2026-12-18T06",
+        29,
+        "rain"
+      ],
+      [
+        "2026-12-18T07",
+        28,
+        "lightrainshowers_night"
+      ],
+      [
+        "2026-12-18T08",
+        28,
+        "heavyrain"
+      ],
+      [
+        "2026-12-18T09",
+        27,
+        "lightrain"
+      ],
+      [
+        "2026-12-18T10",
+        28,
+        "rain"
+      ],
+      [
+        "2026-12-18T11",
+        28,
+        "heavyrain"
+      ],
+      [
+        "2026-12-18T12",
+        28,
+        "rainshowers_night"
+      ],
+      [
+        "2026-12-18T13",
+        27,
+        "lightrain"
+      ],
+      [
+        "2026-12-18T14",
+        27,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-18T15",
+        28,
+        "rain"
+      ],
+      [
+        "2026-12-18T16",
+        28,
+        "heavyrain"
+      ],
+      [
+        "2026-12-18T17",
+        27,
+        "rain"
+      ],
+      [
+        "2026-12-18T18",
+        27,
+        "lightrain"
+      ],
+      [
+        "2026-12-18T19",
+        28,
+        "lightrain"
+      ],
+      [
+        "2026-12-18T20",
+        28,
+        "cloudy"
+      ],
+      [
+        "2026-12-18T21",
+        28,
+        "lightrain"
+      ],
+      [
+        "2026-12-18T22",
+        28,
+        "lightrain"
+      ],
+      [
+        "2026-12-18T23",
+        28,
+        "heavyrain"
+      ]
+    ]
+  },
+  "summary": {
+    "extract": "Tuvalu is an archipelagic country in the Polynesian sub-region of Oceania in the Pacific Ocean, about midway between Hawaii and Australia. It lies east-northeast of the Santa Cruz Islands, northeast of Vanuatu, southeast of Nauru, south of Kiribati, west of Tokelau, northwest of Samoa and Wallis and Futuna, and north of Fiji.",
+    "url": "https://en.wikipedia.org/wiki/Tuvalu"
+  },
+  "history": {
+    "title": "History of Tuvalu",
+    "paragraphs": [
+      "The first inhabitants of Tuvalu were Polynesians, so the origins of the people of Tuvalu can be traced to the spread of humans out of Southeast Asia, from Taiwan, via Melanesia and across the Pacific islands of Polynesia.",
+      "Various names were given to individual islands by the captains and chartmakers on visiting European ships. In 1819 the island of Funafuti, was named Ellice Island; the name Ellice Islands was later applied to all nine islands, after the work of English hydrographer Alexander George Findlay.",
+      "The United States claimed Funafuti, Nukufetau, Nukulaelae and Niulakita under the Guano Islands Act of 1856. This claim was renounced under the 1983 treaty of friendship between Tuvalu and the United States.",
+      "The Ellice Islands came under Great Britain's sphere of influence in the late 19th century as the result of a treaty between Great Britain and Germany relating to the demarcation of the spheres of influence in the Pacific Ocean. Each of the Ellice Islands was declared a British protectorate by Captain Herbert Gibson of HMS Curacoa, between 9 and 16 October 1892. The Ellice Islands remained a protectorate until incorporated into the Gilbert and Ellice Islands Colony in 1916.",
+      "In 1974, the Ellice Islanders voted for separate British dependency status as Tuvalu, which resulted in the Gilbert Islands becoming Kiribati upon independence. The Colony of Tuvalu came into existence on 1 October 1975. Tuvalu became fully independent within the Commonwealth on 1 October 1978. On 5 September 2000, Tuvalu became the 189th member of the United Nations.",
+      "The Tuvalu National Library and Archives hold \"vital documentation on the cultural, social and political heritage of Tuvalu\", including surviving records from the colonial administration, as well as Tuvalu government archives."
+    ],
+    "url": "https://en.wikipedia.org/wiki/History_of_Tuvalu"
+  },
+  "news": {
+    "local": {
+      "label": "No recent headlines found",
+      "items": []
+    },
+    "international": {
+      "label": "No recent headlines found",
+      "items": []
+    }
+  }
+}

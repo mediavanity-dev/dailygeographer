@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "updated": "2026-12-16T17:09:43.438Z",
+  "updated": "2026-12-17T00:07:55.384Z",
   "qid": "Q159",
   "name": "Russia",
   "status": "UN member state",
@@ -110,53 +110,13 @@
     "source": "MET Norway",
     "hours": [
       [
-        "2026-12-16T16",
-        -8,
-        "cloudy"
-      ],
-      [
-        "2026-12-16T17",
-        -8,
-        "cloudy"
-      ],
-      [
-        "2026-12-16T18",
-        -7,
-        "cloudy"
-      ],
-      [
-        "2026-12-16T19",
-        -7,
-        "cloudy"
-      ],
-      [
-        "2026-12-16T20",
-        -7,
-        "cloudy"
-      ],
-      [
-        "2026-12-16T21",
-        -7,
-        "cloudy"
-      ],
-      [
-        "2026-12-16T22",
-        -6,
-        "cloudy"
-      ],
-      [
-        "2026-12-16T23",
-        -6,
-        "cloudy"
-      ],
-      [
         "2026-12-17T00",
         -6,
         "cloudy"
       ],
       [
         "2026-12-17T01",
-        -5,
+        -6,
         "cloudy"
       ],
       [
@@ -167,12 +127,12 @@
       [
         "2026-12-17T03",
         -5,
-        "cloudy"
+        "lightsnow"
       ],
       [
         "2026-12-17T04",
-        -4,
-        "lightsnow"
+        -5,
+        "cloudy"
       ],
       [
         "2026-12-17T05",
@@ -181,7 +141,7 @@
       ],
       [
         "2026-12-17T06",
-        -3,
+        -4,
         "lightsnow"
       ],
       [
@@ -192,7 +152,7 @@
       [
         "2026-12-17T08",
         -2,
-        "lightsnow"
+        "cloudy"
       ],
       [
         "2026-12-17T09",
@@ -202,7 +162,7 @@
       [
         "2026-12-17T10",
         -1,
-        "cloudy"
+        "lightsnow"
       ],
       [
         "2026-12-17T11",
@@ -271,17 +231,17 @@
       ],
       [
         "2026-12-18T00",
-        1,
+        2,
         "cloudy"
       ],
       [
         "2026-12-18T01",
-        1,
+        2,
         "cloudy"
       ],
       [
         "2026-12-18T02",
-        1,
+        2,
         "cloudy"
       ],
       [
@@ -301,7 +261,7 @@
       ],
       [
         "2026-12-18T06",
-        1,
+        2,
         "cloudy"
       ],
       [
@@ -317,12 +277,12 @@
       [
         "2026-12-18T09",
         1,
-        "cloudy"
+        "lightsleet"
       ],
       [
         "2026-12-18T10",
         1,
-        "cloudy"
+        "lightsleet"
       ],
       [
         "2026-12-18T11",
@@ -336,17 +296,57 @@
       ],
       [
         "2026-12-18T13",
-        1,
-        "cloudy"
+        0,
+        "lightsnow"
       ],
       [
         "2026-12-18T14",
-        1,
-        "cloudy"
+        0,
+        "lightsnow"
       ],
       [
         "2026-12-18T15",
-        1,
+        0,
+        "cloudy"
+      ],
+      [
+        "2026-12-18T16",
+        0,
+        "cloudy"
+      ],
+      [
+        "2026-12-18T17",
+        0,
+        "cloudy"
+      ],
+      [
+        "2026-12-18T18",
+        0,
+        "cloudy"
+      ],
+      [
+        "2026-12-18T19",
+        0,
+        "cloudy"
+      ],
+      [
+        "2026-12-18T20",
+        0,
+        "cloudy"
+      ],
+      [
+        "2026-12-18T21",
+        0,
+        "cloudy"
+      ],
+      [
+        "2026-12-18T22",
+        0,
+        "cloudy"
+      ],
+      [
+        "2026-12-18T23",
+        0,
         "cloudy"
       ]
     ]
@@ -492,17 +492,31 @@
       "label": "Top stories, RU:ru edition",
       "items": [
         {
-          "title": "Фото. Возвращение «железного Феликса»: судьба монументов Дзержинскому",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQkJXNWFUb3pyeW1zbUgtUmtPaGlkb2pFWlFXaml1N3pzR1MyMjJNY1lCVVVTTm52U0lZR2RPeGQwZFdXNnV3VlBmQVE2RWhuUlpjdWYxYzFYT2NQRWpnMzZsalMybVpENTVoS1RoNC1aNEF5Q2hhUjB5XzNScEl3bW85cXJTSGVuQk5oVDN2ZjZybloyTnlF?oc=5",
-          "source": "vedomosti.ru",
-          "date": "2026-12-16T11:45:48.000Z",
-          "lang": "Russian"
-        },
-        {
           "title": "Итоги масштабного обмена военнопленными между Россией и Украиной",
           "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVTZnQ2J5ajJ3aGFTcThBelY1dmRkSEtlUndPLVNBTFd4LVpja2JUbTdxQ01yMUF4RXp5R3BaNDNYbmdjdVl0ejVKWmQ3WVdlOE9KUXZCd2tyaVdMVTNBV0RaLWx1em9hTjRLV1VHbDBveW9MRmdjSGdub1J4dXhpUV8tNHRLbS1hbkNLQUNGMzU?oc=5",
           "source": "vedomosti.ru",
           "date": "2026-12-16T13:28:59.000Z",
+          "lang": "Russian"
+        },
+        {
+          "title": "Европа готовит удар по россиянам",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBnWXA3ZGJzbmFLeVhQZFZzR0x1MmhISHJVYXlaaEtFTVpETXBMZVFyVDZ6T2hJRjFZYlVGOUp3TWpuVVc0dUhj?oc=5",
+          "source": "ura.news",
+          "date": "2026-12-16T21:19:00.000Z",
+          "lang": "Russian"
+        },
+        {
+          "title": "Журналист Первого канала Акинченко вернулся из США в Россию",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAyZHRVdHhqdGM5U3ptQngtcjVtNnU5dFhxNC1Zd1NXdWRlNkhDa3VMTlU4emZnNHhib1duUTliMkNyS3o2czBOWXpoRGxZUnfSAUtBVV95cUxORlBpMDAxRDN0a1BOdi1tdlFRV3FEZTVEN0ppWFpNYkE0RFdkZk1oYmptWFVVVjNVcllISDhNdzFwWGVyVTBpWFZUWFU?oc=5",
+          "source": "interfax.ru",
+          "date": "2026-12-16T16:50:00.000Z",
+          "lang": "Russian"
+        },
+        {
+          "title": "Эрдоган ответил на вопрос о передаче российских С-400 другой стране: Политика: Мир",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE92WG1LNk5zNEZZOGhkaEo4dTZ0emh3cjdDd2NUN2xCN0JwanNZaEdzQWxMVmZ1NzhkZHdXd3JzUUx2STAydlpEVG1KeERrYlZCcUJPZnVlR2tfUkZtcENvSlI0QWNoUmFNVV8yVTVWVU1WQzBNU3FvcDllalJkZw?oc=5",
+          "source": "lenta.news",
+          "date": "2026-12-16T14:48:22.000Z",
           "lang": "Russian"
         },
         {
@@ -513,38 +527,24 @@
           "lang": "Russian"
         },
         {
-          "title": "Эрдоган ответил на вопрос о передаче российских С-400 другой стране",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE92WG1LNk5zNEZZOGhkaEo4dTZ0emh3cjdDd2NUN2xCN0JwanNZaEdzQWxMVmZ1NzhkZHdXd3JzUUx2STAydlpEVG1KeERrYlZCcUJPZnVlR2tfUkZtcENvSlI0QWNoUmFNVV8yVTVWVU1WQzBNU3FvcDllalJkZ9IBgwFBVV95cUxQU1d0VmNrUGprcVFsRC05cDJzUVdHdGlpSExrY2pyRkJ6eExmQ3dGWDN1WWtSQk5xSkMtWnhISUg3ZGlZQWNpbW9hYVRlUC1nb1JCbkJhckg2VlFFN0pQNU9DeVVobEdsTk1JUWNtS19iTTVxcGRuTW5XSTVFLXpoUnd2QQ?oc=5",
-          "source": "lenta.news",
-          "date": "2026-12-16T14:48:22.000Z",
+          "title": "Фото. Возвращение «железного Феликса»: судьба монументов Дзержинскому",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQkJXNWFUb3pyeW1zbUgtUmtPaGlkb2pFWlFXaml1N3pzR1MyMjJNY1lCVVVTTm52U0lZR2RPeGQwZFdXNnV3VlBmQVE2RWhuUlpjdWYxYzFYT2NQRWpnMzZsalMybVpENTVoS1RoNC1aNEF5Q2hhUjB5XzNScEl3bW85cXJTSGVuQk5oVDN2ZjZybloyTnlF?oc=5",
+          "source": "vedomosti.ru",
+          "date": "2026-12-16T11:45:48.000Z",
           "lang": "Russian"
         },
         {
-          "title": "Об итогах саммита «Группы двадцати»",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1BcDdUMVBTUmhqejFqQzZ4S1F1MUp0YmFLZElzMnNyR1AtUUVJMU9RMmtkRDBfbHhwUHhGcUlabDlxdzdfV2w1Q2p6LXBCYVd3bHM2ZU9qMHR3dw?oc=5",
-          "source": "mid.ru",
-          "date": "2026-12-16T08:52:11.000Z",
+          "title": "Евросоюз подыграет ВСУ в ударах по энергетике России: никаких услуг и комплектующих",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNODdtVFRUdWdfenU5WjFydGlKemZ4dXdUbzZYdXhkNlB6dkYta1BITTNVdzYxRWd5QnJRaDE3MktmTTZCTE5BZjB1aEI1Tlg3bDNHak1yQllOUlBxZUpwVzBoTG56R0NVS1Vfem90eU9XUzRmbmlSeVByelgyZmZuNW9lMW12bnVLOTJ5SlR5SG11dGRVYXRNal9aSm9wQmhkUXhJQUcwMTA3czR5VzJpZU5KUzhlQUJibXhLOWFDODFxckwt0gHIAUFVX3lxTE9pTUtSc1lGVkcwZ1pzUjIyZldFYk84c1RBVlZNNjMwb1lDSDFINlBCckZrN3F6MFV0WjYyX0lpZjlNeFV2cFBaUDk2b3cxaWxzOFctdlpGUDQxeXhQZlcxVXVKd05SUVFLZ04wLVA4SzZ2U29JTEQ5Skw4b3ZYUUFLWVFIMDhnVlRCVWJuTy1EX2pYQWhFejg2YmZRT3JXMThhN3VEX1lJNk5qcS1aY1EzUUdZNDQ5ZVRzVFd1cjQ5Um04M3BPWFJh?oc=5",
+          "source": "eadaily.com",
+          "date": "2026-12-16T12:55:00.000Z",
           "lang": "Russian"
         },
         {
-          "title": "ВС РФ ударили по «Южмашу», ТЭЦ в Киеве и сухогрузу с вооружением",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8yaG1IWXR4Y05BTE5FMWI5bzhVUHBEUWMyaXpFclFaTG1mS3E4d1ZBZjAzSm01RDhueDVST3NZTTk4MGlsNmFlNGJESXhQcTM5TC03NdIBU0FVX3lxTE1kYnhiNTgtT0phXzFjakF5dlp2QnY4dnBPd2VRRG14WnVrUHNQTm9XSmE2RkxJUjZwNDhhQXNsTFNxVWNoSGhUaXUwVzZ2UjA1MlBB?oc=5",
+          "title": "Президент США объявил о присоединении Турции, Казахстана и Узбекистана к «Маршруту Трампа»",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5lZUVhT1FZT1NCUHdDTWlnb2txdEJaamtNUkRTT2RHVlF2bG95SG9pVk9YSm43cG5WU1M3dk1KZmFDeXZmZDNTakY2c3JSM1VsRXJJeA?oc=5",
           "source": "business-gazeta.ru",
-          "date": "2026-12-16T06:23:00.000Z",
-          "lang": "Russian"
-        },
-        {
-          "title": "Журналист Акинченко вернулся в Россию после задержания в США",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1Ldld6ZkRVWnZuQnl6dEpqWFhYc281Z3JFVTQ0OHBtb0NHVF83LU9DWHBXckpwck93OEs3bVU5Q3gwemNScXJN?oc=5",
-          "source": "ura.news",
-          "date": "2026-12-16T15:06:00.000Z",
-          "lang": "Russian"
-        },
-        {
-          "title": "Из украинского плена освобождены 19 бойцов из Кудымкара и Пермского края",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1Wb2c1ZmFYY09vaWQ5aWNtb0NkQ1cyaVRUNXl2dUw4YjhCUzZkVk5oOUdpZGdhR19KcDl3a01lemhkbFZFdlRieVpDQQ?oc=5",
-          "source": "parmanews.ru",
-          "date": "2026-12-16T12:52:40.000Z",
+          "date": "2026-12-15T15:31:00.000Z",
           "lang": "Russian"
         }
       ]
