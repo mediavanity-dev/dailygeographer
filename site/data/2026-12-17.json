@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updated": "2026-12-17T03:00:15.170Z",
+  "updated": "2026-12-17T05:53:11.587Z",
   "qid": "Q672",
   "name": "Tuvalu",
   "status": "UN member state",
@@ -39,16 +39,6 @@
   "weather": {
     "source": "MET Norway",
     "hours": [
-      [
-        "2026-12-17T03",
-        30,
-        "cloudy"
-      ],
-      [
-        "2026-12-17T04",
-        30,
-        "partlycloudy_day"
-      ],
       [
         "2026-12-17T05",
         30,
@@ -278,6 +268,16 @@
         "2026-12-19T02",
         27,
         "lightrainshowers_day"
+      ],
+      [
+        "2026-12-19T03",
+        27,
+        "cloudy"
+      ],
+      [
+        "2026-12-19T04",
+        28,
+        "cloudy"
       ]
     ]
   },
@@ -303,8 +303,16 @@
       "items": []
     },
     "international": {
-      "label": "No recent headlines found",
-      "items": []
+      "label": "Last 7 days",
+      "items": [
+        {
+          "title": "Pacific MCS practitioners strengthen data analysis and maritime surveillance capabilities",
+          "url": "https://www.postcourier.com.pg/pacific-mcs-practitioners-strengthen-data-analysis-and-maritime-surveillance-capabilities/",
+          "source": "postcourier.com.pg",
+          "date": "20261216T053000Z",
+          "lang": "English"
+        }
+      ]
     }
   }
 }
