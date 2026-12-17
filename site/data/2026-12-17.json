@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updated": "2026-12-17T05:53:11.587Z",
+  "updated": "2026-12-17T13:03:34.371Z",
   "qid": "Q672",
   "name": "Tuvalu",
   "status": "UN member state",
@@ -40,134 +40,94 @@
     "source": "MET Norway",
     "hours": [
       [
-        "2026-12-17T05",
-        30,
-        "lightrain"
-      ],
-      [
-        "2026-12-17T06",
-        30,
-        "lightrain"
-      ],
-      [
-        "2026-12-17T07",
-        30,
-        "lightrain"
-      ],
-      [
-        "2026-12-17T08",
-        29,
-        "lightrain"
-      ],
-      [
-        "2026-12-17T09",
-        29,
-        "lightrain"
-      ],
-      [
-        "2026-12-17T10",
-        28,
-        "cloudy"
-      ],
-      [
-        "2026-12-17T11",
-        28,
-        "cloudy"
-      ],
-      [
-        "2026-12-17T12",
-        28,
-        "lightrain"
-      ],
-      [
         "2026-12-17T13",
         28,
         "rain"
       ],
       [
         "2026-12-17T14",
-        28,
-        "lightrain"
+        27,
+        "rain"
       ],
       [
         "2026-12-17T15",
-        28,
-        "rain"
+        27,
+        "partlycloudy_night"
       ],
       [
         "2026-12-17T16",
         28,
-        "heavyrain"
+        "lightrain"
       ],
       [
         "2026-12-17T17",
         27,
-        "heavyrain"
-      ],
-      [
-        "2026-12-17T18",
-        27,
         "rain"
       ],
       [
+        "2026-12-17T18",
+        28,
+        "cloudy"
+      ],
+      [
         "2026-12-17T19",
-        27,
+        28,
         "cloudy"
       ],
       [
         "2026-12-17T20",
-        27,
-        "cloudy"
+        28,
+        "partlycloudy_day"
       ],
       [
         "2026-12-17T21",
-        27,
+        28,
         "partlycloudy_day"
       ],
       [
         "2026-12-17T22",
-        27,
-        "cloudy"
+        28,
+        "partlycloudy_day"
       ],
       [
         "2026-12-17T23",
         28,
-        "cloudy"
+        "partlycloudy_day"
       ],
       [
         "2026-12-18T00",
         28,
-        "cloudy"
+        "partlycloudy_day"
       ],
       [
         "2026-12-18T01",
         28,
-        "lightrain"
+        "partlycloudy_day"
       ],
       [
         "2026-12-18T02",
         28,
-        "lightrain"
+        "partlycloudy_day"
       ],
       [
         "2026-12-18T03",
         29,
-        "lightrain"
+        "partlycloudy_day"
       ],
       [
         "2026-12-18T04",
         29,
-        "cloudy"
+        "lightrainshowers_day"
       ],
       [
         "2026-12-18T05",
         29,
-        "cloudy"
+        "rainshowers_day"
       ],
       [
         "2026-12-18T06",
         29,
-        "rain"
+        "lightrain"
       ],
       [
         "2026-12-18T07",
@@ -177,107 +137,147 @@
       [
         "2026-12-18T08",
         28,
-        "lightrain"
+        "heavyrain"
       ],
       [
         "2026-12-18T09",
-        29,
-        "cloudy"
+        28,
+        "rain"
       ],
       [
         "2026-12-18T10",
         28,
-        "heavyrain"
+        "lightrain"
       ],
       [
         "2026-12-18T11",
         28,
-        "lightrain"
+        "partlycloudy_night"
       ],
       [
         "2026-12-18T12",
         28,
-        "lightrain"
+        "cloudy"
       ],
       [
         "2026-12-18T13",
         28,
-        "partlycloudy_night"
-      ],
-      [
-        "2026-12-18T14",
-        28,
-        "lightrain"
-      ],
-      [
-        "2026-12-18T15",
-        28,
-        "lightrain"
-      ],
-      [
-        "2026-12-18T16",
-        28,
         "heavyrainshowers_night"
       ],
       [
-        "2026-12-18T17",
-        28,
-        "heavyrain"
-      ],
-      [
-        "2026-12-18T18",
-        27,
-        "heavyrain"
-      ],
-      [
-        "2026-12-18T19",
+        "2026-12-18T14",
         27,
         "rain"
       ],
       [
+        "2026-12-18T15",
+        28,
+        "lightrainshowers_night"
+      ],
+      [
+        "2026-12-18T16",
+        28,
+        "cloudy"
+      ],
+      [
+        "2026-12-18T17",
+        28,
+        "lightrain"
+      ],
+      [
+        "2026-12-18T18",
+        28,
+        "lightrain"
+      ],
+      [
+        "2026-12-18T19",
+        28,
+        "rain"
+      ],
+      [
         "2026-12-18T20",
-        27,
+        28,
         "cloudy"
       ],
       [
         "2026-12-18T21",
         28,
-        "partlycloudy_day"
+        "cloudy"
       ],
       [
         "2026-12-18T22",
-        28,
+        29,
         "cloudy"
       ],
       [
         "2026-12-18T23",
         29,
-        "rain"
+        "cloudy"
       ],
       [
         "2026-12-19T00",
-        28,
-        "heavyrain"
+        29,
+        "cloudy"
       ],
       [
         "2026-12-19T01",
-        27,
-        "heavyrain"
+        29,
+        "lightrain"
       ],
       [
         "2026-12-19T02",
-        27,
-        "lightrainshowers_day"
+        29,
+        "lightrain"
       ],
       [
         "2026-12-19T03",
-        27,
-        "cloudy"
+        29,
+        "rain"
       ],
       [
         "2026-12-19T04",
         28,
+        "heavyrain"
+      ],
+      [
+        "2026-12-19T05",
+        28,
+        "heavyrain"
+      ],
+      [
+        "2026-12-19T06",
+        27,
+        "heavyrain"
+      ],
+      [
+        "2026-12-19T07",
+        28,
+        "rain"
+      ],
+      [
+        "2026-12-19T08",
+        28,
+        "lightrain"
+      ],
+      [
+        "2026-12-19T09",
+        28,
         "cloudy"
+      ],
+      [
+        "2026-12-19T10",
+        28,
+        "rain"
+      ],
+      [
+        "2026-12-19T11",
+        28,
+        "rain"
+      ],
+      [
+        "2026-12-19T12",
+        28,
+        "lightrainshowers_night"
       ]
     ]
   },
