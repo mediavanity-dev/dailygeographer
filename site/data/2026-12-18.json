@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updated": "2026-12-18T05:17:42.128Z",
+  "updated": "2026-12-18T12:43:57.694Z",
   "qid": "Q29999",
   "name": "Netherlands",
   "status": "UN member state",
@@ -57,41 +57,6 @@
     "source": "MET Norway",
     "hours": [
       [
-        "2026-12-18T05",
-        8,
-        "lightrain"
-      ],
-      [
-        "2026-12-18T06",
-        8,
-        "cloudy"
-      ],
-      [
-        "2026-12-18T07",
-        8,
-        "partlycloudy_night"
-      ],
-      [
-        "2026-12-18T08",
-        8,
-        "cloudy"
-      ],
-      [
-        "2026-12-18T09",
-        9,
-        "partlycloudy_day"
-      ],
-      [
-        "2026-12-18T10",
-        10,
-        "partlycloudy_day"
-      ],
-      [
-        "2026-12-18T11",
-        10,
-        "cloudy"
-      ],
-      [
         "2026-12-18T12",
         10,
         "cloudy"
@@ -99,22 +64,22 @@
       [
         "2026-12-18T13",
         11,
-        "cloudy"
+        "partlycloudy_day"
       ],
       [
         "2026-12-18T14",
         11,
-        "partlycloudy_day"
+        "cloudy"
       ],
       [
         "2026-12-18T15",
         10,
-        "partlycloudy_night"
+        "cloudy"
       ],
       [
         "2026-12-18T16",
         10,
-        "clearsky_night"
+        "partlycloudy_night"
       ],
       [
         "2026-12-18T17",
@@ -123,22 +88,22 @@
       ],
       [
         "2026-12-18T18",
-        8,
+        9,
         "fair_night"
       ],
       [
         "2026-12-18T19",
-        8,
-        "fair_night"
+        9,
+        "cloudy"
       ],
       [
         "2026-12-18T20",
-        8,
-        "partlycloudy_night"
+        9,
+        "cloudy"
       ],
       [
         "2026-12-18T21",
-        8,
+        9,
         "cloudy"
       ],
       [
@@ -149,16 +114,16 @@
       [
         "2026-12-18T23",
         9,
-        "partlycloudy_night"
+        "cloudy"
       ],
       [
         "2026-12-19T00",
-        8,
+        9,
         "cloudy"
       ],
       [
         "2026-12-19T01",
-        8,
+        9,
         "cloudy"
       ],
       [
@@ -173,7 +138,7 @@
       ],
       [
         "2026-12-19T04",
-        7,
+        8,
         "cloudy"
       ],
       [
@@ -193,13 +158,13 @@
       ],
       [
         "2026-12-19T08",
-        7,
+        8,
         "rain"
       ],
       [
         "2026-12-19T09",
         7,
-        "lightrain"
+        "rain"
       ],
       [
         "2026-12-19T10",
@@ -208,13 +173,13 @@
       ],
       [
         "2026-12-19T11",
-        7,
-        "lightrain"
+        8,
+        "rain"
       ],
       [
         "2026-12-19T12",
-        7,
-        "cloudy"
+        8,
+        "lightrain"
       ],
       [
         "2026-12-19T13",
@@ -229,7 +194,7 @@
       [
         "2026-12-19T15",
         9,
-        "cloudy"
+        "partlycloudy_night"
       ],
       [
         "2026-12-19T16",
@@ -238,38 +203,38 @@
       ],
       [
         "2026-12-19T17",
-        8,
+        9,
         "partlycloudy_night"
       ],
       [
         "2026-12-19T18",
         8,
-        "partlycloudy_night"
+        "fair_night"
       ],
       [
         "2026-12-19T19",
-        8,
-        "fair_night"
+        7,
+        "clearsky_night"
       ],
       [
         "2026-12-19T20",
         7,
-        "partlycloudy_night"
+        "clearsky_night"
       ],
       [
         "2026-12-19T21",
         7,
-        "fair_night"
+        "partlycloudy_night"
       ],
       [
         "2026-12-19T22",
         7,
-        "lightrain"
+        "cloudy"
       ],
       [
         "2026-12-19T23",
         7,
-        "rain"
+        "lightrain"
       ],
       [
         "2026-12-20T00",
@@ -278,7 +243,7 @@
       ],
       [
         "2026-12-20T01",
-        7,
+        8,
         "cloudy"
       ],
       [
@@ -289,12 +254,47 @@
       [
         "2026-12-20T03",
         8,
-        "cloudy"
+        "lightrain"
       ],
       [
         "2026-12-20T04",
         8,
         "lightrain"
+      ],
+      [
+        "2026-12-20T05",
+        8,
+        "cloudy"
+      ],
+      [
+        "2026-12-20T06",
+        8,
+        "cloudy"
+      ],
+      [
+        "2026-12-20T07",
+        7,
+        "cloudy"
+      ],
+      [
+        "2026-12-20T08",
+        7,
+        "cloudy"
+      ],
+      [
+        "2026-12-20T09",
+        7,
+        "rain"
+      ],
+      [
+        "2026-12-20T10",
+        8,
+        "lightrain"
+      ],
+      [
+        "2026-12-20T11",
+        9,
+        "cloudy"
       ]
     ]
   },
@@ -440,59 +440,59 @@
       "label": "Top stories, NL:nl edition",
       "items": [
         {
-          "title": "Huis van Afgevaardigden verwerpt Trumps veto over vrijgave Epstein-files",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUVh2Y2xsOTRieUNtYzViRUxodDNYb3JTRG4xTnpzdXR6TzN6RG1MSGsxVW9nMG04MVhyX2RWa05oZk1qVmladm0yS29OeU5PaENlVFVJM3VvNmlJRElkZmR1N0NWaVk5X0NfeWRRVjJwcVg4Mms2VzFYN0ZDS3V5WlpFRnhRZWhVWHNOMER3UlhfS2lVaUM5QW45akNpX0RLZEszTVlR?oc=5",
-          "source": "nos.nl",
-          "date": "2026-12-17T18:10:36.000Z",
-          "lang": "Dutch"
-        },
-        {
-          "title": "Doodgestoken Abi (17) werkte mee aan nieuwe Videoland-serie Narcostad: ‘Dat had ons moment moeten worden om te shinen’",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOeVMxOXVaSUxEMkFsa1ZYVV9sYlhPdzdvcUdpODJyNm54NkxGb1dDQXZaSExqQnJTU0JxMmNFNkdGcHY4UEdoNkdCbVhFLWl2amFXcTQ3TDNjS0ZGblRhWGt4eHRqOWlVdjlaMlJFYnZ2UUVnN2ludVRRcG5MSHVkMmhJUTBTektzcmlfd1U0M2pJb1F5VV9IZk9Ua0tTYS11dUtadGtxR0NnQnBHMU5CQm14aFhVOTdybTVrMEFLVjhFeVo1YjJpLVA5ejMzdHI2MkNqTE1MX3hjVDZVa0xLcWlnZ1h0MEE?oc=5",
-          "source": "ad.nl",
-          "date": "2026-12-17T18:30:00.000Z",
-          "lang": "Dutch"
-        },
-        {
-          "title": "Verdachte lacht in hoger beroep om beelden verkrachting Koningsdag: ’Alsof ik naar een konijn kijk’",
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNa19hd0llaldXdHBRZkYzdlBuNmtHWVV4am5fX0FDUThvUlh0Y1VWMlh6dnVLZlBub214X3NiWGVWM2lfNGc1ZFVGZEhPazFxVWVIbks0UTQzdlJtczFCTW90UHZDQVFsSWo5TjUyS3lDN0o1cjdxc3JzQ2c3MlhHbHRRc0NCdHBHZ2pGVWg2bWg2RUExVXZrblA1T29SQXZ5UHlIaDhxTkw3QTNwbjA4UGhPbTBVbDZKOWJfb2NUcTNNZVlYRkxMSHd3RTk2b3VKaER6SGpiaFlXajNlUG16aA?oc=5",
+          "title": "Zwaargewonde na nieuwe explosie in woonwijk Hillegom: vierde ontploffing in jaar tijd",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxORnlpakJtRnd0endRM2RqamRnOEVwTVgwSHlXWE5PRjVBUG1HS1Q5SVNuRXdlcW5OeDl1c05sRjJVUUg1cll3UWtfbFhaVHhqeHl6LWVTQXdWZDM4TVBkNEZ2SkVYR243MEJsRzZwRWtFckRraUR3Wkt2NDNad01zV3pTZ3RSTnVqbDltcE9YTWFLTi1FNjJ0b3p0OUxlc0tCZ2R3Q2NpMVNnczZfcm03WjZFY3cyQ1lJVzVSOFg3OWNabWVRek01UnAwOVVxbUYt?oc=5",
           "source": "telegraaf.nl",
-          "date": "2026-12-17T23:51:08.000Z",
+          "date": "2026-12-18T11:14:48.000Z",
           "lang": "Dutch"
         },
         {
-          "title": "Conference League | Prachtgoal Bouwman en rood Tolu, ook Twente leidt",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQ0YwbjJCaWdiM1M3WHVRVm55WG5aaEN1eXFEVm81R1ZOb1hXWWJRYThZQ1JSdHBqY0hZTHdpUTc2WFJ3SFRpZjNwTlM0ZTV3WnI2elU0d0ZlVGNmbG9Ec21Bekxna0dPT0ljX2VzUjJ3WW93VWhVazBSc19VcWZIZmJxYVYzZVhfdmlSYjFVSnpPeWFzUUtaRFp4bEhlbzRIY2NVekw5bW4?oc=5",
+          "title": "Verbod op AfD ver weg, maar discussie over extreemrechts laait op in Duitsland",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbEpFN2pwZjc1WEFDUHN4M0V5Rlh2VVd5MGdIUDZCbElMOFFiNFZvNjBXeTJGZjl6QmNNM2c0bWRETm5jYnZSalc4ekI2bUhWTVkxWmVtOHl6MXBHTGFCZHRRcHpaSU9ZaW4xNTBuYlYxNlZvTFF0ZjRUaE50Ti1CYkNkNTFPcFRqZEtoNDlDVFBIMXIyRW52WVJjWnR0Y1p2WF82TVBhVVVaN2VGdTBQMFViUm5HNl9SYnlV?oc=5",
           "source": "nu.nl",
-          "date": "2026-12-17T20:50:17.000Z",
+          "date": "2026-12-18T04:02:29.000Z",
           "lang": "Dutch"
         },
         {
-          "title": "CDA geeft doorslag: ziek Palestijns kind (6) niet naar Nederland",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWTF6ZTN3VTNTazdmdmN0N2xKTzV0ZjVZejFva0dhYkpqU2NzU3RLMmRnNkRNSG9aZzh3R1RjQUY1dEpERkNrNXVFWW9pM0hUV1h2UDVoNDNrN05JY0FyazdjYW8xRjE2d3hfcnBURlF2aXFuYzNDcktTRS1nY0JFX2ljR0s1ekpmdTlvcGN5UndWUHpRZGNVcmVwMVVpSXhxNWRv?oc=5",
-          "source": "trouw.nl",
-          "date": "2026-12-17T21:44:57.000Z",
-          "lang": "Dutch"
-        },
-        {
-          "title": "Vijf beveiligers schuldig aan dood festivalbezoeker Breda Barst",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQ19tS0pZanJVdFhUd3RKalVxODUySTJNaXFzTXRsMjNIaDdJMUpkUWY2aXdRRmtVSDZTSnhoeVV6eTQwM2E0X25EYVd1NHNGSmJrQVdyRkhnMXN6QWpXdzZFWndVQzNJWHoyQk9MZ3Vfa2k5QzNnOWVXVFdrbVBQcE1WYnRqcUhHcm9MdDEwbmdTOHU4ckRMS2dB?oc=5",
+          "title": "Ziekenhuizen en Zilveren Kruis komen er niet uit: zorg mogelijk niet meer vergoed",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeHNrSjJ3OEF3WlBHVXFYWnNVMUxQVzZjT0kyOGZ0ekxlcnd5cW84emFMSjA4LXB0cnpYT3VuZFFWYkJvOHItcjhoZjk1cnRwMGNnSktKNHFLcTdBZDg3R3dWTmhucWg1b2N6Q3NHWm5leGFaMUZiQ1oxRjdmVERqTnFpUmk0VDE5ZUt0NnBWMHZQQmdWd1RYeEwtc1hWck1LN1pIOUhLQUFrRnNoWVNPSw?oc=5",
           "source": "nos.nl",
-          "date": "2026-12-17T20:03:04.000Z",
+          "date": "2026-12-17T20:18:16.000Z",
           "lang": "Dutch"
         },
         {
-          "title": "Vakantiehuisjes vol gestolen boodschappen: zo werkt mobiel banditisme",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZDFXeXp3LVNIeXZWSTQ2S2RNS25iOGVKNkhlQXBLbkQ2VkVsc0RQSktsczRRMTFKOThoNFZJM2JUblk4eTd3dHZNbEljOXlsN1lOSkM0ejlJQlZNazdGQTA0V1M3bThFdENwUUk4LXM0WGxJb1BuVDE5TDJmX0NZeHdPM0hxVlRDVTNYamdnemlXS0syRGdWZFlJYjlNd3dLVW1pR2o4T2JsaDNBdEVRRHN3?oc=5",
-          "source": "omroepbrabant.nl",
-          "date": "2026-12-17T20:00:00.000Z",
+          "title": "Basisschool in Hengelo houdt kinderen thuis na vondst lichaam op schoolplein",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNTN0cDA3dHUySzNvQUJINFo5V20tb1JqX2tZVDFDeHp2eEJLblVhaWpDVlNKd05xTG1KeDBuZ2QzY0owcW1nQXAydHNQbVFKYzJKQ1hUeDJHMGVlUXg1NFc0OTR1emJ3ZHdESUVacnpPbWxWVUVNeGFnMVE1QVBMckdZNkxJbFZlSVViSHlvQlZLaVN5aHY3dVJhckw5R3Q3T0hCemNjc1FsQ2xWVV9EMVgtbktBOXZaaEE?oc=5",
+          "source": "tubantia.nl",
+          "date": "2026-12-18T08:46:59.000Z",
           "lang": "Dutch"
         },
         {
-          "title": "Klemmend beroep op Roosendaalse raadsleden: ‘Verhuis verslaafdenopvang niet naar Haiink’",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPeDRUWXpGUVVpX2Z3eUtNdzdILUFlaTFLdjZhMk5FWXJqMUp3SlBFNlBnS1FtQUhsWjBtNldOVV9nZUNSdm9UMjUzR0thQ3o0aEdfU21iNC0tQ2taVTk3blM1SlRkOF9PclB1VzBNZF9ELVc2QmdZeUNpWTE3LS1yb3BmdmZ3YndxTXpIeFZvUmZPVXBGZUROa0Q0eF9lMUQxTHdqc18tNkF1b183cGwtckQ4SWZSY01HOXdjUXF2aGkwRDZfU3Y3QTNn?oc=5",
-          "source": "bndestem.nl",
-          "date": "2026-12-17T21:30:00.000Z",
+          "title": "Het Amerikaanse Congres stemt Trumps Epstein-veto weg",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbUJrbFQyYzd2YjFJVERDejJRY2lfbXZRa2V3LUNfdUlaTVctUk9hMGNNYWVHd2dWZGJKS1BoZi1INlluMjdaMXBjb0c1aV9KOFc0bnVlUUZJREdHak5IZmhad3AtNjQxRTViQzFBZ3JZSlZPaFpBRG50RUlCbEpxT0prS2tJb05Ddi1HMUh3UVZtc2MzTU54VzhIUQ?oc=5",
+          "source": "trouw.nl",
+          "date": "2026-12-17T19:33:00.000Z",
+          "lang": "Dutch"
+        },
+        {
+          "title": "Moskeebestuur stelt bouwceremonie in Enschede uit om aangekondigde demonstraties",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQ3RNSXNJQWFWbzgwTGpVaWE5eTQySGpuOWUzcENOUFRRZHR6dmwyNmJMWlozd3daLVpEN3JKLXY3emtQZHhDaS1GY1VGZHpFbHhidENTNV9fcWhwWkpOamJIOW9GNFZXYnYzSVIzcV9QWWU0ZUk5UlRLWm1vSGM5UE81c0dGbk9LVmY3QmhiTHpkZ3ZneHlFdWtQN2kybWp0WnRlYnVCQ2hSR2tMYmd6cQ?oc=5",
+          "source": "nos.nl",
+          "date": "2026-12-18T02:06:49.000Z",
+          "lang": "Dutch"
+        },
+        {
+          "title": "Onverwacht sterke groei Nederlandse economie: 'We hebben de wind mee'",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOckxCcXZvUDZybFphQlpEZXExMUVyMXlVajNWUjFWeVhxVFYyTWZzZ3hfdndKVUtUMUItVm5RQ3cwNWFVV3BRS1F3V2FjNW44eXE5ZEh2X0pqVWpxRTgxU19FcUtGMHAwRzdRN3dKV3Q4cVdMbGRNS3BkYWY5c2llZzZWR3VGYjNPX1E3eVg2RnlQcm1EQW5ySHVDUkhJZDFjaDdZRms2Z2diZw?oc=5",
+          "source": "nu.nl",
+          "date": "2026-12-18T10:30:07.000Z",
+          "lang": "Dutch"
+        },
+        {
+          "title": "Miljoenenschade na brand bij kazerne in Wezep: justitie verdenkt twee militairen",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQmZLa0xlczNtUllyOHI3ekJsaUFuaVpDMEFXazdKOTlRQXVzODB6NVJNLWdOODNGUXllQ2F6c195V3NJVjNqRk5ZNmlmeHhHbWUzalJYU2VHLWlNNFNHdFZneDk0dVNmeXFvUU5nRVJ3SWt2WUJwZG9BNDZvUjJDbVlHV09ZZmpuNHp6MHQ3TTdxRVdNWHc3SUM4ODNhWTNVb0k2aEFrbktZa2JuSHg0TFdldVlEckcwTkdpSFVQaERnNFE?oc=5",
+          "source": "destentor.nl",
+          "date": "2026-12-18T05:00:15.000Z",
           "lang": "Dutch"
         }
       ]
