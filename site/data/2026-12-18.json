@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updated": "2026-12-18T01:54:08.620Z",
+  "updated": "2026-12-18T05:17:42.128Z",
   "qid": "Q29999",
   "name": "Netherlands",
   "status": "UN member state",
@@ -56,26 +56,6 @@
   "weather": {
     "source": "MET Norway",
     "hours": [
-      [
-        "2026-12-18T01",
-        8,
-        "cloudy"
-      ],
-      [
-        "2026-12-18T02",
-        8,
-        "cloudy"
-      ],
-      [
-        "2026-12-18T03",
-        8,
-        "cloudy"
-      ],
-      [
-        "2026-12-18T04",
-        8,
-        "cloudy"
-      ],
       [
         "2026-12-18T05",
         8,
@@ -295,6 +275,26 @@
         "2026-12-20T00",
         7,
         "cloudy"
+      ],
+      [
+        "2026-12-20T01",
+        7,
+        "cloudy"
+      ],
+      [
+        "2026-12-20T02",
+        8,
+        "cloudy"
+      ],
+      [
+        "2026-12-20T03",
+        8,
+        "cloudy"
+      ],
+      [
+        "2026-12-20T04",
+        8,
+        "lightrain"
       ]
     ]
   },
@@ -376,8 +376,65 @@
       ]
     },
     "international": {
-      "label": "No recent headlines found",
-      "items": []
+      "label": "Last 7 days",
+      "items": [
+        {
+          "title": "Kühne+Nagel acquires Danish haulage firm Freja",
+          "url": "https://www.swissinfo.ch/eng/swiss-industry/k%C3%BChnenagel-acquires-the-danish-haulage-firm-freja/92557868",
+          "source": "swissinfo.ch",
+          "date": "20261217T100000Z",
+          "lang": "English"
+        },
+        {
+          "title": "SpinCore Group names Ruth Gatt as new CEO - Gaming Intelligence",
+          "url": "https://www.gamingintelligence.com/people/240000-spincore-group-names-ruth-gatt-as-new-ceo/",
+          "source": "gamingintelligence.com",
+          "date": "20261217T100000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Germany Greenlights Elbit Missiles And German Production Line In Potential €7 Billion Deal",
+          "url": "https://www.i24news.tv/en/news/israel/defense/artc-germany-greenlights-elbit-missiles-and-german-production-line-in-potential-7-billion-deal",
+          "source": "i24news.tv",
+          "date": "20261217T100000Z",
+          "lang": "English"
+        },
+        {
+          "title": "PM Modi hails",
+          "url": "http://www.nigeriasun.com/news/279508954/pm-modi-hails-amazing-conversations-with-european-leaders-after-landmark-india-eu-fta-signing",
+          "source": "nigeriasun.com",
+          "date": "20261217T100000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Inner Ear: The Best Central and Eastern European Music of 2026",
+          "url": "https://thequietus.com/tq-charts/columns-of-the-year/inner-ear-the-best-central-and-eastern-european-music-of-2026/",
+          "source": "thequietus.com",
+          "date": "20261217T100000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Temu Partners with NKVK and Beluned to Support Digital Growth for Benelux Businesses",
+          "url": "https://www.prnewswire.com/news-releases/temu-partners-with-nkvk-and-beluned-to-support-digital-growth-for-benelux-businesses-302970607.html",
+          "source": "prnewswire.com",
+          "date": "20261217T100000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Philippine VP Sara Duterte ousted from office after impeachment conviction",
+          "url": "https://www.nbcnews.com/world/phillipines/philippine-vp-sara-duterte-ousted-office-impeachment-conviction-rcna615109",
+          "source": "nbcnews.com",
+          "date": "20261217T100000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Russia Condemns Alleged European Sabotage Operations",
+          "url": "https://www.worthynews.com/119799-russia-european-sabotage-operations",
+          "source": "worthynews.com",
+          "date": "20261216T211500Z",
+          "lang": "English"
+        }
+      ]
     },
     "google": {
       "label": "Top stories, NL:nl edition",
@@ -404,24 +461,10 @@
           "lang": "Dutch"
         },
         {
-          "title": "Vijf beveiligers krijgen taakstraf voor dood van festivalganger (37) in Breda",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWDY1anpLWDFla3o1Yzgyc0FHMVhPX2xrWU1RSVhrREJzV20wRzU3dWNDbUx6U0FyR0FuWjVXOUJDRncwaTZrSno4SXNiTTNzVURtS0xFNUhXUVd0TnBUcnZGV3FpSm1RVGxJTTdJNWZNVHVDYnd2WThvM2EwS0RaWXdEYjZuTHladWxsVm5PSHktbTlETkt4WlI2Y1F3aWp1MjRxOHFRSlFXamR2RWdHNDl3REdtM0VP?oc=5",
+          "title": "Conference League | Prachtgoal Bouwman en rood Tolu, ook Twente leidt",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQ0YwbjJCaWdiM1M3WHVRVm55WG5aaEN1eXFEVm81R1ZOb1hXWWJRYThZQ1JSdHBqY0hZTHdpUTc2WFJ3SFRpZjNwTlM0ZTV3WnI2elU0d0ZlVGNmbG9Ec21Bekxna0dPT0ljX2VzUjJ3WW93VWhVazBSc19VcWZIZmJxYVYzZVhfdmlSYjFVSnpPeWFzUUtaRFp4bEhlbzRIY2NVekw5bW4?oc=5",
           "source": "nu.nl",
-          "date": "2026-12-17T18:01:54.000Z",
-          "lang": "Dutch"
-        },
-        {
-          "title": "Na ruim 100 jaar weer kerst-supermaan, ook nog eens de grootste van het jaar",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWERPNkthay1TTWZteTdrVkw5OFJ2d3hfczlRVkVDcjhxcE9VWEdzNjMxcjNRUXk4RVBvNUtkQ0NtRDZwU3lTRDhVWi1Tb2xCeVBQU096TFpuaTM0U2psTGRMVjQ3eFB6aUV0bVE2OXpCeWZWNElPQzNVOHJvLTNrOFlQVVlTS1oy?oc=5",
-          "source": "rtl.nl",
-          "date": "2026-12-17T20:56:03.000Z",
-          "lang": "Dutch"
-        },
-        {
-          "title": "Duizenden gestolen boodschappen gevonden op Brabantse vakantieparken",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdVZ2YmM2UkhLMmUyWGVVRzlncnVSd2JCTHhJTEpaTXJLU2YwQmd4V2RFQ1Fra0UxSlVDQWg0NWNSSktqU2tIWDJBMlAzNlEtQTd2ZDhDenNhYUxWd3EzNHFGdHNZbXhOaWx4V0FNbllDY0pwdFllTGJqNTdIWEJNT1FrejBfbGpETXN5RERRbHVNLWNQMk9qV05HNTRSOVdOSjdJS0N3WjVYN0haUi1N?oc=5",
-          "source": "nu.nl",
-          "date": "2026-12-17T12:07:00.000Z",
+          "date": "2026-12-17T20:50:17.000Z",
           "lang": "Dutch"
         },
         {
@@ -432,10 +475,24 @@
           "lang": "Dutch"
         },
         {
-          "title": "LEES TERUG: Gemeenteraad Sluis kiest voor gespreide opvang in 5 dorpen, coalitie heeft fikse brand te blussen",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNSkpzYXVFLVRPRFpfLU5OT1dkYkk4WUp2REdPV3kyc3R6VVVWeTIyZndNdmdta29obG5VR1NkVTdGMXdnM05pTzMzeElyYVdqRWVrOFRjRU9YQUc1UmRrN1VfUTB5Y1o0TW5JNmtjTnVram1iWWlXSmYwMnBsSzEtM3RXODByZF96SDBwa1ZhZmU5dHd5dDhKOFBXYTdOVzR0QUFpSXdXbllVVlJhN2V0U1AxVTRSQkxsSU9zT1BlamhEUVBpUXdmQUc5cXAwNnZoYWg2Wnp0bGltUQ?oc=5",
-          "source": "pzc.nl",
-          "date": "2026-12-17T17:45:00.000Z",
+          "title": "Vijf beveiligers schuldig aan dood festivalbezoeker Breda Barst",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQ19tS0pZanJVdFhUd3RKalVxODUySTJNaXFzTXRsMjNIaDdJMUpkUWY2aXdRRmtVSDZTSnhoeVV6eTQwM2E0X25EYVd1NHNGSmJrQVdyRkhnMXN6QWpXdzZFWndVQzNJWHoyQk9MZ3Vfa2k5QzNnOWVXVFdrbVBQcE1WYnRqcUhHcm9MdDEwbmdTOHU4ckRMS2dB?oc=5",
+          "source": "nos.nl",
+          "date": "2026-12-17T20:03:04.000Z",
+          "lang": "Dutch"
+        },
+        {
+          "title": "Vakantiehuisjes vol gestolen boodschappen: zo werkt mobiel banditisme",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZDFXeXp3LVNIeXZWSTQ2S2RNS25iOGVKNkhlQXBLbkQ2VkVsc0RQSktsczRRMTFKOThoNFZJM2JUblk4eTd3dHZNbEljOXlsN1lOSkM0ejlJQlZNazdGQTA0V1M3bThFdENwUUk4LXM0WGxJb1BuVDE5TDJmX0NZeHdPM0hxVlRDVTNYamdnemlXS0syRGdWZFlJYjlNd3dLVW1pR2o4T2JsaDNBdEVRRHN3?oc=5",
+          "source": "omroepbrabant.nl",
+          "date": "2026-12-17T20:00:00.000Z",
+          "lang": "Dutch"
+        },
+        {
+          "title": "Klemmend beroep op Roosendaalse raadsleden: ‘Verhuis verslaafdenopvang niet naar Haiink’",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPeDRUWXpGUVVpX2Z3eUtNdzdILUFlaTFLdjZhMk5FWXJqMUp3SlBFNlBnS1FtQUhsWjBtNldOVV9nZUNSdm9UMjUzR0thQ3o0aEdfU21iNC0tQ2taVTk3blM1SlRkOF9PclB1VzBNZF9ELVc2QmdZeUNpWTE3LS1yb3BmdmZ3YndxTXpIeFZvUmZPVXBGZUROa0Q0eF9lMUQxTHdqc18tNkF1b183cGwtckQ4SWZSY01HOXdjUXF2aGkwRDZfU3Y3QTNn?oc=5",
+          "source": "bndestem.nl",
+          "date": "2026-12-17T21:30:00.000Z",
           "lang": "Dutch"
         }
       ]
