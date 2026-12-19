@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "updated": "2026-12-19T05:10:13.279Z",
+  "updated": "2026-12-19T11:58:49.697Z",
   "qid": "Q730",
   "name": "Suriname",
   "status": "UN member state",
@@ -53,44 +53,9 @@
     "source": "MET Norway",
     "hours": [
       [
-        "2026-12-19T04",
-        27,
-        "partlycloudy_night"
-      ],
-      [
-        "2026-12-19T05",
-        26,
-        "partlycloudy_night"
-      ],
-      [
-        "2026-12-19T06",
-        26,
-        "partlycloudy_night"
-      ],
-      [
-        "2026-12-19T07",
-        26,
-        "partlycloudy_night"
-      ],
-      [
-        "2026-12-19T08",
-        26,
-        "partlycloudy_night"
-      ],
-      [
-        "2026-12-19T09",
-        26,
-        "partlycloudy_night"
-      ],
-      [
-        "2026-12-19T10",
-        26,
-        "partlycloudy_day"
-      ],
-      [
         "2026-12-19T11",
         27,
-        "fair_day"
+        "partlycloudy_day"
       ],
       [
         "2026-12-19T12",
@@ -100,7 +65,7 @@
       [
         "2026-12-19T13",
         29,
-        "fair_day"
+        "partlycloudy_day"
       ],
       [
         "2026-12-19T14",
@@ -109,42 +74,42 @@
       ],
       [
         "2026-12-19T15",
-        30,
+        29,
         "lightrainshowers_day"
       ],
       [
         "2026-12-19T16",
-        30,
-        "lightrainshowers_day"
+        29,
+        "rainshowers_day"
       ],
       [
         "2026-12-19T17",
-        30,
+        29,
         "lightrainshowers_day"
       ],
       [
         "2026-12-19T18",
-        30,
-        "lightrainshowers_day"
+        29,
+        "fair_day"
       ],
       [
         "2026-12-19T19",
         29,
-        "partlycloudy_day"
+        "fair_day"
       ],
       [
         "2026-12-19T20",
         29,
-        "fair_day"
+        "clearsky_day"
       ],
       [
         "2026-12-19T21",
         28,
-        "fair_day"
+        "clearsky_day"
       ],
       [
         "2026-12-19T22",
-        28,
+        27,
         "clearsky_night"
       ],
       [
@@ -174,18 +139,18 @@
       ],
       [
         "2026-12-20T04",
-        27,
+        26,
         "clearsky_night"
       ],
       [
         "2026-12-20T05",
-        27,
+        26,
         "clearsky_night"
       ],
       [
         "2026-12-20T06",
         26,
-        "clearsky_night"
+        "fair_night"
       ],
       [
         "2026-12-20T07",
@@ -200,7 +165,7 @@
       [
         "2026-12-20T09",
         26,
-        "partlycloudy_night"
+        "fair_night"
       ],
       [
         "2026-12-20T10",
@@ -210,7 +175,7 @@
       [
         "2026-12-20T11",
         27,
-        "clearsky_day"
+        "fair_day"
       ],
       [
         "2026-12-20T12",
@@ -219,32 +184,32 @@
       ],
       [
         "2026-12-20T13",
-        28,
-        "lightrainshowers_day"
+        29,
+        "partlycloudy_day"
       ],
       [
         "2026-12-20T14",
-        29,
+        30,
         "lightrainshowers_day"
       ],
       [
         "2026-12-20T15",
-        29,
-        "rain"
+        30,
+        "partlycloudy_day"
       ],
       [
         "2026-12-20T16",
-        29,
+        30,
         "rainshowers_day"
       ],
       [
         "2026-12-20T17",
         28,
-        "lightrainshowers_day"
+        "heavyrainshowers_day"
       ],
       [
         "2026-12-20T18",
-        29,
+        28,
         "rainshowers_day"
       ],
       [
@@ -270,17 +235,17 @@
       [
         "2026-12-20T23",
         27,
-        "fair_night"
+        "clearsky_night"
       ],
       [
         "2026-12-21T00",
         27,
-        "clearsky_night"
+        "fair_night"
       ],
       [
         "2026-12-21T01",
         27,
-        "clearsky_night"
+        "fair_night"
       ],
       [
         "2026-12-21T02",
@@ -289,8 +254,43 @@
       ],
       [
         "2026-12-21T03",
-        27,
+        26,
         "partlycloudy_night"
+      ],
+      [
+        "2026-12-21T04",
+        26,
+        "cloudy"
+      ],
+      [
+        "2026-12-21T05",
+        26,
+        "cloudy"
+      ],
+      [
+        "2026-12-21T06",
+        26,
+        "lightrain"
+      ],
+      [
+        "2026-12-21T07",
+        26,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-21T08",
+        26,
+        "lightrainshowers_night"
+      ],
+      [
+        "2026-12-21T09",
+        26,
+        "fair_night"
+      ],
+      [
+        "2026-12-21T10",
+        26,
+        "fair_day"
       ]
     ]
   },
@@ -307,7 +307,7 @@
   },
   "news": {
     "local": {
-      "label": "Last month",
+      "label": "Last 7 days",
       "items": [
         {
           "title": "Inheemsen verrast door afkondiging en inwerkingtreding  Vijf kilometerwet  – de Ware Tijd",
@@ -349,20 +349,6 @@
           "url": "https://www.waterkant.net/suriname/2026/12/13/ufc-sensatie-damian-pinas-wint-opnieuw-in-eerste-ronde/",
           "source": "waterkant.net",
           "date": "20261213T164500Z",
-          "lang": "Dutch"
-        },
-        {
-          "title": "Starnieuws - Suriname traint netmakers om zeeschildpadden uit visnetten te houden",
-          "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95154",
-          "source": "starnieuws.com",
-          "date": "20261204T013000Z",
-          "lang": "Dutch"
-        },
-        {
-          "title": "Starnieuws - Criminaliteit breidt zich uit in Braziliaanse Amazone",
-          "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95147",
-          "source": "starnieuws.com",
-          "date": "20261204T013000Z",
           "lang": "Dutch"
         }
       ]
