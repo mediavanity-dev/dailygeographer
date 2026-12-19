@@ -1,0 +1,375 @@
+{
+  "date": "2026-12-19",
+  "updated": "2026-12-19T01:49:09.381Z",
+  "qid": "Q730",
+  "name": "Suriname",
+  "status": "UN member state",
+  "officialName": "Suriname",
+  "code": "SR",
+  "flag": {
+    "svg": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag%20of%20Suriname.svg",
+    "alt": "Flag of Suriname"
+  },
+  "facts": {
+    "Capital": "Paramaribo",
+    "Continent": "South America",
+    "Population": "563,402",
+    "Area": "163,270 km²",
+    "Languages": "Dutch",
+    "Currency": "Surinamese dollar",
+    "Time zones": "America/Paramaribo, UTC−03:00",
+    "Calling code": "+597"
+  },
+  "map": "https://www.openstreetmap.org/?mlat=4.0&mlon=-56.0#map=5/4.0/-56.0",
+  "center": [
+    4,
+    -56
+  ],
+  "neighbours": [
+    {
+      "code": "BR",
+      "name": "Brazil"
+    },
+    {
+      "code": "FR",
+      "name": "France"
+    },
+    {
+      "code": "GY",
+      "name": "Guyana"
+    }
+  ],
+  "capital": {
+    "name": "Paramaribo",
+    "lat": 5.866666666,
+    "lon": -55.166666666,
+    "tz": "America/Paramaribo"
+  },
+  "hello": {
+    "text": "Hallo",
+    "lang": "Dutch"
+  },
+  "weather": {
+    "source": "MET Norway",
+    "hours": [
+      [
+        "2026-12-19T01",
+        27,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-19T02",
+        27,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-19T03",
+        27,
+        "cloudy"
+      ],
+      [
+        "2026-12-19T04",
+        27,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-19T05",
+        26,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-19T06",
+        26,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-19T07",
+        26,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-19T08",
+        26,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-19T09",
+        26,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-19T10",
+        26,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-19T11",
+        27,
+        "fair_day"
+      ],
+      [
+        "2026-12-19T12",
+        28,
+        "fair_day"
+      ],
+      [
+        "2026-12-19T13",
+        29,
+        "fair_day"
+      ],
+      [
+        "2026-12-19T14",
+        30,
+        "lightrainshowers_day"
+      ],
+      [
+        "2026-12-19T15",
+        30,
+        "lightrainshowers_day"
+      ],
+      [
+        "2026-12-19T16",
+        30,
+        "lightrainshowers_day"
+      ],
+      [
+        "2026-12-19T17",
+        30,
+        "lightrainshowers_day"
+      ],
+      [
+        "2026-12-19T18",
+        30,
+        "lightrainshowers_day"
+      ],
+      [
+        "2026-12-19T19",
+        29,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-19T20",
+        29,
+        "fair_day"
+      ],
+      [
+        "2026-12-19T21",
+        28,
+        "fair_day"
+      ],
+      [
+        "2026-12-19T22",
+        28,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-19T23",
+        27,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-20T00",
+        27,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-20T01",
+        27,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-20T02",
+        27,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-20T03",
+        27,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-20T04",
+        27,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-20T05",
+        27,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-20T06",
+        26,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-20T07",
+        26,
+        "fair_night"
+      ],
+      [
+        "2026-12-20T08",
+        26,
+        "fair_night"
+      ],
+      [
+        "2026-12-20T09",
+        26,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-20T10",
+        26,
+        "fair_day"
+      ],
+      [
+        "2026-12-20T11",
+        27,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-20T12",
+        28,
+        "lightrainshowers_day"
+      ],
+      [
+        "2026-12-20T13",
+        28,
+        "lightrainshowers_day"
+      ],
+      [
+        "2026-12-20T14",
+        29,
+        "lightrainshowers_day"
+      ],
+      [
+        "2026-12-20T15",
+        29,
+        "rain"
+      ],
+      [
+        "2026-12-20T16",
+        29,
+        "rainshowers_day"
+      ],
+      [
+        "2026-12-20T17",
+        28,
+        "lightrainshowers_day"
+      ],
+      [
+        "2026-12-20T18",
+        29,
+        "rainshowers_day"
+      ],
+      [
+        "2026-12-20T19",
+        28,
+        "lightrainshowers_day"
+      ],
+      [
+        "2026-12-20T20",
+        28,
+        "fair_day"
+      ],
+      [
+        "2026-12-20T21",
+        28,
+        "fair_day"
+      ],
+      [
+        "2026-12-20T22",
+        27,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-20T23",
+        27,
+        "fair_night"
+      ],
+      [
+        "2026-12-21T00",
+        27,
+        "clearsky_night"
+      ]
+    ]
+  },
+  "summary": {
+    "extract": "Suriname, officially the Republic of Suriname, is a country on the northern coast of South America, also considered part of the Caribbean region. Situated slightly north of the equator, over 95% of its territory is covered by rainforest, the second-highest proportion of forest cover in the world. Suriname is bordered by the Atlantic Ocean to the north, French Guiana to the east, Brazil to the south, and Guyana to the west. It is the smallest sovereign country in South America by both population and territory, with around 612,985 inhabitants in 2021 in an area of approximately 165,940 square kilometres. The capital and largest city is Paramaribo, which is home to roughly half the population.",
+    "url": "https://en.wikipedia.org/wiki/Suriname"
+  },
+  "history": {
+    "title": "History of Suriname",
+    "paragraphs": [
+      "The early history of Suriname dates from 3000 BCE when Indigenous peoples first inhabited the area. The Dutch acquired Suriname from the English, and European settlement in any numbers dates from the 17th century, when it was a plantation colony utilising slavery for sugar cultivation. With abolition in the late 19th century, planters sought labour from China, Portugal (Madeira), the British Raj, and the Dutch colony Dutch East Indies (predominantly Java). Dutch is Suriname's official language. Owing to its diverse population, it has also developed a creole language, Sranan Tongo."
+    ],
+    "url": "https://en.wikipedia.org/wiki/History_of_Suriname"
+  },
+  "news": {
+    "local": {
+      "label": "Last month",
+      "items": [
+        {
+          "title": "Inheemsen verrast door afkondiging en inwerkingtreding  Vijf kilometerwet  – de Ware Tijd",
+          "url": "https://dwtonline.com/inheemsen-verrast-door-afkondiging-en-inwerkingtreding-vijf-kilometerwet/",
+          "source": "dwtonline.com",
+          "date": "20261215T043000Z",
+          "lang": "Dutch"
+        },
+        {
+          "title": "Tigri - bezoek Irfaan Ali  flagrante schending soevereiniteit en territoriale integriteit Suriname  – de Ware Tijd",
+          "url": "https://dwtonline.com/tigri-bezoek-irfaan-ali-flagrante-schending-soevereiniteit-en-territoriale-integriteit-suriname/",
+          "source": "dwtonline.com",
+          "date": "20261215T043000Z",
+          "lang": "Dutch"
+        },
+        {
+          "title": "Banken rekenen gemiddeld 13, 7 procent rente op leningen",
+          "url": "https://www.surinametimes.com/artikel/banken-rekenen-gemiddeld-137-procent-rente-op-leningen",
+          "source": "surinametimes.com",
+          "date": "20261214T174500Z",
+          "lang": "Dutch"
+        },
+        {
+          "title": "Tientallen mijnwerkers vast in Indiase kolenmijn na explosie, twee doden",
+          "url": "https://www.surinametimes.com/artikel/tientallen-mijnwerkers-vast-in-indiase-kolenmijn-na-explosie-twee-doden",
+          "source": "surinametimes.com",
+          "date": "20261214T174500Z",
+          "lang": "Dutch"
+        },
+        {
+          "title": "Opnieuw roofoverval door gewapende rovers in Toyota Vitz: ruim 4 . 000 USD buitgemaakt",
+          "url": "https://www.waterkant.net/suriname/2026/12/13/opnieuw-roofoverval-door-gewapende-rovers-in-toyota-vitz-ruim-4-000-usd-buitgemaakt/",
+          "source": "waterkant.net",
+          "date": "20261213T164500Z",
+          "lang": "Dutch"
+        },
+        {
+          "title": "UFC - sensatie Damian Pinas wint opnieuw in eerste ronde",
+          "url": "https://www.waterkant.net/suriname/2026/12/13/ufc-sensatie-damian-pinas-wint-opnieuw-in-eerste-ronde/",
+          "source": "waterkant.net",
+          "date": "20261213T164500Z",
+          "lang": "Dutch"
+        },
+        {
+          "title": "Starnieuws - Suriname traint netmakers om zeeschildpadden uit visnetten te houden",
+          "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95154",
+          "source": "starnieuws.com",
+          "date": "20261204T013000Z",
+          "lang": "Dutch"
+        },
+        {
+          "title": "Starnieuws - Criminaliteit breidt zich uit in Braziliaanse Amazone",
+          "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95147",
+          "source": "starnieuws.com",
+          "date": "20261204T013000Z",
+          "lang": "Dutch"
+        }
+      ]
+    },
+    "international": {
+      "label": "No recent headlines found",
+      "items": []
+    }
+  }
+}
