@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "updated": "2026-12-20T04:53:44.518Z",
+  "updated": "2026-12-20T12:09:47.133Z",
   "qid": "Q96",
   "name": "Mexico",
   "status": "UN member state",
@@ -53,46 +53,6 @@
     "source": "MET Norway",
     "hours": [
       [
-        "2026-12-20T04",
-        16,
-        "fair_night"
-      ],
-      [
-        "2026-12-20T05",
-        15,
-        "fair_night"
-      ],
-      [
-        "2026-12-20T06",
-        15,
-        "partlycloudy_night"
-      ],
-      [
-        "2026-12-20T07",
-        14,
-        "fair_night"
-      ],
-      [
-        "2026-12-20T08",
-        13,
-        "partlycloudy_night"
-      ],
-      [
-        "2026-12-20T09",
-        13,
-        "partlycloudy_night"
-      ],
-      [
-        "2026-12-20T10",
-        12,
-        "partlycloudy_night"
-      ],
-      [
-        "2026-12-20T11",
-        11,
-        "partlycloudy_night"
-      ],
-      [
         "2026-12-20T12",
         11,
         "partlycloudy_night"
@@ -100,7 +60,7 @@
       [
         "2026-12-20T13",
         10,
-        "partlycloudy_day"
+        "fair_day"
       ],
       [
         "2026-12-20T14",
@@ -110,37 +70,37 @@
       [
         "2026-12-20T15",
         13,
-        "partlycloudy_day"
+        "fair_day"
       ],
       [
         "2026-12-20T16",
         15,
-        "fair_day"
+        "partlycloudy_day"
       ],
       [
         "2026-12-20T17",
         18,
-        "clearsky_day"
+        "partlycloudy_day"
       ],
       [
         "2026-12-20T18",
         20,
-        "partlycloudy_day"
+        "fair_day"
       ],
       [
         "2026-12-20T19",
-        22,
-        "partlycloudy_day"
+        21,
+        "fair_day"
       ],
       [
         "2026-12-20T20",
         22,
-        "partlycloudy_day"
+        "fair_day"
       ],
       [
         "2026-12-20T21",
         23,
-        "partlycloudy_day"
+        "cloudy"
       ],
       [
         "2026-12-20T22",
@@ -154,8 +114,8 @@
       ],
       [
         "2026-12-21T00",
-        20,
-        "fair_night"
+        21,
+        "partlycloudy_night"
       ],
       [
         "2026-12-21T01",
@@ -170,42 +130,42 @@
       [
         "2026-12-21T03",
         18,
-        "partlycloudy_night"
+        "fair_night"
       ],
       [
         "2026-12-21T04",
         17,
-        "partlycloudy_night"
+        "fair_night"
       ],
       [
         "2026-12-21T05",
-        17,
-        "partlycloudy_night"
-      ],
-      [
-        "2026-12-21T06",
         16,
         "fair_night"
       ],
       [
-        "2026-12-21T07",
+        "2026-12-21T06",
         15,
-        "fair_night"
+        "partlycloudy_night"
       ],
       [
-        "2026-12-21T08",
+        "2026-12-21T07",
         14,
         "partlycloudy_night"
       ],
       [
+        "2026-12-21T08",
+        13,
+        "fair_night"
+      ],
+      [
         "2026-12-21T09",
-        14,
-        "clearsky_night"
+        13,
+        "cloudy"
       ],
       [
         "2026-12-21T10",
-        12,
-        "fair_night"
+        13,
+        "partlycloudy_night"
       ],
       [
         "2026-12-21T11",
@@ -215,12 +175,12 @@
       [
         "2026-12-21T12",
         11,
-        "partlycloudy_night"
+        "fair_night"
       ],
       [
         "2026-12-21T13",
         11,
-        "partlycloudy_day"
+        "clearsky_day"
       ],
       [
         "2026-12-21T14",
@@ -235,7 +195,7 @@
       [
         "2026-12-21T16",
         17,
-        "fair_day"
+        "clearsky_day"
       ],
       [
         "2026-12-21T17",
@@ -245,7 +205,7 @@
       [
         "2026-12-21T18",
         21,
-        "fair_day"
+        "clearsky_day"
       ],
       [
         "2026-12-21T19",
@@ -254,12 +214,12 @@
       ],
       [
         "2026-12-21T20",
-        22,
-        "partlycloudy_day"
+        23,
+        "fair_day"
       ],
       [
         "2026-12-21T21",
-        22,
+        23,
         "fair_day"
       ],
       [
@@ -270,17 +230,17 @@
       [
         "2026-12-21T23",
         22,
-        "fair_day"
+        "clearsky_day"
       ],
       [
         "2026-12-22T00",
-        20,
-        "clearsky_night"
+        21,
+        "fair_night"
       ],
       [
         "2026-12-22T01",
         19,
-        "fair_night"
+        "clearsky_night"
       ],
       [
         "2026-12-22T02",
@@ -289,8 +249,48 @@
       ],
       [
         "2026-12-22T03",
-        16,
+        17,
         "clearsky_night"
+      ],
+      [
+        "2026-12-22T04",
+        15,
+        "fair_night"
+      ],
+      [
+        "2026-12-22T05",
+        14,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-22T06",
+        14,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-22T07",
+        13,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-22T08",
+        12,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-22T09",
+        12,
+        "cloudy"
+      ],
+      [
+        "2026-12-22T10",
+        12,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-22T11",
+        12,
+        "partlycloudy_night"
       ]
     ]
   },
@@ -432,24 +432,17 @@
       "label": "Top stories, MX:es-419 edition",
       "items": [
         {
-          "title": "Díaz-Canel responde a la presión de EE.UU.: \"Nos tomamos en serio las amenazas en curso\"",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQS0ZSUjlGdmVESTdWRjhfcUU1VTBkNjRoRTFnRml2cExvSEdsQUFkS3FtREhWN0NBaEFTaTZXMlNBYWVYZTR2dzJ6blNRYXdwLXFaeTdGMl9ZY0NXUGxoVUVtNDhyQkVnSXUwdjJKTzIxeVZ2Vk5JZEl4MTlpQzEzbjJzaWRCLW4wbnByMjR3QUI3ZWtCV3psa1JjX19zUQ?oc=5",
-          "source": "cnnespanol.cnn.com",
-          "date": "2026-12-20T03:33:00.000Z",
-          "lang": "Latin American Spanish"
-        },
-        {
-          "title": "Reportan varios fallecidos y cerca de 25 lesionados al volcar un autobús de Ejecutivos Nayar en la carretera Hermosillo-Guaymas",
-          "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOeVdoelNTSzUtVU40WW4zMEwtc0ItUHNTMjlJSTFtYWtnRk5yT0xqRkRlV2hILWU3WjFxLVU1Z3FneUltRmdSVGhKaXJTb05ZTHpDcGliMUlXeEdXaHRPWWNNU2VKY0hHNnBFTjVtd1pyMzV0RThMRDhQLUQyNk5DeFFLREtscUM3dFdXdXR3SS1EejZZcF9SMG5faGNLNkxDb3hIMDBjejRiMnh3YzZCNURNdGtjVUxfdm9YNGkxRjAwNVhQVTI3NmhqXzc0SnJsUDNJQ2Z2RVJJNmVITGNBQjJGRjBnVndGdUZsMzdvNXFkZVo2WjJJbXRmMGpiNFdvQ3o5ZlJjaHczSnZhbkw00gGqAkFVX3lxTE51QWNYaXhMSWdjYVY0Rm95NzYtUjk5TUVuemNyRzZ4YXYzdGY4WUNyMEJyZmV5MGpzUHpZc2paT2dKMjR3YmpiTEpJSHVob0lWZWttTVoyWnJMc2h0bjZ1MzhCaVVXNjU0RS1KcVZQMjNzV2JsTDBXbFhIYi1hQXp4X09qX01rRGZyZFc4VjJteFdwR2VLd2tJRWExdm1HUWFDTXBIR2d2a0lmTG9MaFJUeFFzLVB6Szl0RDZNVzJVbVZTbHZ5OU9RTVl2aVYtWllaamduSGc3eE1mWi1GMTR5VHB2VjYtcnVMOG5jMmVsR0U3WjY5MktVYmlUSEFLRDFZUU55VDJPazdzX2hiVFdaUHUyWHFEcF9sNkthSGFQMjNZaXRGcDdYRHc?oc=5",
-          "source": "elimparcial.com",
-          "date": "2026-12-19T21:22:18.000Z",
-          "lang": "Latin American Spanish"
-        },
-        {
           "title": "Van PRI y PAN juntos en 163 distritos federales en 2027; presentan alianza \"México Merece Más\"",
           "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQbDZfMmZuQXJidDlhOU5NckFfUVhnYUJ2S3JFMlJtbU5keWdOS3FWVHdORF9lWEtwOC1Gai1Ea1JPNkw0Z0JxRGxiNG5RRWZUdlE5TkpfZ0l4dWRGUE5xMlpHem4wYlNXWlF2VWpwdFFPVHkzMDhzdWxDOXkxbHNvQ3ZHTkhjcU55R2xacFZ5cjBmR3dHeThrNGJMXzE1NXBhMXJscmNwOVZDN2pVeDdabFlBWmNDM3BGY0tDcEFjTVNFYzI2S1ZBWG9GeVltWXMwSlJ4Zko1WHE5SW0zdnhnYVFCNFQ?oc=5",
           "source": "jornada.com.mx",
           "date": "2026-12-19T23:01:00.000Z",
+          "lang": "Latin American Spanish"
+        },
+        {
+          "title": "Estados Unidos mata a 4 personas en un nuevo ataque a una narcolancha en el Caribe",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSGhWOVRtU1lNQUI0WUVLTHlxZzR6dUhGb29IcVgzNW1UaHptY3B3eDFVR3I3RkN6Z1hxS2pNS1dIWURaWUotN2RpamoyWTZNUHZpNkJYd0RWTkFOQnFud3d6WG11cFRVbGZ2b0lsVDM2WXg0VnNKdzIwNU5rSTZOWk9kaC1tVDJvQ0tpN19DYTZJMTJndjhpbDhSMFNLOGRqdlNRTG4tdG0zdGpPZVkyMXlCTFBkZFFRNWdHN1hR?oc=5",
+          "source": "lopezdoriga.com",
+          "date": "2026-12-20T04:14:15.000Z",
           "lang": "Latin American Spanish"
         },
         {
@@ -460,17 +453,24 @@
           "lang": "Latin American Spanish"
         },
         {
-          "title": "Segunda tormenta invernal: prevén nieve y frío extremo en Durango",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPWVo4em1lTmtEZmxaT1pSazREWUVtYVpuMTBFdnZ2WlYyem5lSzYxMEt4QVZNVXF4S25qUWduQmdUQkZCNUxRdjBkUEJoMk5oYzFCSUN5QWtKZkRhN180cEdtOWdqelJBVVg3YzZuREJWbHpXdS12cGh4ZXVXMFFHM3p2bDF6UGRSdnpPMEs2QUFsMkNFSExxaWp6Y0RDblVmNDhxZEhqb25TRVJtZ09VbWZ6TEk0RDdBZWc?oc=5",
-          "source": "elsiglodetorreon.com.mx",
-          "date": "2026-12-19T14:21:35.000Z",
+          "title": "¡Prepárate! Frente frío 14 y segunda tormenta invernal llegarían con lluvias intensas y temperaturas bajo cero",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNbUZKR2F2NWt4NXJEeHhWVXBQaGlMc2tna2xVNlJlT2hzRVZRMHYxUjVYV3IxSlV4Qkx0U1NIaWJrZ25Hcm0zVHFNOWxvbFlFOXlZRnBlQmNQVlBfNzVoR1RpQkFFU0p2cTBkMVNtUlRFYWZjbUtvOExsMVRpSWR0LTQySUU5UGNYekhodDZmSDlMRmdHZVNhM1lfNURqdFlZWm5XNDFyUmtEdUkwZ0lxLVJWSWtxU1ljYzBzaVhoOWgxMzAxQUtFSjRnYjF5NU93ZjRz?oc=5",
+          "source": "unotv.com",
+          "date": "2026-12-19T15:44:26.000Z",
           "lang": "Latin American Spanish"
         },
         {
-          "title": "Samuel García obtiene amparo por bloqueo de cuentas: Mariana Rodríguez también recibe protección",
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPLVFRZDhkWXhXNThoVXQ5TEppRXp5R3ozX0lXb2N4OHFMRUh2LWpWbXlxQm5CaVhSaFJqVDBoRVlya1BNN0tGXzJWeFUtbEw1a0N2RnZXTlg1Zkdmbk12YXhZZVBUb25mQm0tdnFINTZ5Ni1YOU5tZlhRVGladmQxUm5yME5rb25paTZJVVdyMlRMV1VyWjV5THkxMkVRVzVWaERlcC1paV93MWJlUEhWM1UxVlgyM0RsMVl3ckFvMVFRSVc0MW9LUkFjWnE3Mk5CelVPTVVWMzN2RFFQV2tFNw?oc=5",
-          "source": "elfinanciero.com.mx",
-          "date": "2026-12-18T21:08:24.000Z",
+          "title": "Presidente de Cuba promete 'el infierno en la tierra' ante eventual agresión tras amenazas de Trump",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOeEZlQU5aclFQYXlQeDlNWGIwcnlUMnczYVRYZmcwYktUUC1tNmx2U1pRakdkbnp3X1daVUF6VDZQWTVvZ05YcjJHeERZbVBoNTI5N1NveXJ3TzlDM1dUVVctYVNkTVBvbHBPNHg3aGlpRW10dWgxZTV5MXJxQTg1RlJrNW1DV2s1YjBTbmtIQXE1dFNFeEdseGJJMVluakdMMEwyUkJya2JuVzdRREpNMHl1VTd1U05EaHBZN0dqYlFlT3o1X0l3ZWlKMUxsWmk4UFdvazNR?oc=5",
+          "source": "aristeguinoticias.com",
+          "date": "2026-12-19T20:41:00.000Z",
+          "lang": "Latin American Spanish"
+        },
+        {
+          "title": "Reportan varios fallecidos y cerca de 25 lesionados al volcar un autobús de Ejecutivos Nayar en la carretera Hermosillo-Guaymas",
+          "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOeVdoelNTSzUtVU40WW4zMEwtc0ItUHNTMjlJSTFtYWtnRk5yT0xqRkRlV2hILWU3WjFxLVU1Z3FneUltRmdSVGhKaXJTb05ZTHpDcGliMUlXeEdXaHRPWWNNU2VKY0hHNnBFTjVtd1pyMzV0RThMRDhQLUQyNk5DeFFLREtscUM3dFdXdXR3SS1EejZZcF9SMG5faGNLNkxDb3hIMDBjejRiMnh3YzZCNURNdGtjVUxfdm9YNGkxRjAwNVhQVTI3NmhqXzc0SnJsUDNJQ2Z2RVJJNmVITGNBQjJGRjBnVndGdUZsMzdvNXFkZVo2WjJJbXRmMGpiNFdvQ3o5ZlJjaHczSnZhbkw00gGqAkFVX3lxTE51QWNYaXhMSWdjYVY0Rm95NzYtUjk5TUVuemNyRzZ4YXYzdGY4WUNyMEJyZmV5MGpzUHpZc2paT2dKMjR3YmpiTEpJSHVob0lWZWttTVoyWnJMc2h0bjZ1MzhCaVVXNjU0RS1KcVZQMjNzV2JsTDBXbFhIYi1hQXp4X09qX01rRGZyZFc4VjJteFdwR2VLd2tJRWExdm1HUWFDTXBIR2d2a0lmTG9MaFJUeFFzLVB6Szl0RDZNVzJVbVZTbHZ5OU9RTVl2aVYtWllaamduSGc3eE1mWi1GMTR5VHB2VjYtcnVMOG5jMmVsR0U3WjY5MktVYmlUSEFLRDFZUU55VDJPazdzX2hiVFdaUHUyWHFEcF9sNkthSGFQMjNZaXRGcDdYRHc?oc=5",
+          "source": "elimparcial.com",
+          "date": "2026-12-19T21:22:18.000Z",
           "lang": "Latin American Spanish"
         },
         {
@@ -481,10 +481,10 @@
           "lang": "Latin American Spanish"
         },
         {
-          "title": "Restituye Sheinbaum 7 mil 39 hectáreas al pueblo yaqui; posee 18 mil más que las que reconoció Lázaro Cárdenas",
-          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQYzU2TWNLT2haR3hMelliS3RRVUVNbGNqXy1SVUFlWEV5TEEwZS04djJVSllicVJOQzNMX3htR010Z0l0bkJlUXlBa2FXU1BUck1qZEZnd0dLMXBGSmJFTS11MjdCZmVBRG9CcjJIbVNYYzRXSUtIUEIyUzFmTGh3dkE5UUI0M09tUTdKWWFxNnhhNWNOczdJU3FkRE5oZkh3dGk2elpET1RPZ1g1cmhYQVF2XzlQc25xUzRMeXlqbkpPNnZrM042NXg4R2duVzBTS2hlNndVbWhJNmNPMElZaTUyNHFQUWJ0Tjc4SUVyWDZIakxO?oc=5",
-          "source": "jornada.com.mx",
-          "date": "2026-12-20T00:21:00.000Z",
+          "title": "Aguinaldo 2026: ¿qué hacer si sigues sin cobrar el sábado 19 de diciembre?",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNaU80d3p5NUU4eVAxQV9KT0Qya3piRHo2eEhqR3hYZEg2WXE1YWZPdTlfbXI1cHAyWURRelZwbEVQOU93RGdSQ3NMY3ZUZGZEZHduUEx2U2JfemFlVHpLc2N2bzFTcEFraWdvcTNuY08yOFNqU0s1Z090cjFfZF9VSWd4ZkFaSjlwcGFYb0xtcExBOUhENW5wRWE4SjJ0WTNWYTdNbEFB?oc=5",
+          "source": "unotv.com",
+          "date": "2026-12-19T19:05:00.000Z",
           "lang": "Latin American Spanish"
         }
       ]
