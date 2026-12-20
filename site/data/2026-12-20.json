@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "updated": "2026-12-20T01:38:13.061Z",
+  "updated": "2026-12-20T04:53:44.518Z",
   "qid": "Q96",
   "name": "Mexico",
   "status": "UN member state",
@@ -52,21 +52,6 @@
   "weather": {
     "source": "MET Norway",
     "hours": [
-      [
-        "2026-12-20T01",
-        19,
-        "fair_night"
-      ],
-      [
-        "2026-12-20T02",
-        19,
-        "fair_night"
-      ],
-      [
-        "2026-12-20T03",
-        17,
-        "clearsky_night"
-      ],
       [
         "2026-12-20T04",
         16,
@@ -291,6 +276,21 @@
         "2026-12-22T00",
         20,
         "clearsky_night"
+      ],
+      [
+        "2026-12-22T01",
+        19,
+        "fair_night"
+      ],
+      [
+        "2026-12-22T02",
+        18,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-22T03",
+        16,
+        "clearsky_night"
       ]
     ]
   },
@@ -307,21 +307,149 @@
   },
   "news": {
     "local": {
-      "label": "No recent headlines found",
-      "items": []
+      "label": "Last 7 days",
+      "items": [
+        {
+          "title": "Alcaldesas mexiquenses",
+          "url": "https://www.excelsior.com.mx/opinion/yuriria-sierra/alcaldesas-mexiquenses",
+          "source": "excelsior.com.mx",
+          "date": "20261219T083000Z",
+          "lang": "Spanish"
+        },
+        {
+          "title": "Luis Durango Jr . define triunfo de Naranjeros en Zapopan",
+          "url": "https://www.expreso.com.mx/accion/deportes-locales/luis-durango-jr-define-triunfo-de-naranjeros-en-zapopan/270636",
+          "source": "expreso.com.mx",
+          "date": "20261219T083000Z",
+          "lang": "Spanish"
+        },
+        {
+          "title": "Blanca Navidad",
+          "url": "https://www.excelsior.com.mx/opinion/hector-linares/blanca-navidad",
+          "source": "excelsior.com.mx",
+          "date": "20261219T083000Z",
+          "lang": "Spanish"
+        },
+        {
+          "title": "Aseguran casi 36 millones de cigarros en la Aduana de Lázaro Cárdenas . • Nsíntesis",
+          "url": "https://nsintesis.com/aseguran-casi-36-millones-de-cigarros-en-la-aduana-de-lazaro-cardenas/",
+          "source": "nsintesis.com",
+          "date": "20261219T010000Z",
+          "lang": "Spanish"
+        },
+        {
+          "title": "Encuentran a bebito de 2 años caminando en peligroso crucero en Laredo",
+          "url": "https://elmanana.com.mx/laredo-texas/2026/12/18/encuentran-a-bebito-de-2-anos-caminando-en-peligroso-crucero-en-laredo-186389.html",
+          "source": "elmanana.com.mx",
+          "date": "20261219T010000Z",
+          "lang": "Spanish"
+        },
+        {
+          "title": "Primer desafuero sería del alcalde de Vetagrande, inhabilitado 10 años",
+          "url": "https://expresszacatecas.com/politica/gobierno/primer-desafuero-seria-del-alcalde-de-vetagrande-inhabilitado-10-anos",
+          "source": "expresszacatecas.com",
+          "date": "20261219T010000Z",
+          "lang": "Spanish"
+        },
+        {
+          "title": "La constancia no borra la sanción  • Nsíntesis",
+          "url": "https://nsintesis.com/la-constancia-no-borra-la-sancion/",
+          "source": "nsintesis.com",
+          "date": "20261219T010000Z",
+          "lang": "Spanish"
+        },
+        {
+          "title": "Balacera en Polanco: hombre recibe disparo durante intento de asalto",
+          "url": "https://elmanana.com.mx/nacional/2026/12/18/balacera-en-polanco-hombre-recibe-disparo-durante-intento-de-asalto-186386.html",
+          "source": "elmanana.com.mx",
+          "date": "20261219T010000Z",
+          "lang": "Spanish"
+        }
+      ]
     },
     "international": {
-      "label": "No recent headlines found",
-      "items": []
+      "label": "Last 7 days",
+      "items": [
+        {
+          "title": "US military strike on a boat in the Caribbean kills 3 people",
+          "url": "https://www.mynbc5.com/article/us-military-strike-on-a-boat-accused-of-smuggling-drugs-in-the-caribbean-kills-3-people/74748420",
+          "source": "mynbc5.com",
+          "date": "20261219T083000Z",
+          "lang": "English"
+        },
+        {
+          "title": "US widens vetting for citizenship; seeks phone records of relatives",
+          "url": "https://www.orissapost.com/us-widens-vetting-for-citizenship-seeks-phone-records-of-relatives/",
+          "source": "orissapost.com",
+          "date": "20261219T083000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Roberto Martinez in negotiations to take over as US men national team coach, AP source says – Troy Record",
+          "url": "https://www.troyrecord.com/2026/12/18/roberto-martinez-in-negotiations-to-take-over-as-us-mens-national-team-coach-ap-source-says/",
+          "source": "troyrecord.com",
+          "date": "20261219T010000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Fishermen say sharks are stealing their catch . Is killing sharks the answer? - WSVN 7News | Miami News, Weather, Sports",
+          "url": "https://wsvn.com/news/local/florida/noaa-proposes-higher-shark-limits/",
+          "source": "wsvn.com",
+          "date": "20261219T010000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Customer data in 2 state health exchanges was  exposed  after cyberattack hit tech vendor",
+          "url": "https://mymotherlode.com/news/national/11401123/customer-data-in-2-state-health-exchanges-was-exposed-after-cyberattack-hit-tech-vendor.html",
+          "source": "mymotherlode.com",
+          "date": "20261219T010000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Bowers Museum co - chairs unveil  Spanish Cirque  plans for Jan . 23 gala",
+          "url": "https://www.latimes.com/socal/daily-pilot/opinion/story/2026-12-18/bowers-museum-co-chairs-unveil-spanish-cirque-plans-for-jan-23-gala",
+          "source": "latimes.com",
+          "date": "20261219T010000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Trump administration maintains oil, gas leasing ban near New Mexico Chaco Canyon | 100 . 7 MIX - FM | Today Hit Music",
+          "url": "https://mymixfm.com/2026/12/18/trump-administration-maintains-oil-gas-leasing-ban-near-new-mexicos-chaco-canyon/",
+          "source": "mymixfm.com",
+          "date": "20261219T010000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Carnota Shares Details of His ICE Appointment in Miramar and Offers Tips for Fellow Cubans",
+          "url": "https://www.cubaheadlines.com/articles/348580",
+          "source": "cubaheadlines.com",
+          "date": "20261219T010000Z",
+          "lang": "English"
+        }
+      ]
     },
     "google": {
       "label": "Top stories, MX:es-419 edition",
       "items": [
         {
-          "title": "Díaz-Canel alerta por las \"más serias amenazas\" contra Cuba en casi 70 años",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTUQ3d0VIRk9sYVJjVERnRGJ2MGNKdmJ4dU9CM29NdGo1UmJXd2RBWmtncE9xTWctNWdjMWZXazhCaGZLWFNCeExqX0RRRUEwTFowUTlDV3VVV0dtNXJnLVc5aUhOQnloZWFuU1N1dll5QXV1Zno1dlRZTi1rNkpQUmt0aTBZYkJ1T1Rvb1owS3RHQTZmUlpIVW1YT3JhV0lvd01OLUhBVEY1QUFxVklxT21KOHRGZXpKazlPSVdTN3hQUQ?oc=5",
+          "title": "Díaz-Canel responde a la presión de EE.UU.: \"Nos tomamos en serio las amenazas en curso\"",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQS0ZSUjlGdmVESTdWRjhfcUU1VTBkNjRoRTFnRml2cExvSEdsQUFkS3FtREhWN0NBaEFTaTZXMlNBYWVYZTR2dzJ6blNRYXdwLXFaeTdGMl9ZY0NXUGxoVUVtNDhyQkVnSXUwdjJKTzIxeVZ2Vk5JZEl4MTlpQzEzbjJzaWRCLW4wbnByMjR3QUI3ZWtCV3psa1JjX19zUQ?oc=5",
+          "source": "cnnespanol.cnn.com",
+          "date": "2026-12-20T03:33:00.000Z",
+          "lang": "Latin American Spanish"
+        },
+        {
+          "title": "Reportan varios fallecidos y cerca de 25 lesionados al volcar un autobús de Ejecutivos Nayar en la carretera Hermosillo-Guaymas",
+          "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOeVdoelNTSzUtVU40WW4zMEwtc0ItUHNTMjlJSTFtYWtnRk5yT0xqRkRlV2hILWU3WjFxLVU1Z3FneUltRmdSVGhKaXJTb05ZTHpDcGliMUlXeEdXaHRPWWNNU2VKY0hHNnBFTjVtd1pyMzV0RThMRDhQLUQyNk5DeFFLREtscUM3dFdXdXR3SS1EejZZcF9SMG5faGNLNkxDb3hIMDBjejRiMnh3YzZCNURNdGtjVUxfdm9YNGkxRjAwNVhQVTI3NmhqXzc0SnJsUDNJQ2Z2RVJJNmVITGNBQjJGRjBnVndGdUZsMzdvNXFkZVo2WjJJbXRmMGpiNFdvQ3o5ZlJjaHczSnZhbkw00gGqAkFVX3lxTE51QWNYaXhMSWdjYVY0Rm95NzYtUjk5TUVuemNyRzZ4YXYzdGY4WUNyMEJyZmV5MGpzUHpZc2paT2dKMjR3YmpiTEpJSHVob0lWZWttTVoyWnJMc2h0bjZ1MzhCaVVXNjU0RS1KcVZQMjNzV2JsTDBXbFhIYi1hQXp4X09qX01rRGZyZFc4VjJteFdwR2VLd2tJRWExdm1HUWFDTXBIR2d2a0lmTG9MaFJUeFFzLVB6Szl0RDZNVzJVbVZTbHZ5OU9RTVl2aVYtWllaamduSGc3eE1mWi1GMTR5VHB2VjYtcnVMOG5jMmVsR0U3WjY5MktVYmlUSEFLRDFZUU55VDJPazdzX2hiVFdaUHUyWHFEcF9sNkthSGFQMjNZaXRGcDdYRHc?oc=5",
+          "source": "elimparcial.com",
+          "date": "2026-12-19T21:22:18.000Z",
+          "lang": "Latin American Spanish"
+        },
+        {
+          "title": "Van PRI y PAN juntos en 163 distritos federales en 2027; presentan alianza \"México Merece Más\"",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQbDZfMmZuQXJidDlhOU5NckFfUVhnYUJ2S3JFMlJtbU5keWdOS3FWVHdORF9lWEtwOC1Gai1Ea1JPNkw0Z0JxRGxiNG5RRWZUdlE5TkpfZ0l4dWRGUE5xMlpHem4wYlNXWlF2VWpwdFFPVHkzMDhzdWxDOXkxbHNvQ3ZHTkhjcU55R2xacFZ5cjBmR3dHeThrNGJMXzE1NXBhMXJscmNwOVZDN2pVeDdabFlBWmNDM3BGY0tDcEFjTVNFYzI2S1ZBWG9GeVltWXMwSlJ4Zko1WHE5SW0zdnhnYVFCNFQ?oc=5",
           "source": "jornada.com.mx",
-          "date": "2026-12-19T18:34:00.000Z",
+          "date": "2026-12-19T23:01:00.000Z",
           "lang": "Latin American Spanish"
         },
         {
@@ -332,10 +460,10 @@
           "lang": "Latin American Spanish"
         },
         {
-          "title": "Detienen al actor Ari Telch en Cuernavaca, Morelos",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQT3VvWnlTel9KY2lkeUktTThCX3N1Nm0yV1plOGhPQmJYYUMyYjFwS2pOTkpCTmM4VVY1VHdjYmZUaENKdlJJdmd1bTJIaHV6M01OWWJJSENLNVVuUjVXYTN4cmk3T0RZMUV5QUxZb3B2ZFVOZWI4SEc0Zzg4VUwwYkZRSDloTzloeUdHNThCYVdkSnNH?oc=5",
-          "source": "lopezdoriga.com",
-          "date": "2026-12-19T21:33:51.000Z",
+          "title": "Segunda tormenta invernal: prevén nieve y frío extremo en Durango",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPWVo4em1lTmtEZmxaT1pSazREWUVtYVpuMTBFdnZ2WlYyem5lSzYxMEt4QVZNVXF4S25qUWduQmdUQkZCNUxRdjBkUEJoMk5oYzFCSUN5QWtKZkRhN180cEdtOWdqelJBVVg3YzZuREJWbHpXdS12cGh4ZXVXMFFHM3p2bDF6UGRSdnpPMEs2QUFsMkNFSExxaWp6Y0RDblVmNDhxZEhqb25TRVJtZ09VbWZ6TEk0RDdBZWc?oc=5",
+          "source": "elsiglodetorreon.com.mx",
+          "date": "2026-12-19T14:21:35.000Z",
           "lang": "Latin American Spanish"
         },
         {
@@ -346,31 +474,17 @@
           "lang": "Latin American Spanish"
         },
         {
-          "title": "Zar Antidrogas a cárteles: “van a llorar; sin piedad”🎦",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUGpIQ182dUZlYzdmNm9tU0VVSFpHSHpCOEVLMFF3YUdlSVJpNFpUa1k5NzZUd1VTMkdvTHU3ZFZGQ0RSYjVYVUxxaHlzZGJlUFpNWmgxMldlVG4zTUlfazF2Yjh3a3BYOVJ3OV9kZ3VNTGlTOGxUTXNqRVREQkdCejEtdHlWUVZEamQ5dUFjNC1BVG5mZWU3ai1YR3p4V3JK?oc=5",
-          "source": "tiempo.com.mx",
-          "date": "2026-12-19T15:23:00.000Z",
-          "lang": "Latin American Spanish"
-        },
-        {
-          "title": "ÙLTIMOS CARTONES",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE80T1ZlcDA5eVhFdlRaN0JDV0NkMVNTMGd2OWNyYldXcDJWMFJDZGlNdVJjYmJnakxSOXZyazhFOHFwc243VXhfVzZrZkx1cEdsQktFSThRcmR2RUNmbUNGMXJTTVlMOU1fbUxaUFRBMS0tV1FPR29mVUl4bkc?oc=5",
-          "source": "oem.com.mx",
-          "date": "2026-12-19T11:13:22.000Z",
-          "lang": "Latin American Spanish"
-        },
-        {
-          "title": "Segunda tormenta invernal: prevén nieve y frío extremo en Durango",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPWVo4em1lTmtEZmxaT1pSazREWUVtYVpuMTBFdnZ2WlYyem5lSzYxMEt4QVZNVXF4S25qUWduQmdUQkZCNUxRdjBkUEJoMk5oYzFCSUN5QWtKZkRhN180cEdtOWdqelJBVVg3YzZuREJWbHpXdS12cGh4ZXVXMFFHM3p2bDF6UGRSdnpPMEs2QUFsMkNFSExxaWp6Y0RDblVmNDhxZEhqb25TRVJtZ09VbWZ6TEk0RDdBZWc?oc=5",
-          "source": "elsiglodetorreon.com.mx",
-          "date": "2026-12-19T14:21:35.000Z",
-          "lang": "Latin American Spanish"
-        },
-        {
           "title": "Marcha zapatista, concentraciones y eventos artísticos en la CdMx hoy 19 de diciembre",
           "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcEtubXBPRnBfNjZwakxGdUlsd1BlNEg5RW8tbTBlTVAzZ0pfdTRyUU51aW4yT3pqUnA3ZVozVm5BMHlPd0ZHOE81NEdBd2hCYjFNMlYxY1JaZDV3Vks1YWlrT3VtczhsejlJZWNsR0Y0YXRfU2pQQWZMM3FZY3QtODE4QkNaUTRQTDhtTXAzaGV4Zm1iSFFUTHMxa0Jibi1lcE9SVmZXR1lhd041dWVaMWJNUGlKSlozbXBF?oc=5",
           "source": "sinembargo.mx",
           "date": "2026-12-19T12:37:17.000Z",
+          "lang": "Latin American Spanish"
+        },
+        {
+          "title": "Restituye Sheinbaum 7 mil 39 hectáreas al pueblo yaqui; posee 18 mil más que las que reconoció Lázaro Cárdenas",
+          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQYzU2TWNLT2haR3hMelliS3RRVUVNbGNqXy1SVUFlWEV5TEEwZS04djJVSllicVJOQzNMX3htR010Z0l0bkJlUXlBa2FXU1BUck1qZEZnd0dLMXBGSmJFTS11MjdCZmVBRG9CcjJIbVNYYzRXSUtIUEIyUzFmTGh3dkE5UUI0M09tUTdKWWFxNnhhNWNOczdJU3FkRE5oZkh3dGk2elpET1RPZ1g1cmhYQVF2XzlQc25xUzRMeXlqbkpPNnZrM042NXg4R2duVzBTS2hlNndVbWhJNmNPMElZaTUyNHFQUWJ0Tjc4SUVyWDZIakxO?oc=5",
+          "source": "jornada.com.mx",
+          "date": "2026-12-20T00:21:00.000Z",
           "lang": "Latin American Spanish"
         }
       ]
