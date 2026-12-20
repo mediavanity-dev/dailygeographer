@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "updated": "2026-12-20T17:22:52.425Z",
+  "updated": "2026-12-20T21:36:35.176Z",
   "qid": "Q96",
   "name": "Mexico",
   "status": "UN member state",
@@ -53,39 +53,19 @@
     "source": "MET Norway",
     "hours": [
       [
-        "2026-12-20T17",
-        18,
-        "partlycloudy_day"
-      ],
-      [
-        "2026-12-20T18",
-        20,
-        "clearsky_day"
-      ],
-      [
-        "2026-12-20T19",
-        22,
-        "fair_day"
-      ],
-      [
-        "2026-12-20T20",
-        23,
-        "fair_day"
-      ],
-      [
         "2026-12-20T21",
         23,
-        "partlycloudy_day"
+        "fair_day"
       ],
       [
         "2026-12-20T22",
         22,
-        "partlycloudy_day"
+        "fair_day"
       ],
       [
         "2026-12-20T23",
         22,
-        "partlycloudy_day"
+        "fair_day"
       ],
       [
         "2026-12-21T00",
@@ -105,32 +85,32 @@
       [
         "2026-12-21T03",
         18,
-        "fair_night"
+        "partlycloudy_night"
       ],
       [
         "2026-12-21T04",
-        17,
-        "fair_night"
+        18,
+        "partlycloudy_night"
       ],
       [
         "2026-12-21T05",
-        16,
+        17,
         "partlycloudy_night"
       ],
       [
         "2026-12-21T06",
-        15,
+        16,
         "partlycloudy_night"
       ],
       [
         "2026-12-21T07",
-        15,
-        "partlycloudy_night"
+        16,
+        "fair_night"
       ],
       [
         "2026-12-21T08",
         14,
-        "partlycloudy_night"
+        "fair_night"
       ],
       [
         "2026-12-21T09",
@@ -139,98 +119,98 @@
       ],
       [
         "2026-12-21T10",
-        13,
-        "clearsky_night"
+        12,
+        "fair_night"
       ],
       [
         "2026-12-21T11",
-        12,
-        "clearsky_night"
+        11,
+        "partlycloudy_night"
       ],
       [
         "2026-12-21T12",
-        12,
-        "clearsky_night"
+        11,
+        "fair_night"
       ],
       [
         "2026-12-21T13",
-        11,
+        10,
         "fair_day"
       ],
       [
         "2026-12-21T14",
-        12,
+        11,
         "clearsky_day"
       ],
       [
         "2026-12-21T15",
-        15,
-        "clearsky_day"
+        14,
+        "partlycloudy_day"
       ],
       [
         "2026-12-21T16",
         17,
-        "fair_day"
-      ],
-      [
-        "2026-12-21T17",
-        18,
         "partlycloudy_day"
       ],
       [
+        "2026-12-21T17",
+        19,
+        "clearsky_day"
+      ],
+      [
         "2026-12-21T18",
-        20,
-        "cloudy"
+        21,
+        "partlycloudy_day"
       ],
       [
         "2026-12-21T19",
-        20,
-        "cloudy"
+        22,
+        "partlycloudy_day"
       ],
       [
         "2026-12-21T20",
-        21,
-        "fair_day"
+        22,
+        "partlycloudy_day"
       ],
       [
         "2026-12-21T21",
         22,
-        "partlycloudy_day"
+        "cloudy"
       ],
       [
         "2026-12-21T22",
-        22,
-        "partlycloudy_day"
-      ],
-      [
-        "2026-12-21T23",
         21,
         "partlycloudy_day"
       ],
       [
+        "2026-12-21T23",
+        20,
+        "fair_day"
+      ],
+      [
         "2026-12-22T00",
         19,
-        "fair_night"
+        "partlycloudy_night"
       ],
       [
         "2026-12-22T01",
         18,
-        "fair_night"
+        "partlycloudy_night"
       ],
       [
         "2026-12-22T02",
         18,
-        "fair_night"
+        "cloudy"
       ],
       [
         "2026-12-22T03",
-        16,
+        17,
         "partlycloudy_night"
       ],
       [
         "2026-12-22T04",
-        15,
-        "partlycloudy_night"
+        16,
+        "fair_night"
       ],
       [
         "2026-12-22T05",
@@ -240,11 +220,11 @@
       [
         "2026-12-22T06",
         14,
-        "fair_night"
+        "cloudy"
       ],
       [
         "2026-12-22T07",
-        13,
+        14,
         "partlycloudy_night"
       ],
       [
@@ -254,33 +234,33 @@
       ],
       [
         "2026-12-22T09",
-        12,
-        "partlycloudy_night"
+        13,
+        "fair_night"
       ],
       [
         "2026-12-22T10",
         12,
-        "clearsky_night"
+        "fair_night"
       ],
       [
         "2026-12-22T11",
-        12,
+        11,
         "fair_night"
       ],
       [
         "2026-12-22T12",
         11,
-        "fair_night"
+        "partlycloudy_night"
       ],
       [
         "2026-12-22T13",
         11,
-        "clearsky_day"
+        "cloudy"
       ],
       [
         "2026-12-22T14",
-        12,
-        "clearsky_day"
+        11,
+        "fair_day"
       ],
       [
         "2026-12-22T15",
@@ -290,6 +270,26 @@
       [
         "2026-12-22T16",
         18,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-22T17",
+        20,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-22T18",
+        22,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-22T19",
+        24,
+        "fair_day"
+      ],
+      [
+        "2026-12-22T20",
+        25,
         "clearsky_day"
       ]
     ]
@@ -368,62 +368,62 @@
       ]
     },
     "international": {
-      "label": "Last 7 days",
+      "label": "Last 24 hours",
       "items": [
         {
-          "title": "Non - U . S . exports soar as Canada works to diversify its global trade tries",
-          "url": "https://www.niagarafallsreview.ca/business/non-u-s-exports-soar-as-canada-works-to-diversify-its-global-trade-tries/article_002124d2-596e-5da4-86b3-cd93591f980e.html",
-          "source": "niagarafallsreview.ca",
-          "date": "20261220T121500Z",
+          "title": "The Solution To Dutton Ranch Big Problem Is Staring Beth & Rip In The Face",
+          "url": "https://screenrant.com/dutton-ranch-problem-oreana-solution/",
+          "source": "screenrant.com",
+          "date": "20261220T174500Z",
           "lang": "English"
         },
         {
-          "title": "Canada - Brazil - Mexico partnership puts very different players on 1 team",
-          "url": "https://www.cbc.ca/news/politics/carney-sheinbaum-lula-carney-analysis-9.7466437",
-          "source": "cbc.ca",
-          "date": "20261220T121500Z",
+          "title": "A new Android phone is a gift for your parents and scammers ( until you turn on 4 scam settings )",
+          "url": "https://www.androidpolice.com/scam-proof-new-android-phone/",
+          "source": "androidpolice.com",
+          "date": "20261220T174500Z",
           "lang": "English"
         },
         {
-          "title": "For the second time in a decade, a venomous sea snake was found on a San Diego - area beach",
-          "url": "https://www.theoaklandpress.com/2026/12/20/for-the-second-time-in-a-decade-a-venomous-sea-snake-was-found-on-a-san-diego-area-beach/",
-          "source": "theoaklandpress.com",
-          "date": "20261220T121500Z",
+          "title": "White or yellow chicken: what skin color reveals about meat quality and which is better",
+          "url": "https://www.cronista.com/en/health-science/white-or-yellow-chicken-what-skin-color-reveals-about-meat-quality-and-which-is-better/",
+          "source": "cronista.com",
+          "date": "20261220T174500Z",
           "lang": "English"
         },
         {
-          "title": "US military strike on a boat in the Caribbean kills 3 people",
-          "url": "https://www.mynbc5.com/article/us-military-strike-on-a-boat-accused-of-smuggling-drugs-in-the-caribbean-kills-3-people/74748420",
-          "source": "mynbc5.com",
-          "date": "20261219T083000Z",
+          "title": "As prices soar, some Maine communities see spikes in General Assistance requests",
+          "url": "https://www.bangordailynews.com/2026/12/20/state/some-maine-communities-spikes-general-assistance-requests/",
+          "source": "bangordailynews.com",
+          "date": "20261220T174500Z",
           "lang": "English"
         },
         {
-          "title": "US widens vetting for citizenship; seeks phone records of relatives",
-          "url": "https://www.orissapost.com/us-widens-vetting-for-citizenship-seeks-phone-records-of-relatives/",
-          "source": "orissapost.com",
-          "date": "20261219T083000Z",
+          "title": "Canada sees non - US exports rise as it diversifies global trade",
+          "url": "https://www.thenews.com.pk/latest/1428449-canada-sees-non-us-exports-rise-as-it-diversifies-global-trade",
+          "source": "thenews.com.pk",
+          "date": "20261220T174500Z",
           "lang": "English"
         },
         {
-          "title": "Roberto Martinez in negotiations to take over as US men national team coach, AP source says – Troy Record",
-          "url": "https://www.troyrecord.com/2026/12/18/roberto-martinez-in-negotiations-to-take-over-as-us-mens-national-team-coach-ap-source-says/",
-          "source": "troyrecord.com",
-          "date": "20261219T010000Z",
+          "title": "Starship Set for Sunday Launch: Best Viewing Times and Locations in Cuba",
+          "url": "https://www.cubaheadlines.com/articles/348739",
+          "source": "cubaheadlines.com",
+          "date": "20261220T174500Z",
           "lang": "English"
         },
         {
-          "title": "Fishermen say sharks are stealing their catch . Is killing sharks the answer? - WSVN 7News | Miami News, Weather, Sports",
-          "url": "https://wsvn.com/news/local/florida/noaa-proposes-higher-shark-limits/",
-          "source": "wsvn.com",
-          "date": "20261219T010000Z",
+          "title": "Avengers: Doomsday  Leads Biggest Box Office Weekend Ever With $975 Million Global Opening",
+          "url": "https://www.thewrap.com/culture-lifestyle/culture/avengers-doomsday-975-million-global-opening/",
+          "source": "thewrap.com",
+          "date": "20261220T174500Z",
           "lang": "English"
         },
         {
-          "title": "Customer data in 2 state health exchanges was  exposed  after cyberattack hit tech vendor",
-          "url": "https://mymotherlode.com/news/national/11401123/customer-data-in-2-state-health-exchanges-was-exposed-after-cyberattack-hit-tech-vendor.html",
-          "source": "mymotherlode.com",
-          "date": "20261219T010000Z",
+          "title": "Pop culture rediscovering Christianity | Vince Bzdek",
+          "url": "https://gazette.com/2026/12/20/pop-culture-rediscovering-christianity/",
+          "source": "gazette.com",
+          "date": "20261220T174500Z",
           "lang": "English"
         }
       ]
@@ -432,59 +432,59 @@
       "label": "Top stories, MX:es-419 edition",
       "items": [
         {
-          "title": "El EZLN marcha y hace suyo el reclamo por los desaparecidos",
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPdkx5Uy1RNnAzdWphZGZNLVBybHo3RTROb3hGVGsxRDdURm9KczFPS2VxNGFXLVdUM09HczZybWg2RVZJTnhoUUpfcmdOb3A5b2EwYkYzYmE0VDZFTTdidUlxX3VGR2QtdGRaTHZMdWhmYmNhUzFzN1E0eXZ4a2lnX0gzLTE1cHI3cGtpVmxMSWJkc2pHSHhkWk1nYTRjbWR3R0dqUGdLY3hMS0VETG1Ua1R4dWFmTVZKeG5iZXc3YXNBUm02Y2tYS0MwYkljZUNpUU1pUk5ETXZwaHNtbzdKNg?oc=5",
-          "source": "jornada.com.mx",
-          "date": "2026-12-20T01:32:00.000Z",
-          "lang": "Latin American Spanish"
-        },
-        {
-          "title": "Asesinan en Ensenada a empresario",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE51enZNQnpIdjY2WmN5a085ZHpQQmRBazMxZ3laWXhqUnNVQjF1YTgtNGx1TnMxaElCenFCSlpiQzFKN18yZkYtSTRic0tvZ1BCZjR1NXlJNEVlWTQ1cXZpbjBDcTBPeFZ3SlFvd3kzcHpFSVdQQkE?oc=5",
-          "source": "reforma.com",
-          "date": "2026-12-20T06:59:06.000Z",
-          "lang": "Latin American Spanish"
-        },
-        {
-          "title": "Tras contingencias, alertan por males respiratorios en Valle de México; los agravan frío y contaminación, dicen expertos",
-          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNLWZnTkJ1MjAxVW5jUG9RQWFEQUx2Vkh3aU14T2x4QWUyNy1IMjVvQjFzYmtZbDJKalZNdllRYkJuSl9DTUVvNUlwX1NnNVF6OEFvYm80amlNS0p1N3lqVEdBeW03YzVHcTBXOWtZUnNKQUVPc2Q0S2E1b2htU0U2aV9Ia3JYOGJjNlByS3FrM3Zja1phRHZodkdaSzV2eDcxWE52UDVMT0FGRzYyRHQ3dGdBY2gzOFhnV2lod1JRY1B4YTBvckFpYXBLcUpJNnVHSXRRMEdDeE1La2w2NnBXaWY3aHFpVzBuWWZzdnR4TEQ?oc=5",
-          "source": "eluniversal.com.mx",
-          "date": "2026-12-20T08:27:38.000Z",
-          "lang": "Latin American Spanish"
-        },
-        {
-          "title": "PRI y PAN van juntos en diputaciones federales: Forman alianza ‘México merece más’ para elecciones 2027",
-          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNelBHQXR5YWR2dk15aU9zVEpjeXhUaVppNnhrRzltbHhuYTRzdEI4U2Q2ZXVtcW9wN2VvbWRxc3pYQ3k5dC1sZ1FUd1lkeWFFdzgwMDhZSzNjRk9UeEd6LTdiWUVXX29HMkdUdm0yM2l1ZlQ2THNvVE5VNVROT1M5Mmwxa21fYXFJNFdEUC0wVGFxR3VFUzNrcGJjeUs5NlRva0ZUaGtab3ZjTHhwU0w3RjBIalpNdVItYlQzMy1fSDNhQTdnRzJETUNPZ1Bwak5MVEo1enZRS0dLR1BVMktBNjJ2NjlHdw?oc=5",
+          "title": "Dime cuánto ganas, qué debes, y te diré en qué estrato social está tu familia",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdnNVWjduWXFnLVhLYlBHVjhscmdMTENCbElIMUhkRnhMSF9rajdGbVNCdDR5R3RYVnlmaVZRT2JGU3ZIVDl4VUV6UjBZVEVvU3Izb1lTZ2FsUzhpTm15b1hRMVRoNGtja1czVnVpX2x1bUYwYzFxdmZwejNQWGlQc2dOd3lfdGRLUXhYRVFEdDJBQk1CanJnOUlCck5iWGFFQXJ0OU1iMXpJTlM2dXpFVU82NnN6VGhfT2hVTl9NVmhCNVhuemNz?oc=5",
           "source": "elfinanciero.com.mx",
-          "date": "2026-12-20T00:05:00.000Z",
+          "date": "2026-12-20T17:57:16.000Z",
+          "lang": "Latin American Spanish"
+        },
+        {
+          "title": "Esperanza por la tregua entre Rusia y Ucrania: ¡que las armas callen de verdad!",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZ3ZNcFhqaWoxdnhDc3hmTi03U29WM1ZkQnJrMERuSE5RMkpRM21YUHVtekJmS0JXNkVoTGZRa1N2QWphekdmMGNUV0VUZU40LThDT1pHUDdPdkpMYi04cHNaeFBhdjB1SG0xdzBJUnVoV2Z5QWtpTkRTZ24wSTFDUVRkTlM2WmxaRXRvdmJ1OWJ3d1RWd1I0X2gxLUNyMTdRNzVhdGlZcDVoV0E?oc=5",
+          "source": "vaticannews.va",
+          "date": "2026-12-20T12:26:40.000Z",
+          "lang": "Latin American Spanish"
+        },
+        {
+          "title": "'Prian' será coalición en 163 distritos para elecciones de 2027",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOOV92VVZ6NXZvaDBhSW5GN2NDbXZLTV9nUXlKR1lOYXZhZURHT24yUVBfQzR5TUNIaTlzTDRSamFRT3Z3TG4zR0hMVlhJd0tnbUM4YnpkZUNzcXJYWWFZZ1NOMktacHZlN3FyWVJvdllCajA1c08yN3BsVzlfcnZSSzR1czFncU5lX21yanlNdkY4NWVOdEdQY2lJd1FsNjE2dGZ3cXZVdGlqVjNhOTJVWS1haDZDcHc?oc=5",
+          "source": "jornada.com.mx",
+          "date": "2026-12-20T14:25:00.000Z",
+          "lang": "Latin American Spanish"
+        },
+        {
+          "title": "Un Juez libera al director de seguridad de Malinalco detenido por Operación Enjambre",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPM3pNbkE3ejBBSTNKYU1ZdjBCUE4xU2xvN3VFbm1yY2sybDUtN29UME14elZKM2FaOTVzeEFOM2JRV0RxWU1ENVczV0JmVF90cE1Yb1VNMk1HaldUbHRKaFZmU2JualIyTTJQVXI4d1JicmVfd3dwOUZDZ0NteWtwREpvMjQycjRKaENLUWoyb1l4OXJ4TWxxOVlobHJOYVNtbmV6U3F3MVRoVjExb1BBSmRabXJScDNOYVFr?oc=5",
+          "source": "sinembargo.mx",
+          "date": "2026-12-19T04:39:16.000Z",
+          "lang": "Latin American Spanish"
+        },
+        {
+          "title": "Calendario de pagos – bimestre noviembre - diciembre de la Beca Universal “Rita Cetina” de Educación Básica",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNaG9ZVG5MMW1UcmJJU0dTdUlNSTFxdVpyeEZHMEtjNlRmbzVuVmFvM3FzbUlacnZvNlpUbWdCdlk1ZUt2eEVkUFZrTDBfM2Z3aTY5RkVFRlZGalBfN2V3TTkwMzgtWHFjZFVBeHE2cHBLSkl0Z1o1NmFhMnNqWU95REI3cDh0Mk1VT1RUZC1xTHdXY19CVUcxVDBpRTVGdHROLXNKdDZpVVRCRnJUeEZZd1IwSlJsblYtd3J0ZndWY1FzSEN5d2ZQWFpycWotWjJ0WFZ4dGgzSElrLVNRM3hnSmN3?oc=5",
+          "source": "gob.mx",
+          "date": "2026-12-17T04:23:43.000Z",
           "lang": "Latin American Spanish"
         },
         {
           "title": "CJNG siembra minas en los campos de Michoacán; deja víctimas de guerra",
           "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNalcxbkZaTm5Rc1hhaVVzRTRUanhCY1B6dnVkd2t6cGoycmZFbG55eTNlV0hvaFVVWXljcmNSbTBfVEJWTmdFYkhBUHZqQTlwcXFDbk53QVVKY0RsemxSYmc3Z1F3dXhKdWVGUW02RmZjUExVa2dzRmpfS1l5anFOT1RnbmFlck41bWhHWTZ6R0VJVzJWc0ZYU2lQMTEyVWpHLVNCc3pUeVBhMGlGd2c?oc=5",
           "source": "eluniversal.com.mx",
-          "date": "2026-12-20T07:18:00.000Z",
+          "date": "2026-12-20T07:15:00.000Z",
           "lang": "Latin American Spanish"
         },
         {
-          "title": "El negocio del chantaje íntimo: Así operan las redes de sextorsión en México",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQUldteFh1bEVEQzFZOEVGVFJDUDZBNGJRbzd0cnl1bFN1aURhd295T1FkdGsybUl2VTJVdWhqSzJ4WXEzQlI1c3czcFgyRkVGWGJ4OUk2QmtjNjQ1cXlIXzMwckVfYWlEX1kxbkJyU3R6bWdiNy14TTZoR3psNkxRUmU3VW1PdGNsUTRZT3JRUHU0d2F0Q2FZdHp0c1BSRC1GOHhvejFURU9LV1p3enFabjJSRFVhM3dYOFU4YjBwejBPZW9ObkVj?oc=5",
-          "source": "elfinanciero.com.mx",
-          "date": "2026-12-20T14:30:00.000Z",
-          "lang": "Latin American Spanish"
-        },
-        {
-          "title": "Una semana después de desatar la tormenta, la ASF se va de vacaciones y pausa investigación sobre gobernadores",
-          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPMnNjZVJjVlZfTmhpUkJ4V1owTjlxeXVMeXY3OHY2X2k5WEJwZVd5YnNWeHI2aXZmOUdNWVVMNC1wUWxkNFozbngtNUFicFRFaEx5QnFFWFFtb0hKRlhDRFhEdXR0MHVqS2RwR21haUt0MWd0VkE2cWdNOFhDVF9tZXJOeXhaWkZvUVgxN0hBVEVPTFNVTWViNHJUbnA5bHk2UDJvaVdoVGNXQXdsVVNHX3VCdk9LaFVETVJCOEhuemlWdnBUak1pZFhKOGR0M0wtbFc4NTVLNXhkb2pGRUFkYUdZQ1hmeTJzb3ZNM0pqVjFZazRoMm4w?oc=5",
+          "title": "Alerta por río atmosférico en Sinaloa, Durango, Nayarit y Jalisco",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOWk0alFlY3hma251VkJzMUV5a3BiUDZUbFN4LWh6UXFjV3o1VEgzNzFwdGxWR25lU0dOLU5nY1c1NW5RZVVRRlphbll5SVpKZUp3RXhLcUlvOHh5QmhNT0J3MEx1QWdxOWE3b1lKVjY3Q19KZHN2dTU0aDVfbUwzWWtGYkFWdFdjUTBrbmdUbHZxNXNWMzE5eFJTdjFkYTJlVXp2ZHQ1b0V1NGJ3Z0pvV2NtTFgzZFBa?oc=5",
           "source": "jornada.com.mx",
-          "date": "2026-12-20T14:18:00.000Z",
+          "date": "2026-12-19T15:29:00.000Z",
           "lang": "Latin American Spanish"
         },
         {
-          "title": "Ya es oficial: Entran en vigor nuevas reglas de Banxico para transferencias por celular, ya no se necesitará la CLABE",
-          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPSUtHZk40Ylk5RVFGR2lENS1BYy1iV2ZMVjdwQkxZYnVFTmRjWGJHbVVEcXBMczdjSEdhTW1TSmN2QlY3TE5hLXdfRlk3OHlycHRDVUtPd285NGw5ZWM0LW16U3pTUWxPeWNFUHVvUjNVYVo1akRPYk5DRTBaU1BRNTJCOGIzYk40djRJX3BKTUZaUzhVQzRWOVBacVJxbDJRWVZjai1kUFZDbVBaaUhWUmZpdVFYRmVPbkdXNG1BMlhhd2pqZHhrcHdTNUJBcVlKY1I4aHMzRm5tRnpzbnprcWRzN3Y3WlVyMkNkSHQxQmVWc1kw?oc=5",
-          "source": "elimparcial.com",
-          "date": "2026-12-20T14:21:45.000Z",
+          "title": "Guadalajara anuncia becas de 10 mil pesos para jóvenes en 2027",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUlBhRHFKeXdzRFE3ajN1V3FvcmgwU3BpblE4VFpKNm5tcnJnYW5rNk4tUjNwRGJDRWJDM05UeDlqbDEwdlR0OUdqZ0lJZndKcncwMVExVEhEVzRaeHJ0UUVPS3VsWGQwbHF5eGRKaGVzdnB0eXBaUGNSXzJKSFVlTG5FZ2lLc05panliVF9hZHpFWUFGMHZtdW1nUElJSGowOFNKV0VremJsQ1RxTTZBa2RKOUZ2QQ?oc=5",
+          "source": "informador.mx",
+          "date": "2026-12-20T14:52:10.000Z",
           "lang": "Latin American Spanish"
         }
       ]
