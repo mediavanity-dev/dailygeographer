@@ -1,0 +1,379 @@
+{
+  "date": "2026-12-20",
+  "updated": "2026-12-20T01:38:13.061Z",
+  "qid": "Q96",
+  "name": "Mexico",
+  "status": "UN member state",
+  "officialName": "United Mexican States",
+  "code": "MX",
+  "flag": {
+    "svg": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag%20of%20Mexico.svg",
+    "alt": "Flag of Mexico"
+  },
+  "facts": {
+    "Capital": "Mexico City",
+    "Continent": "North America",
+    "Population": "132,274,416",
+    "Area": "1,960,647 km²",
+    "Languages": "Nahuatl, Spanish, Yucatec Maya",
+    "Currency": "peso",
+    "Time zones": "Central Time Zone",
+    "Calling code": "+52"
+  },
+  "map": "https://www.openstreetmap.org/?mlat=23.0&mlon=-102.0#map=5/23.0/-102.0",
+  "center": [
+    23,
+    -102
+  ],
+  "neighbours": [
+    {
+      "code": "BZ",
+      "name": "Belize"
+    },
+    {
+      "code": "GT",
+      "name": "Guatemala"
+    },
+    {
+      "code": "US",
+      "name": "United States"
+    }
+  ],
+  "capital": {
+    "name": "Mexico City",
+    "lat": 19.353773,
+    "lon": -99.13589,
+    "tz": "America/Mexico_City"
+  },
+  "hello": {
+    "text": "Hola",
+    "lang": "Spanish"
+  },
+  "weather": {
+    "source": "MET Norway",
+    "hours": [
+      [
+        "2026-12-20T01",
+        19,
+        "fair_night"
+      ],
+      [
+        "2026-12-20T02",
+        19,
+        "fair_night"
+      ],
+      [
+        "2026-12-20T03",
+        17,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-20T04",
+        16,
+        "fair_night"
+      ],
+      [
+        "2026-12-20T05",
+        15,
+        "fair_night"
+      ],
+      [
+        "2026-12-20T06",
+        15,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-20T07",
+        14,
+        "fair_night"
+      ],
+      [
+        "2026-12-20T08",
+        13,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-20T09",
+        13,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-20T10",
+        12,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-20T11",
+        11,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-20T12",
+        11,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-20T13",
+        10,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-20T14",
+        11,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-20T15",
+        13,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-20T16",
+        15,
+        "fair_day"
+      ],
+      [
+        "2026-12-20T17",
+        18,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-20T18",
+        20,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-20T19",
+        22,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-20T20",
+        22,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-20T21",
+        23,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-20T22",
+        22,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-20T23",
+        22,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-21T00",
+        20,
+        "fair_night"
+      ],
+      [
+        "2026-12-21T01",
+        20,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-21T02",
+        19,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-21T03",
+        18,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-21T04",
+        17,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-21T05",
+        17,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-21T06",
+        16,
+        "fair_night"
+      ],
+      [
+        "2026-12-21T07",
+        15,
+        "fair_night"
+      ],
+      [
+        "2026-12-21T08",
+        14,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-21T09",
+        14,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-21T10",
+        12,
+        "fair_night"
+      ],
+      [
+        "2026-12-21T11",
+        12,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-21T12",
+        11,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-21T13",
+        11,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-21T14",
+        12,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-21T15",
+        15,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-21T16",
+        17,
+        "fair_day"
+      ],
+      [
+        "2026-12-21T17",
+        19,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-21T18",
+        21,
+        "fair_day"
+      ],
+      [
+        "2026-12-21T19",
+        22,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-21T20",
+        22,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-21T21",
+        22,
+        "fair_day"
+      ],
+      [
+        "2026-12-21T22",
+        23,
+        "fair_day"
+      ],
+      [
+        "2026-12-21T23",
+        22,
+        "fair_day"
+      ],
+      [
+        "2026-12-22T00",
+        20,
+        "clearsky_night"
+      ]
+    ]
+  },
+  "summary": {
+    "extract": "Mexico, officially the United Mexican States, is a country in North America. It is the northernmost country in Latin America, bordering the United States of America to the north and Guatemala and Belize to the southeast, while having maritime boundaries with the Pacific Ocean to the west, the Caribbean Sea to the southeast, and the Gulf of Mexico to the east. Mexico covers 1,972,550 km2, and is the thirteenth-largest country in the world by land area. With a population around 131 million as of 2025, Mexico is the tenth-most populous country in the world and is home to the largest number of native Spanish speakers. Mexico City is the capital and largest city in Mexico, which ranks among the most populous metropolitan areas in the world.",
+    "url": "https://en.wikipedia.org/wiki/Mexico"
+  },
+  "history": {
+    "title": "History of Mexico",
+    "paragraphs": [
+      "The history of Mexico encompasses over 13,000 years between the initial migration of indigenous peoples and the modern day. Central and southern Mexico (termed Mesoamerica) saw the rise and fall of complex indigenous civilizations such as the Olmecs, Mayas and Aztecs.  Mesoamerican civilizations developed glyph based writing systems, recording the political history of conquests and rulers. Mesoamerican history prior to European arrival is variously called the pre-hispanic era and the pre-Columbian era. In the 16th Century, the Spanish conquest of the Aztec Empire resulted in the creation of New Spain and the introduction of Christianity. Following Mexico's independence from Spain in 1821, the country faced numerous challenges including conflicts between 'strongmen' or caudillos the Mexican–American War, and the French invasion. In the early 19th century, Mexican Revolution resulted in the rise of the Institutional Revolutionary Party (PRI) which has served as the pre-eminent political party in the country until the modern day. Experiments with nationalization, reforms, and development projects resulted in the Mexican miracle during the 1940s to 1970s. Since then, Mexico has been defined by its incorporation into the North American Free Trade Agreement (NAFTA) in 1994, the Mexican peso crisis, and the Mexican drug war."
+    ],
+    "url": "https://en.wikipedia.org/wiki/History_of_Mexico"
+  },
+  "news": {
+    "local": {
+      "label": "No recent headlines found",
+      "items": []
+    },
+    "international": {
+      "label": "No recent headlines found",
+      "items": []
+    },
+    "google": {
+      "label": "Top stories, MX:es-419 edition",
+      "items": [
+        {
+          "title": "Díaz-Canel alerta por las \"más serias amenazas\" contra Cuba en casi 70 años",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTUQ3d0VIRk9sYVJjVERnRGJ2MGNKdmJ4dU9CM29NdGo1UmJXd2RBWmtncE9xTWctNWdjMWZXazhCaGZLWFNCeExqX0RRRUEwTFowUTlDV3VVV0dtNXJnLVc5aUhOQnloZWFuU1N1dll5QXV1Zno1dlRZTi1rNkpQUmt0aTBZYkJ1T1Rvb1owS3RHQTZmUlpIVW1YT3JhV0lvd01OLUhBVEY1QUFxVklxT21KOHRGZXpKazlPSVdTN3hQUQ?oc=5",
+          "source": "jornada.com.mx",
+          "date": "2026-12-19T18:34:00.000Z",
+          "lang": "Latin American Spanish"
+        },
+        {
+          "title": "Dictan prisión preventiva a María del Carmen Albarrán, alcaldesa de Donato Guerra",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOemVVNGJXaEU1UWQ1STI3N0ExcXd5bDR2ZG9nM0NwWHhYWTVwVDRDYS1SYlQ1dm5OZE9rNWZiREFKOVJyZUVVMkZydGFoX3lpNl9WRkZ6bkNkeE14MDlYZkFWQkwyekFoZTVKZ01OVmIxcjYyLWxDTWJVVlY5SjdTSVVqRVhVOHVSY3pDUGhTNTU0bGZyaGl4dlJMdC00RFl4aklNNGFpRWFoQTFsQlpXY1QtZXEwUGJlNk9ZdEVHZGZkdGJTNkNseF9Vc3VRbU9Qa19DQjFqb2FSRlRQYVRXVEJZVFRENTF0aE1N0gH_AUFVX3lxTE4zOHpxSG90TVJiZDhMVVNIQjUxTndEUUkwdUpZVjhYbVBaM0RTOVBHTUw1S2p4YzFOWV9xZUhDdHlKT3RVX0dhTlRvdFNhMUdaejVsRGRkY3NfZnpUN203U0xjazF0ODdWck1KcjNzLVZWU2NYWjd1REJlWDBCVTFhRUVMcmp1cWdrMnEySngxUXZPSEprRy1rRWwyVFc2dUcwVVIxazZ4RjVvVThKQ3pwM1VJSVd5eVBLTXNCVzJsZlhvZjdac1YtS3NKTFljZ3ZqMmR1RG1UNjZkcldIWWZxMF8tVHpPY1BNa2F5ZmZzckF6azdNQU9oVm83c0o2SQ?oc=5",
+          "source": "eluniversal.com.mx",
+          "date": "2026-12-19T16:54:15.000Z",
+          "lang": "Latin American Spanish"
+        },
+        {
+          "title": "Detienen al actor Ari Telch en Cuernavaca, Morelos",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQT3VvWnlTel9KY2lkeUktTThCX3N1Nm0yV1plOGhPQmJYYUMyYjFwS2pOTkpCTmM4VVY1VHdjYmZUaENKdlJJdmd1bTJIaHV6M01OWWJJSENLNVVuUjVXYTN4cmk3T0RZMUV5QUxZb3B2ZFVOZWI4SEc0Zzg4VUwwYkZRSDloTzloeUdHNThCYVdkSnNH?oc=5",
+          "source": "lopezdoriga.com",
+          "date": "2026-12-19T21:33:51.000Z",
+          "lang": "Latin American Spanish"
+        },
+        {
+          "title": "Samuel García obtiene amparo por bloqueo de cuentas: Mariana Rodríguez también recibe protección",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPLVFRZDhkWXhXNThoVXQ5TEppRXp5R3ozX0lXb2N4OHFMRUh2LWpWbXlxQm5CaVhSaFJqVDBoRVlya1BNN0tGXzJWeFUtbEw1a0N2RnZXTlg1Zkdmbk12YXhZZVBUb25mQm0tdnFINTZ5Ni1YOU5tZlhRVGladmQxUm5yME5rb25paTZJVVdyMlRMV1VyWjV5THkxMkVRVzVWaERlcC1paV93MWJlUEhWM1UxVlgyM0RsMVl3ckFvMVFRSVc0MW9LUkFjWnE3Mk5CelVPTVVWMzN2RFFQV2tFNw?oc=5",
+          "source": "elfinanciero.com.mx",
+          "date": "2026-12-18T21:08:24.000Z",
+          "lang": "Latin American Spanish"
+        },
+        {
+          "title": "Zar Antidrogas a cárteles: “van a llorar; sin piedad”🎦",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUGpIQ182dUZlYzdmNm9tU0VVSFpHSHpCOEVLMFF3YUdlSVJpNFpUa1k5NzZUd1VTMkdvTHU3ZFZGQ0RSYjVYVUxxaHlzZGJlUFpNWmgxMldlVG4zTUlfazF2Yjh3a3BYOVJ3OV9kZ3VNTGlTOGxUTXNqRVREQkdCejEtdHlWUVZEamQ5dUFjNC1BVG5mZWU3ai1YR3p4V3JK?oc=5",
+          "source": "tiempo.com.mx",
+          "date": "2026-12-19T15:23:00.000Z",
+          "lang": "Latin American Spanish"
+        },
+        {
+          "title": "ÙLTIMOS CARTONES",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE80T1ZlcDA5eVhFdlRaN0JDV0NkMVNTMGd2OWNyYldXcDJWMFJDZGlNdVJjYmJnakxSOXZyazhFOHFwc243VXhfVzZrZkx1cEdsQktFSThRcmR2RUNmbUNGMXJTTVlMOU1fbUxaUFRBMS0tV1FPR29mVUl4bkc?oc=5",
+          "source": "oem.com.mx",
+          "date": "2026-12-19T11:13:22.000Z",
+          "lang": "Latin American Spanish"
+        },
+        {
+          "title": "Segunda tormenta invernal: prevén nieve y frío extremo en Durango",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPWVo4em1lTmtEZmxaT1pSazREWUVtYVpuMTBFdnZ2WlYyem5lSzYxMEt4QVZNVXF4S25qUWduQmdUQkZCNUxRdjBkUEJoMk5oYzFCSUN5QWtKZkRhN180cEdtOWdqelJBVVg3YzZuREJWbHpXdS12cGh4ZXVXMFFHM3p2bDF6UGRSdnpPMEs2QUFsMkNFSExxaWp6Y0RDblVmNDhxZEhqb25TRVJtZ09VbWZ6TEk0RDdBZWc?oc=5",
+          "source": "elsiglodetorreon.com.mx",
+          "date": "2026-12-19T14:21:35.000Z",
+          "lang": "Latin American Spanish"
+        },
+        {
+          "title": "Marcha zapatista, concentraciones y eventos artísticos en la CdMx hoy 19 de diciembre",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcEtubXBPRnBfNjZwakxGdUlsd1BlNEg5RW8tbTBlTVAzZ0pfdTRyUU51aW4yT3pqUnA3ZVozVm5BMHlPd0ZHOE81NEdBd2hCYjFNMlYxY1JaZDV3Vks1YWlrT3VtczhsejlJZWNsR0Y0YXRfU2pQQWZMM3FZY3QtODE4QkNaUTRQTDhtTXAzaGV4Zm1iSFFUTHMxa0Jibi1lcE9SVmZXR1lhd041dWVaMWJNUGlKSlozbXBF?oc=5",
+          "source": "sinembargo.mx",
+          "date": "2026-12-19T12:37:17.000Z",
+          "lang": "Latin American Spanish"
+        }
+      ]
+    }
+  }
+}
