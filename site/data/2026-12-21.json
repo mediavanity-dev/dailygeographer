@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "updated": "2026-12-21T01:42:42.940Z",
+  "updated": "2026-12-21T05:36:24.324Z",
   "qid": "Q3769",
   "name": "French Guiana",
   "status": "Overseas department of France",
@@ -48,26 +48,6 @@
   "weather": {
     "source": "MET Norway",
     "hours": [
-      [
-        "2026-12-21T01",
-        25,
-        "lightrainshowers_night"
-      ],
-      [
-        "2026-12-21T02",
-        26,
-        "fair_night"
-      ],
-      [
-        "2026-12-21T03",
-        26,
-        "fair_night"
-      ],
-      [
-        "2026-12-21T04",
-        26,
-        "lightrainshowers_night"
-      ],
       [
         "2026-12-21T05",
         26,
@@ -287,6 +267,26 @@
         "2026-12-23T00",
         26,
         "lightrainshowers_night"
+      ],
+      [
+        "2026-12-23T01",
+        26,
+        "lightrainshowers_night"
+      ],
+      [
+        "2026-12-23T02",
+        26,
+        "lightrainshowers_night"
+      ],
+      [
+        "2026-12-23T03",
+        26,
+        "rainshowers_night"
+      ],
+      [
+        "2026-12-23T04",
+        26,
+        "rainshowers_night"
       ]
     ]
   },
