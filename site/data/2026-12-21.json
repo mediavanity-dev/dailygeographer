@@ -1,0 +1,314 @@
+{
+  "date": "2026-12-21",
+  "updated": "2026-12-21T01:42:42.940Z",
+  "qid": "Q3769",
+  "name": "French Guiana",
+  "status": "Overseas department of France",
+  "officialName": "French Guiana",
+  "code": "GF",
+  "flag": {
+    "svg": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag%20of%20France.svg",
+    "alt": "Flag of French Guiana"
+  },
+  "facts": {
+    "Capital": "Cayenne",
+    "Continent": "South America",
+    "Population": "300,343",
+    "Area": "83,534 km²",
+    "Languages": "French, Guianan Creole",
+    "Currency": "euro, French Guianan franc",
+    "Time zones": "UTC−03:00",
+    "Calling code": "+594"
+  },
+  "map": "https://www.openstreetmap.org/?mlat=4.0&mlon=-53.0#map=5/4.0/-53.0",
+  "center": [
+    4,
+    -53
+  ],
+  "neighbours": [
+    {
+      "code": "BR",
+      "name": "Brazil"
+    },
+    {
+      "code": "SR",
+      "name": "Suriname"
+    }
+  ],
+  "capital": {
+    "name": "Cayenne",
+    "lat": 4.938611111,
+    "lon": -52.335,
+    "tz": "America/Cayenne"
+  },
+  "hello": {
+    "text": "Bonjour",
+    "lang": "French"
+  },
+  "weather": {
+    "source": "MET Norway",
+    "hours": [
+      [
+        "2026-12-21T01",
+        25,
+        "lightrainshowers_night"
+      ],
+      [
+        "2026-12-21T02",
+        26,
+        "fair_night"
+      ],
+      [
+        "2026-12-21T03",
+        26,
+        "fair_night"
+      ],
+      [
+        "2026-12-21T04",
+        26,
+        "lightrainshowers_night"
+      ],
+      [
+        "2026-12-21T05",
+        26,
+        "rain"
+      ],
+      [
+        "2026-12-21T06",
+        26,
+        "rainshowers_night"
+      ],
+      [
+        "2026-12-21T07",
+        25,
+        "heavyrainshowers_night"
+      ],
+      [
+        "2026-12-21T08",
+        25,
+        "lightrainshowers_night"
+      ],
+      [
+        "2026-12-21T09",
+        25,
+        "heavyrainshowers_night"
+      ],
+      [
+        "2026-12-21T10",
+        24,
+        "fair_day"
+      ],
+      [
+        "2026-12-21T11",
+        26,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-21T12",
+        27,
+        "cloudy"
+      ],
+      [
+        "2026-12-21T13",
+        28,
+        "cloudy"
+      ],
+      [
+        "2026-12-21T14",
+        28,
+        "lightrain"
+      ],
+      [
+        "2026-12-21T15",
+        28,
+        "rain"
+      ],
+      [
+        "2026-12-21T16",
+        29,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-21T17",
+        29,
+        "lightrainshowers_day"
+      ],
+      [
+        "2026-12-21T18",
+        29,
+        "lightrainshowers_day"
+      ],
+      [
+        "2026-12-21T19",
+        28,
+        "lightrainshowers_day"
+      ],
+      [
+        "2026-12-21T20",
+        28,
+        "lightrainshowers_day"
+      ],
+      [
+        "2026-12-21T21",
+        27,
+        "rainshowers_night"
+      ],
+      [
+        "2026-12-21T22",
+        26,
+        "heavyrainshowers_night"
+      ],
+      [
+        "2026-12-21T23",
+        25,
+        "rain"
+      ],
+      [
+        "2026-12-22T00",
+        26,
+        "lightrainshowers_night"
+      ],
+      [
+        "2026-12-22T01",
+        26,
+        "fair_night"
+      ],
+      [
+        "2026-12-22T02",
+        26,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-22T03",
+        26,
+        "lightrainshowers_night"
+      ],
+      [
+        "2026-12-22T04",
+        25,
+        "fair_night"
+      ],
+      [
+        "2026-12-22T05",
+        26,
+        "lightrainshowers_night"
+      ],
+      [
+        "2026-12-22T06",
+        26,
+        "lightrain"
+      ],
+      [
+        "2026-12-22T07",
+        26,
+        "rainshowers_night"
+      ],
+      [
+        "2026-12-22T08",
+        25,
+        "lightrain"
+      ],
+      [
+        "2026-12-22T09",
+        25,
+        "cloudy"
+      ],
+      [
+        "2026-12-22T10",
+        26,
+        "lightrain"
+      ],
+      [
+        "2026-12-22T11",
+        27,
+        "heavyrain"
+      ],
+      [
+        "2026-12-22T12",
+        27,
+        "heavyrain"
+      ],
+      [
+        "2026-12-22T13",
+        26,
+        "rainshowers_day"
+      ],
+      [
+        "2026-12-22T14",
+        27,
+        "rainshowers_day"
+      ],
+      [
+        "2026-12-22T15",
+        27,
+        "lightrainshowers_day"
+      ],
+      [
+        "2026-12-22T16",
+        27,
+        "lightrainshowers_day"
+      ],
+      [
+        "2026-12-22T17",
+        27,
+        "lightrain"
+      ],
+      [
+        "2026-12-22T18",
+        27,
+        "fair_day"
+      ],
+      [
+        "2026-12-22T19",
+        27,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-22T20",
+        27,
+        "lightrainshowers_day"
+      ],
+      [
+        "2026-12-22T21",
+        27,
+        "rain"
+      ],
+      [
+        "2026-12-22T22",
+        26,
+        "rainshowers_night"
+      ],
+      [
+        "2026-12-22T23",
+        26,
+        "lightrainshowers_night"
+      ],
+      [
+        "2026-12-23T00",
+        26,
+        "lightrainshowers_night"
+      ]
+    ]
+  },
+  "summary": {
+    "extract": "French Guiana, also known by its French name Guyane, is an overseas department and region of France located on the northern coast of South America in the Guianas and the West Indies. Bordered by Suriname to the west and Brazil to the east and south, French Guiana covers a total area of 84,000 km2 (32,000 sq mi) and a land area of 83,534 km2 (32,253 sq mi). As of January 2026, it is home to 298,554 people.",
+    "url": "https://en.wikipedia.org/wiki/French_Guiana"
+  },
+  "history": {
+    "title": "History of French Guiana",
+    "paragraphs": [
+      "The history of French Guiana dates back to the period prior to European colonization. Prior to the arrival of the first Europeans, there was no written history in the territory. It was originally inhabited by a number of Native American peoples, among them the Kalina (Caribs), Arawak, Galibi, Palikur, Teko, Wayampi (also known as Oyampi), and Wayana. The first Europeans arrived in the expeditions of Christopher Columbus, shortly before 1500."
+    ],
+    "url": "https://en.wikipedia.org/wiki/History_of_French_Guiana"
+  },
+  "news": {
+    "local": {
+      "label": "No recent headlines found",
+      "items": []
+    },
+    "international": {
+      "label": "No recent headlines found",
+      "items": []
+    }
+  }
+}
