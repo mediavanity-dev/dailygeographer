@@ -1,0 +1,328 @@
+{
+  "date": "2026-12-22",
+  "updated": "2026-12-22T00:36:55.669Z",
+  "qid": "Q858",
+  "name": "Syria",
+  "status": "UN member state",
+  "officialName": "Syrian Arab Republic",
+  "code": "SY",
+  "flag": {
+    "svg": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag%20of%20Syria%20%282025-%29.svg",
+    "alt": "Flag of Syria"
+  },
+  "facts": {
+    "Capital": "Damascus",
+    "Continent": "Asia",
+    "Population": "23,865,423",
+    "Area": "185,180 km²",
+    "Languages": "Arabic",
+    "Currency": "Syrian pound",
+    "Time zones": "Asia/Damascus, UTC+03:00",
+    "Calling code": "+963"
+  },
+  "map": "https://www.openstreetmap.org/?mlat=35.216667&mlon=38.583333#map=5/35.216667/38.583333",
+  "center": [
+    35.216667,
+    38.583333
+  ],
+  "neighbours": [
+    {
+      "code": "IQ",
+      "name": "Iraq"
+    },
+    {
+      "code": "IL",
+      "name": "Israel"
+    },
+    {
+      "code": "JO",
+      "name": "Jordan"
+    },
+    {
+      "code": "LB",
+      "name": "Lebanon"
+    },
+    {
+      "code": "TR",
+      "name": "Turkey"
+    }
+  ],
+  "capital": {
+    "name": "Damascus",
+    "lat": 33.513,
+    "lon": 36.292,
+    "tz": "Asia/Damascus"
+  },
+  "hello": {
+    "text": "مرحبا",
+    "say": "Marhaban",
+    "lang": "Arabic"
+  },
+  "weather": {
+    "source": "MET Norway",
+    "hours": [
+      [
+        "2026-12-22T00",
+        6,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-22T01",
+        6,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-22T02",
+        5,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-22T03",
+        4,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-22T04",
+        3,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-22T05",
+        3,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-22T06",
+        5,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-22T07",
+        7,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-22T08",
+        10,
+        "fair_day"
+      ],
+      [
+        "2026-12-22T09",
+        12,
+        "fair_day"
+      ],
+      [
+        "2026-12-22T10",
+        13,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-22T11",
+        14,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-22T12",
+        15,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-22T13",
+        15,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-22T14",
+        14,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-22T15",
+        12,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-22T16",
+        11,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-22T17",
+        10,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-22T18",
+        9,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-22T19",
+        9,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-22T20",
+        9,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-22T21",
+        8,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-22T22",
+        8,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-22T23",
+        8,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-23T00",
+        7,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-23T01",
+        7,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-23T02",
+        6,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-23T03",
+        6,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-23T04",
+        5,
+        "fair_night"
+      ],
+      [
+        "2026-12-23T05",
+        5,
+        "fair_day"
+      ],
+      [
+        "2026-12-23T06",
+        6,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-23T07",
+        9,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-23T08",
+        12,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-23T09",
+        14,
+        "fair_day"
+      ],
+      [
+        "2026-12-23T10",
+        16,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-23T11",
+        17,
+        "fair_day"
+      ],
+      [
+        "2026-12-23T12",
+        18,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-23T13",
+        17,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-23T14",
+        16,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-23T15",
+        14,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-23T16",
+        13,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-23T17",
+        12,
+        "fair_night"
+      ],
+      [
+        "2026-12-23T18",
+        11,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-23T19",
+        10,
+        "fair_night"
+      ],
+      [
+        "2026-12-23T20",
+        10,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-23T21",
+        10,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-23T22",
+        10,
+        "fair_night"
+      ],
+      [
+        "2026-12-23T23",
+        10,
+        "partlycloudy_night"
+      ]
+    ]
+  },
+  "summary": {
+    "extract": "Syria, officially the Syrian Arab Republic, is a country in West Asia, located in the Eastern Mediterranean and the Levant. It borders the Mediterranean Sea to the west, Turkey to the north and northwest, Iraq to the east and southeast, Jordan to the south, and Israel and Lebanon to the southwest. Syria is a republic undergoing a political transition under a transitional government and comprises 14 governorates. Damascus is its capital and largest city. With a population of approximately 26 million and an area of 185,180 square kilometres (71,500 sq mi), it is the 56th-most populous and 87th-largest country.",
+    "url": "https://en.wikipedia.org/wiki/Syria"
+  },
+  "history": {
+    "title": "History of Syria",
+    "paragraphs": [
+      "The history of Syria covers events which occurred on the territory of the Syrian Arab Republic and in the region of Syria. The territory of the Syrian Arab Republic was occupied and ruled by several empires, including the Sumerians, Egyptians, Amorites, Ugarites, Hittites, Mitanni, Assyrians, Babylonians, Canaanites, Phoenicians, Arameans, Persians, Greeks and Romans. Syria is considered to have emerged as an independent country for the first time on 24 October 1945, upon the signing of the United Nations Charter by the Syrian government, effectively ending France's mandate by the League of Nations to \"render administrative advice and assistance to the population\" of Syria, which came in effect in April 1946.",
+      "On 21 February 1958, Syria merged with Egypt to create the United Arab Republic after plebiscitary ratification of the merger by voters in both countries, but seceded from it in 1961, thereby recovering its full independence. From 1963 until 2024, the Syrian Arab Republic was ruled by the Ba’ath Party, with the Assad family exclusively in power since 1971. Following the fall of the Assad regime, Syria entered a political transition under the transitional government on 29 March 2025."
+    ],
+    "url": "https://en.wikipedia.org/wiki/History_of_Syria"
+  },
+  "news": {
+    "local": {
+      "label": "No recent headlines found",
+      "items": []
+    },
+    "international": {
+      "label": "No recent headlines found",
+      "items": []
+    }
+  }
+}
