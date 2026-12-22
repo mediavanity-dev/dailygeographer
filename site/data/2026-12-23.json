@@ -1,0 +1,489 @@
+{
+  "date": "2026-12-23",
+  "updated": "2026-12-22T23:10:00.536Z",
+  "qid": "Q45",
+  "name": "Portugal",
+  "status": "UN member state",
+  "officialName": "Portugal",
+  "code": "PT",
+  "flag": {
+    "svg": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag%20of%20Portugal%20%28official%29.svg",
+    "alt": "Flag of Portugal"
+  },
+  "facts": {
+    "Capital": "Lisbon",
+    "Continent": "Europe",
+    "Population": "10,347,892",
+    "Area": "92,225 km²",
+    "Languages": "Portuguese",
+    "Currency": "euro",
+    "Time zones": "UTC+00:00",
+    "Calling code": "+351"
+  },
+  "map": "https://www.openstreetmap.org/?mlat=38.7&mlon=-9.183333333#map=5/38.7/-9.183333333",
+  "center": [
+    38.7,
+    -9.183333333
+  ],
+  "neighbours": [
+    {
+      "code": "ES",
+      "name": "Spain"
+    }
+  ],
+  "capital": {
+    "name": "Lisbon",
+    "lat": 38.708042,
+    "lon": -9.139016,
+    "tz": "Europe/Lisbon"
+  },
+  "hello": {
+    "text": "Olá",
+    "lang": "Portuguese"
+  },
+  "weather": {
+    "source": "MET Norway",
+    "hours": [
+      [
+        "2026-12-22T23",
+        14,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-23T00",
+        14,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-23T01",
+        14,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-23T02",
+        14,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-23T03",
+        14,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-23T04",
+        13,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-23T05",
+        13,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-23T06",
+        13,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-23T07",
+        12,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-23T08",
+        12,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-23T09",
+        12,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-23T10",
+        12,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-23T11",
+        13,
+        "fair_day"
+      ],
+      [
+        "2026-12-23T12",
+        14,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-23T13",
+        15,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-23T14",
+        16,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-23T15",
+        16,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-23T16",
+        16,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-23T17",
+        15,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-23T18",
+        15,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-23T19",
+        14,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-23T20",
+        13,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-23T21",
+        12,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-23T22",
+        12,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-23T23",
+        11,
+        "fair_night"
+      ],
+      [
+        "2026-12-24T00",
+        11,
+        "fair_night"
+      ],
+      [
+        "2026-12-24T01",
+        10,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-24T02",
+        10,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-24T03",
+        10,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-24T04",
+        10,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-24T05",
+        10,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-24T06",
+        9,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-24T07",
+        9,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-24T08",
+        9,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-24T09",
+        9,
+        "fair_day"
+      ],
+      [
+        "2026-12-24T10",
+        10,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-24T11",
+        12,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-24T12",
+        14,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-24T13",
+        15,
+        "fair_day"
+      ],
+      [
+        "2026-12-24T14",
+        16,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-24T15",
+        16,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-24T16",
+        16,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-24T17",
+        15,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-24T18",
+        14,
+        "fair_night"
+      ],
+      [
+        "2026-12-24T19",
+        13,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-24T20",
+        13,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-24T21",
+        12,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-24T22",
+        11,
+        "clearsky_night"
+      ]
+    ]
+  },
+  "summary": {
+    "extract": "Portugal, officially the Portuguese Republic, is a country in Southwestern Europe. Mainland Portugal is located on the southwestern portion of the Iberian Peninsula, and bordered by Spain to the north and east. Portugal also includes the archipelagos of Madeira and the Azores in the Atlantic Ocean. The country has a population of 11.4 million, and Lisbon, its capital, is the largest city. Portugal's internal waters and territorial sea together account for two-fifths of its territory, and its exclusive economic zone is one of Europe's largest. The country's terrain contains a diverse range of landscapes and regional climates.",
+    "url": "https://en.wikipedia.org/wiki/Portugal"
+  },
+  "history": {
+    "title": "History of Portugal",
+    "paragraphs": [
+      "The history of Portugal can be traced from circa 400,000 years ago, when the region of present-day Portugal was inhabited by Homo heidelbergensis.",
+      "The Roman conquest of the Iberian Peninsula, which lasted almost two centuries, led to the establishment of the provinces of Lusitania in the south and Gallaecia in the north of what is now Portugal. Following the fall of Rome, Germanic tribes controlled the territory between the 5th and 8th centuries, including the Kingdom of the Suebi centred on Braga and the Visigothic Kingdom in the south.",
+      "The 711–716 invasion by the Islamic Umayyad Caliphate conquered the Visigoth Kingdom and founded the Islamic State of Al-Andalus, gradually advancing through Iberia. In 1095, Portugal broke away from the Kingdom of Galicia.  Afonso Henriques, son of the count Henry of Burgundy, proclaimed himself king of Portugal in 1139. The Algarve (the southernmost province of Portugal) was conquered from the Moors in 1249, and in 1255 Lisbon became the capital. Portugal's land boundaries have remained almost unchanged since then. During the reign of King John I, the Portuguese defeated the Castilians in a war over the throne (1385) and established a political alliance with England (by the Treaty of Windsor in 1386), the longest-lasting diplomatic treaty in recorded history.",
+      "From the late Middle Ages, in the 15th and 16th centuries, Portugal ascended to the status of a world power during Europe's \"Age of Discovery\" as it built up a vast empire. Signs of military decline began with the Battle of Alcácer Quibir in Morocco in 1578; this defeat led to the death of King Sebastian and the imprisonment of much of the high nobility, which had to be ransomed at great cost. This eventually led to a small interruption in Portugal's 800-year-old independence by way of a 60-year dynastic union with Spain between 1580 and the beginning of the Portuguese Restoration War led by John IV in 1640. Spain's disastrous defeat in its attempt to conquer England in 1588 by means of the Invincible Armada was also a factor, as Portugal had to contribute ships for the invasion. Further setbacks included the destruction of much of its capital city in an earthquake in 1755, occupation during the Napoleonic Wars, and the loss of its largest colony, Brazil, in 1822. From the middle of the 19th century to the late 1950s, nearly two million Portuguese left Portugal to live in Brazil and the United States.",
+      "In 1910, a revolution deposed the monarchy. A military coup in 1926 installed a dictatorship that remained until another coup in 1974. The new government instituted sweeping democratic reforms and granted independence to all of Portugal's African colonies in 1975. Portugal is a founding member of NATO, the Organisation for Economic Co-operation and Development (OECD), the European Free Trade Association (EFTA), and the Community of Portuguese Language Countries. It entered the European Economic Community (now the European Union) in 1986."
+    ],
+    "url": "https://en.wikipedia.org/wiki/History_of_Portugal"
+  },
+  "news": {
+    "local": {
+      "label": "Last 24 hours",
+      "items": [
+        {
+          "title": "Weekend weather forecast",
+          "url": "https://www.theportugalnews.com/news/2026-12-22/weekend-weather-forecast/1134853",
+          "source": "theportugalnews.com",
+          "date": "20261222T181500Z",
+          "lang": "English"
+        },
+        {
+          "title": "Portugal named world third - best - performing economy",
+          "url": "https://www.theportugalnews.com/news/2026-12-22/portugal-named-worlds-third-best-performing-economy/1134506",
+          "source": "theportugalnews.com",
+          "date": "20261222T181500Z",
+          "lang": "English"
+        },
+        {
+          "title": "Ex - autarca absolvido de abuso de poder e prevaricao – Observador",
+          "url": "https://observador.pt/2026/12/22/antigo-autarca-de-tabuaco-foi-absolvido-de-crimes-de-abuso-de-poder-e-prevaricacao/",
+          "source": "observador.pt",
+          "date": "20261222T181500Z",
+          "lang": "Portuguese"
+        },
+        {
+          "title": "ALPN alerta para urgência dos titulares de AL atualizarem os seus seguros obrigatórios",
+          "url": "https://publituris.pt/2026/12/22/alpn-alerta-para-urgencia-dos-titulares-de-al-atualizarem-os-seus-seguros-obrigatorios",
+          "source": "publituris.pt",
+          "date": "20261222T181500Z",
+          "lang": "Portuguese"
+        },
+        {
+          "title": "Ovinos e caprinos têm de ser declarados em janeiro – Observador",
+          "url": "https://observador.pt/2026/12/22/todos-os-ovinos-e-caprinos-de-exploracao-tem-de-ser-declarados-em-janeiro/",
+          "source": "observador.pt",
+          "date": "20261222T181500Z",
+          "lang": "Portuguese"
+        },
+        {
+          "title": "Windows 11 pode ter de ser reinstalado para voltar a receber actualizaes de segurança, mas ficheiros e aplicaes ficam a salvo",
+          "url": "https://www.pcguia.pt/2026/12/windows-11-pode-ter-de-ser-reinstalado-para-voltar-a-receber-actualizacoes-de-seguranca-mas-ficheiros-e-aplicacoes-ficam-a-salvo/",
+          "source": "pcguia.pt",
+          "date": "20261222T181500Z",
+          "lang": "Portuguese"
+        },
+        {
+          "title": "Ventura alerta para vulnerabilidade da banca após incidente na CGD e anuncia plano para a Justiça em janeiro",
+          "url": "https://sapo.pt/artigo/ventura-alerta-para-vulnerabilidade-da-banca-apos-incidente-na-cgd-e-anuncia-plano-para-a-justica-em-janeiro-6b2ab6a14ecad1b7e523c3c7",
+          "source": "sapo.pt",
+          "date": "20261222T181500Z",
+          "lang": "Portuguese"
+        },
+        {
+          "title": "Compelar: tecnologia portuguesa que ajuda países aliados a coordenar a logística sem partilhar todos os dados entra no acelerador da NATO",
+          "url": "https://www.pcguia.pt/2026/12/compelar-tecnologia-portuguesa-que-ajuda-paises-aliados-a-coordenar-a-logistica-sem-partilhar-todos-os-dados-entra-no-acelerador-da-nato/",
+          "source": "pcguia.pt",
+          "date": "20261222T181500Z",
+          "lang": "Portuguese"
+        }
+      ]
+    },
+    "international": {
+      "label": "Last 24 hours",
+      "items": [
+        {
+          "title": "18 of the best family villa holidays in Europe for 2027",
+          "url": "https://www.thetimes.com/article/best-family-villa-holiday-w9lmpr628",
+          "source": "thetimes.com",
+          "date": "20261222T063000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Five - meter cardboard walls transform Milan Shed into a living organism",
+          "url": "https://artdaily.com/story/1048",
+          "source": "artdaily.com",
+          "date": "20261222T063000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Joanna Piotrowska and Formafantasma encase roses in prison - like steel frames",
+          "url": "https://artdaily.com/story/24400",
+          "source": "artdaily.com",
+          "date": "20261222T063000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Mozambique Court Orders Galp to Pay US$176m",
+          "url": "https://www.riotimesonline.com/mozambique-court-orders-galp-pay-tax-175-million-2026/",
+          "source": "riotimesonline.com",
+          "date": "20261222T063000Z",
+          "lang": "English"
+        },
+        {
+          "title": "UN backs Catherine Pollard as caretaker after 11 rounds fail",
+          "url": "https://www.inquisitr.com/un-catherine-pollard-caretaker-guterres/",
+          "source": "inquisitr.com",
+          "date": "20261222T063000Z",
+          "lang": "English"
+        },
+        {
+          "title": "UEFA Champions League: Ronaldo leads all - time scorers as Mbappe chase legends",
+          "url": "https://blueprint.ng/uefa-champions-league-ronaldo-leads-all-time-scorers-as-mbappe-chase-legends/",
+          "source": "blueprint.ng",
+          "date": "20261222T063000Z",
+          "lang": "English"
+        },
+        {
+          "title": "EU Approaches Christmas With Half - Empty Gas Reserves - GIE",
+          "url": "https://sputnikglobe.com/20261222/eu-approaches-christmas-with-half-empty-gas-reserves---gie-1125284736.html",
+          "source": "sputnikglobe.com",
+          "date": "20261222T063000Z",
+          "lang": "English"
+        },
+        {
+          "title": "UN Security Council Vote Appoints Pollard as Interim UN Leader - Jowhar News Leader",
+          "url": "https://jowhar.com/un-security-council-vote-appoints-pollard-as-interim-un-leader/",
+          "source": "jowhar.com",
+          "date": "20261222T040000Z",
+          "lang": "English"
+        }
+      ]
+    },
+    "google": {
+      "label": "Top stories, PT:pt-150 edition",
+      "items": [
+        {
+          "title": "Portugal ativa Gabinete de Crise em modo de alerta perante escalada de ciberataques",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOOWxOU1Fzc2p2TW1lWHdTVG9BVTAyZm1XVUc1RmR0elg3aUQ2WnJEcVJZZm82TmgzNUdJRjVJeTBhSk9ldDJJQ0Q3eVlVa1N1V2t1cFE1MzdyUVNmWXJEYXIxRjFBdHVFbHhsSmZ5QV9Da2JERzViMTJsWDhQSkVMaG1SSHJDY2RLMWNSVmVScExqWXNnVkdTVjdSVW9XdnAxbkRQaHhqcHdpVDUxbGptRDhpYw?oc=5",
+          "source": "sicnoticias.pt",
+          "date": "2026-12-22T17:31:18.000Z",
+          "lang": "Portuguese (Europe)"
+        },
+        {
+          "title": "Seguro decide Orçamento “hoje ou amanhã” e elogia projectos de habitação em Oeiras",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbk1neC0tTldZN2RmU1JPOXk2RFVETk1QWDF4TFQ4clhualNGaHJOMTRtNHQ4ZWh1MzY2RDdIYWh1Mjlld202MmVxelgxV21NVUxKS1BnMU1uOFV2U3Nrd2g0ZndGckJmWWZxSkcwM2E3WTJvMV8weVJIUE9feXRxYkU1NDBla3lXZ195YnVjMzRuX2tXTXpBWXlkbURUYTZFajd5UlJJUWI1ZnN2Rkx5Mlp2Xy1KQVQ2NkhLUXdXTWVibjloNUNr?oc=5",
+          "source": "publico.pt",
+          "date": "2026-12-22T18:25:00.000Z",
+          "lang": "Portuguese (Europe)"
+        },
+        {
+          "title": "Hospitais privados multados em 133 milhões de euros pela Autoridade da Concorrência",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVTZBWG01U3V3elQ0U1pHam1DS1lGZVFpYTFFUXA4RDJfVkZBMnBXQm43dUpmcjgzN0hLU3ZyTkdjRzBnZzVWeTlhRFl3U1VGUm95SGpLWC1qSEhCNzV1SUdJd1g3R1ZncE9ZMHBpVjZGb1FBLURkbmktOElhT05LLXNfVzVaTVlTdUw3N2JzcmQ1MlhOSGViWTNWUDIydGJ2S2R1dGo5eXBMeUpnZlNrYldXTGg1clB3aEJoUDBZMDRBcGs?oc=5",
+          "source": "rtp.pt",
+          "date": "2026-12-22T21:01:07.000Z",
+          "lang": "Portuguese (Europe)"
+        },
+        {
+          "title": "Greve de maquinistas da CP volta a parar comboios urbanos de Lisboa",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRVBRVC1wNVpPaGNzWC00aEJQa3RZQXhzZ2NkQXdZeGo0WW83YnNqSktSbFhRbVBzYzJRd18zeUJoaGprYWRmNmN2aGVxOWJXMnBubEFJUDVZYmpDa3Q3NTJsc1lfcWQtNmZpNXpEUDVsQ3p1dkphR0dmaXFZVDc0NEtHeVVSTU45VDd5M1pBWmk4WTFtNlRhNW13cVpUeDJ5TkZCWjNLWWNfYzN2MmFqaGFOcw?oc=5",
+          "source": "rtp.pt",
+          "date": "2026-12-22T13:42:30.000Z",
+          "lang": "Portuguese (Europe)"
+        },
+        {
+          "title": "ONU vai ser liderada por uma mulher durante dois meses: Catherine Pollard é a escolhida até à eleição de novo secretário-geral",
+          "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQNGpkSVRlX0JvNnRLcHVGLWR1SXZpbVYtSzZKWEhjekRFeVUybVZwNnpRNDZpQTBVS3pwcDRfRHhySkYtd0EybTJLdVFDZWw5dThZNVpxU3k1dTFYRlVCUTJvZGdyQkhJU3VOTXB6a2hPd2I3TF9SaE9tWUF6dFV3NFBwSnJnNF9WX1VEYUNKS1pwLTlDZUtQczFJdEhUTy1KT0lqcVh3SDh5LVpicFRjTGZsRTRhbi1kcHA0a3RnRVJrNk9VaWZYWU42aWFXVDF4YXVtY0ZBTVhaVi03QWF3TllSck8tY2xKdkQ3LWJ3dU1ZSUwzZmQ5dzB3WElHdEpVTHkzaUQ5ZXVwWm8?oc=5",
+          "source": "expresso.pt",
+          "date": "2026-12-21T22:00:36.000Z",
+          "lang": "Portuguese (Europe)"
+        },
+        {
+          "title": "Diretor de comunicação da Câmara de Braga pede desculpa a Seguro por comentários ofensivos",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNd2k5TTdnaWV3T2hNSmh6YnRsOTQ0STBMcVprOFJKdWtzR3FBaTVNNEJmZk0zUVMyZWk5TVF5c2RpQ3dqY2Q4MFdQeWFLZE92NmFEcjFYdGhfdkNuR3c2bkNNZUFCd3hTR2ljN1RvTDBBWk9vSDNHZ0NzMDBacUJXdTM5VE9kUERZbEpHbHc3bzNxSEEyanJ6N19xZmR1QTBIRGdjVUREVnNlN0VfSVNLSlh1LWpXMlN3Y3hfckx6V1l2OWZrcmJvR1YtWmwyVmdtVVZad0xn?oc=5",
+          "source": "expresso.pt",
+          "date": "2026-12-22T19:51:45.000Z",
+          "lang": "Portuguese (Europe)"
+        },
+        {
+          "title": "Papa Leão XIV vem a Portugal em 2027. Igreja portuguesa aponta para visita entre 10 e 14 de junho",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNS1NwdnltOXEwclZhLXN0V2E3SklZb2hpMDhGbERqTnNHSC1ieVFKSWdGT3RVSlpvMXhxa2JCYXd2NklEaTFOa1l6Wkd6LW1UMWZyXzZYcnV6NGlpeXlnY2VkdDN1Mmc1Q3BIRmJBbjlKWGV5bHVEZHZmeWZEdTlJLXZaR1d1SFduaUNQeWNhWnpKWE8wc00tSTd4dF8xLUpMaTBLS3ZrWUFpUnFJQ0twNURLVzFqa09kdVpqdnpqei1QTzNLc1VIY0pxOA?oc=5",
+          "source": "observador.pt",
+          "date": "2026-12-21T23:43:00.000Z",
+          "lang": "Portuguese (Europe)"
+        },
+        {
+          "title": "Comunicado do Conselho de Ministros de 21 de dezembro de 2026",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQdEtQWDdPWFBaRjVwa1hzaC1YSm1oRjRqejFTVE5ZLWhqODFKR1pnUk1tN3E4SW53VUJTRmcxenNCT0ppOUtNSy1EMXpleHVRazliYUREMVJqR05tWkl5YXhtbHFGWHc0TGVMaVNXTnV1VGs5dzBhVzhPejR5aDQ5T3FnNkFGdEhwM3pfUFZlcThPbS1IZXZvWjExQzQ1Z25pekxUSlRlSnRxOWZ4T184Q0tGUndzeFdTc1lfU1BSUjFMZ3M1YmZyWU1DWnc1SW1Y?oc=5",
+          "source": "portugal.gov.pt",
+          "date": "2026-12-22T07:50:47.000Z",
+          "lang": "Portuguese (Europe)"
+        }
+      ]
+    }
+  }
+}
