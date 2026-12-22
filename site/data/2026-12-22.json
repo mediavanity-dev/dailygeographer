@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "updated": "2026-12-22T03:42:36.785Z",
+  "updated": "2026-12-22T14:02:33.422Z",
   "qid": "Q858",
   "name": "Syria",
   "status": "UN member state",
@@ -62,56 +62,6 @@
     "source": "MET Norway",
     "hours": [
       [
-        "2026-12-22T03",
-        4,
-        "clearsky_night"
-      ],
-      [
-        "2026-12-22T04",
-        3,
-        "clearsky_night"
-      ],
-      [
-        "2026-12-22T05",
-        3,
-        "clearsky_day"
-      ],
-      [
-        "2026-12-22T06",
-        4,
-        "clearsky_day"
-      ],
-      [
-        "2026-12-22T07",
-        7,
-        "clearsky_day"
-      ],
-      [
-        "2026-12-22T08",
-        10,
-        "clearsky_day"
-      ],
-      [
-        "2026-12-22T09",
-        12,
-        "clearsky_day"
-      ],
-      [
-        "2026-12-22T10",
-        13,
-        "clearsky_day"
-      ],
-      [
-        "2026-12-22T11",
-        15,
-        "clearsky_day"
-      ],
-      [
-        "2026-12-22T12",
-        15,
-        "clearsky_day"
-      ],
-      [
         "2026-12-22T13",
         15,
         "clearsky_day"
@@ -148,7 +98,7 @@
       ],
       [
         "2026-12-22T20",
-        8,
+        9,
         "clearsky_night"
       ],
       [
@@ -178,7 +128,7 @@
       ],
       [
         "2026-12-23T02",
-        6,
+        7,
         "clearsky_night"
       ],
       [
@@ -198,18 +148,18 @@
       ],
       [
         "2026-12-23T06",
-        7,
+        6,
         "partlycloudy_day"
       ],
       [
         "2026-12-23T07",
-        10,
+        9,
         "fair_day"
       ],
       [
         "2026-12-23T08",
         12,
-        "clearsky_day"
+        "fair_day"
       ],
       [
         "2026-12-23T09",
@@ -219,7 +169,7 @@
       [
         "2026-12-23T10",
         16,
-        "clearsky_day"
+        "fair_day"
       ],
       [
         "2026-12-23T11",
@@ -228,8 +178,8 @@
       ],
       [
         "2026-12-23T12",
-        18,
-        "partlycloudy_day"
+        17,
+        "fair_day"
       ],
       [
         "2026-12-23T13",
@@ -239,32 +189,32 @@
       [
         "2026-12-23T14",
         16,
-        "cloudy"
+        "partlycloudy_day"
       ],
       [
         "2026-12-23T15",
         14,
-        "clearsky_night"
+        "partlycloudy_night"
       ],
       [
         "2026-12-23T16",
         13,
-        "clearsky_night"
+        "partlycloudy_night"
       ],
       [
         "2026-12-23T17",
         12,
-        "clearsky_night"
+        "fair_night"
       ],
       [
         "2026-12-23T18",
-        11,
-        "fair_night"
+        12,
+        "clearsky_night"
       ],
       [
         "2026-12-23T19",
         11,
-        "clearsky_night"
+        "fair_night"
       ],
       [
         "2026-12-23T20",
@@ -279,27 +229,77 @@
       [
         "2026-12-23T22",
         10,
-        "fair_night"
+        "partlycloudy_night"
       ],
       [
         "2026-12-23T23",
         10,
-        "partlycloudy_night"
+        "fair_night"
       ],
       [
         "2026-12-24T00",
-        9,
-        "fair_night"
+        10,
+        "clearsky_night"
       ],
       [
         "2026-12-24T01",
         9,
-        "fair_night"
+        "clearsky_night"
       ],
       [
         "2026-12-24T02",
         8,
         "clearsky_night"
+      ],
+      [
+        "2026-12-24T03",
+        8,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-24T04",
+        7,
+        "fair_night"
+      ],
+      [
+        "2026-12-24T05",
+        7,
+        "fair_day"
+      ],
+      [
+        "2026-12-24T06",
+        9,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-24T07",
+        11,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-24T08",
+        14,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-24T09",
+        16,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-24T10",
+        18,
+        "fair_day"
+      ],
+      [
+        "2026-12-24T11",
+        20,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-24T12",
+        20,
+        "cloudy"
       ]
     ]
   },
