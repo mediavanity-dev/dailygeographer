@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "updated": "2026-12-22T00:36:55.669Z",
+  "updated": "2026-12-22T03:42:36.785Z",
   "qid": "Q858",
   "name": "Syria",
   "status": "UN member state",
@@ -62,21 +62,6 @@
     "source": "MET Norway",
     "hours": [
       [
-        "2026-12-22T00",
-        6,
-        "clearsky_night"
-      ],
-      [
-        "2026-12-22T01",
-        6,
-        "clearsky_night"
-      ],
-      [
-        "2026-12-22T02",
-        5,
-        "clearsky_night"
-      ],
-      [
         "2026-12-22T03",
         4,
         "clearsky_night"
@@ -93,7 +78,7 @@
       ],
       [
         "2026-12-22T06",
-        5,
+        4,
         "clearsky_day"
       ],
       [
@@ -104,12 +89,12 @@
       [
         "2026-12-22T08",
         10,
-        "fair_day"
+        "clearsky_day"
       ],
       [
         "2026-12-22T09",
         12,
-        "fair_day"
+        "clearsky_day"
       ],
       [
         "2026-12-22T10",
@@ -118,7 +103,7 @@
       ],
       [
         "2026-12-22T11",
-        14,
+        15,
         "clearsky_day"
       ],
       [
@@ -163,7 +148,7 @@
       ],
       [
         "2026-12-22T20",
-        9,
+        8,
         "clearsky_night"
       ],
       [
@@ -204,22 +189,22 @@
       [
         "2026-12-23T04",
         5,
-        "fair_night"
+        "partlycloudy_night"
       ],
       [
         "2026-12-23T05",
         5,
-        "fair_day"
+        "partlycloudy_day"
       ],
       [
         "2026-12-23T06",
-        6,
+        7,
         "partlycloudy_day"
       ],
       [
         "2026-12-23T07",
-        9,
-        "partlycloudy_day"
+        10,
+        "fair_day"
       ],
       [
         "2026-12-23T08",
@@ -244,17 +229,17 @@
       [
         "2026-12-23T12",
         18,
-        "clearsky_day"
+        "partlycloudy_day"
       ],
       [
         "2026-12-23T13",
         17,
-        "clearsky_day"
+        "partlycloudy_day"
       ],
       [
         "2026-12-23T14",
         16,
-        "clearsky_day"
+        "cloudy"
       ],
       [
         "2026-12-23T15",
@@ -269,27 +254,27 @@
       [
         "2026-12-23T17",
         12,
-        "fair_night"
+        "clearsky_night"
       ],
       [
         "2026-12-23T18",
         11,
-        "clearsky_night"
-      ],
-      [
-        "2026-12-23T19",
-        10,
         "fair_night"
       ],
       [
-        "2026-12-23T20",
-        10,
+        "2026-12-23T19",
+        11,
         "clearsky_night"
+      ],
+      [
+        "2026-12-23T20",
+        11,
+        "fair_night"
       ],
       [
         "2026-12-23T21",
         10,
-        "clearsky_night"
+        "fair_night"
       ],
       [
         "2026-12-23T22",
@@ -300,6 +285,21 @@
         "2026-12-23T23",
         10,
         "partlycloudy_night"
+      ],
+      [
+        "2026-12-24T00",
+        9,
+        "fair_night"
+      ],
+      [
+        "2026-12-24T01",
+        9,
+        "fair_night"
+      ],
+      [
+        "2026-12-24T02",
+        8,
+        "clearsky_night"
       ]
     ]
   },
@@ -317,8 +317,65 @@
   },
   "news": {
     "local": {
-      "label": "No recent headlines found",
-      "items": []
+      "label": "Last 24 hours",
+      "items": [
+        {
+          "title": "شريان حياة ميليشيا الحوثي الإرهابية",
+          "url": "https://aawsat.com/%D8%A7%D9%84%D8%B1%D8%A3%D9%8A/5355436-%D8%B4%D8%B1%D9%8A%D8%A7%D9%86-%D8%AD%D9%8A%D8%A7%D8%A9-%D9%85%D9%8A%D9%84%D9%8A%D8%B4%D9%8A%D8%A7-%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A-%D8%A7%D9%84%D8%A5%D8%B1%D9%87%D8%A7%D8%A8%D9%8A%D8%A9",
+          "source": "aawsat.com",
+          "date": "20261222T011500Z",
+          "lang": "Arabic"
+        },
+        {
+          "title": "أولمبياد قناة السويس",
+          "url": "https://aawsat.com/%D8%A7%D9%84%D8%B1%D8%A3%D9%8A/5355438-%D8%A3%D9%88%D9%84%D9%85%D8%A8%D9%8A%D8%A7%D8%AF-%D9%82%D9%86%D8%A7%D8%A9-%D8%A7%D9%84%D8%B3%D9%88%D9%8A%D8%B3",
+          "source": "aawsat.com",
+          "date": "20261222T011500Z",
+          "lang": "Arabic"
+        },
+        {
+          "title": "Macron calls for new force, Israeli withdrawal from Lebanon during UN peacekeeper visit – Ya Libnan",
+          "url": "https://yalibnan.com/2026/12/22/macron-calls-for-new-force-israeli-withdrawal-from-lebanon-during-un-peacekeeper-visit/",
+          "source": "yalibnan.com",
+          "date": "20261222T011500Z",
+          "lang": "English"
+        },
+        {
+          "title": "UN Security Council picks top official Catherine Pollard as interim UN chief – Ya Libnan",
+          "url": "https://yalibnan.com/2026/12/22/un-security-council-picks-top-official-catherine-pollard-as-interim-un-chief/",
+          "source": "yalibnan.com",
+          "date": "20261222T011500Z",
+          "lang": "English"
+        },
+        {
+          "title": "Libyanın Bağımsızlığının 75 . Yılı Şamda Resepsiyonla Kutlandı",
+          "url": "https://sana.sy/tr/politics/2340879/",
+          "source": "sana.sy",
+          "date": "20261221T131500Z",
+          "lang": "Turkish"
+        },
+        {
+          "title": "Suriyenin UNESCOdaki Somut Olmayan Miras Unsuru Sayısı 10  a Yükseldi",
+          "url": "https://sana.sy/tr/culture/2340852/",
+          "source": "sana.sy",
+          "date": "20261221T131500Z",
+          "lang": "Turkish"
+        },
+        {
+          "title": "21 Indian seafarers safe after Iraq drone attack; 19 safe after Red Sea tanker hit: Sonowal",
+          "url": "http://www.arabherald.com/news/279515808/21-indian-seafarers-safe-after-iraq-drone-attack-19-safe-after-red-sea-tanker-hit-sonowal",
+          "source": "arabherald.com",
+          "date": "20261221T061500Z",
+          "lang": "English"
+        },
+        {
+          "title": "Businesses may have only minutes to patch vulnerabilities as AI accelerates cyberattacks: Nadella",
+          "url": "http://www.arabherald.com/news/279515803/businesses-may-have-only-minutes-to-patch-vulnerabilities-as-ai-accelerates-cyberattacks-nadella",
+          "source": "arabherald.com",
+          "date": "20261221T061500Z",
+          "lang": "English"
+        }
+      ]
     },
     "international": {
       "label": "No recent headlines found",
