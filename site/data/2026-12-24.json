@@ -1,0 +1,314 @@
+{
+  "date": "2026-12-24",
+  "updated": "2026-12-23T23:02:38.598Z",
+  "qid": "Q34617",
+  "name": "Saint Pierre and Miquelon",
+  "status": "Overseas collectivity of France",
+  "officialName": "Saint Pierre and Miquelon",
+  "code": "PM",
+  "flag": {
+    "svg": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag%20of%20Saint-Pierre%20and%20Miquelon.svg",
+    "alt": "Flag of Saint Pierre and Miquelon"
+  },
+  "facts": {
+    "Capital": "Saint-Pierre",
+    "Continent": "North America",
+    "Population": "5,974",
+    "Area": "242 km²",
+    "Languages": "French",
+    "Currency": "euro",
+    "Time zones": "UTC−03:00",
+    "Calling code": "+508"
+  },
+  "map": "https://www.openstreetmap.org/?mlat=46.85&mlon=-56.3#map=5/46.85/-56.3",
+  "center": [
+    46.85,
+    -56.3
+  ],
+  "neighbours": [
+    {
+      "code": "CA",
+      "name": "Canada"
+    }
+  ],
+  "capital": {
+    "name": "Saint-Pierre",
+    "lat": 46.777777777,
+    "lon": -56.177777777,
+    "tz": "America/Miquelon"
+  },
+  "hello": {
+    "text": "Bonjour",
+    "lang": "French"
+  },
+  "weather": {
+    "source": "MET Norway",
+    "hours": [
+      [
+        "2026-12-23T23",
+        0,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-24T00",
+        -1,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-24T01",
+        -1,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-24T02",
+        -1,
+        "fair_night"
+      ],
+      [
+        "2026-12-24T03",
+        -2,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-24T04",
+        -2,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-24T05",
+        -2,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-24T06",
+        -3,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-24T07",
+        -3,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-24T08",
+        -3,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-24T09",
+        -3,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-24T10",
+        -3,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-24T11",
+        -3,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-24T12",
+        -3,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-24T13",
+        -3,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-24T14",
+        -3,
+        "fair_day"
+      ],
+      [
+        "2026-12-24T15",
+        -2,
+        "fair_day"
+      ],
+      [
+        "2026-12-24T16",
+        -2,
+        "fair_day"
+      ],
+      [
+        "2026-12-24T17",
+        -2,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-24T18",
+        -1,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-24T19",
+        -1,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-24T20",
+        0,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-24T21",
+        1,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-24T22",
+        1,
+        "cloudy"
+      ],
+      [
+        "2026-12-24T23",
+        1,
+        "cloudy"
+      ],
+      [
+        "2026-12-25T00",
+        1,
+        "cloudy"
+      ],
+      [
+        "2026-12-25T01",
+        1,
+        "cloudy"
+      ],
+      [
+        "2026-12-25T02",
+        2,
+        "cloudy"
+      ],
+      [
+        "2026-12-25T03",
+        2,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-25T04",
+        2,
+        "cloudy"
+      ],
+      [
+        "2026-12-25T05",
+        2,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-25T06",
+        2,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-25T07",
+        3,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-25T08",
+        3,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-25T09",
+        3,
+        "cloudy"
+      ],
+      [
+        "2026-12-25T10",
+        4,
+        "cloudy"
+      ],
+      [
+        "2026-12-25T11",
+        4,
+        "cloudy"
+      ],
+      [
+        "2026-12-25T12",
+        5,
+        "cloudy"
+      ],
+      [
+        "2026-12-25T13",
+        5,
+        "cloudy"
+      ],
+      [
+        "2026-12-25T14",
+        5,
+        "cloudy"
+      ],
+      [
+        "2026-12-25T15",
+        5,
+        "cloudy"
+      ],
+      [
+        "2026-12-25T16",
+        5,
+        "cloudy"
+      ],
+      [
+        "2026-12-25T17",
+        5,
+        "cloudy"
+      ],
+      [
+        "2026-12-25T18",
+        5,
+        "lightrain"
+      ],
+      [
+        "2026-12-25T19",
+        6,
+        "cloudy"
+      ],
+      [
+        "2026-12-25T20",
+        6,
+        "cloudy"
+      ],
+      [
+        "2026-12-25T21",
+        6,
+        "cloudy"
+      ],
+      [
+        "2026-12-25T22",
+        6,
+        "cloudy"
+      ]
+    ]
+  },
+  "summary": {
+    "extract": "Saint Pierre and Miquelon, officially the Territorial Collectivity of Saint Pierre and Miquelon, is a self-governing territorial overseas collectivity of France in the northwestern Atlantic Ocean, located off the Canadian island of Newfoundland. Saint Pierre and Miquelon is an archipelago of eight islands, covering 242 km2 (93 sq mi) of land. It had an estimated population of 5,513 in 2026 and its residents are French citizens; they elect their own deputy to the National Assembly and participate in senatorial and presidential elections.",
+    "url": "https://en.wikipedia.org/wiki/Saint_Pierre_and_Miquelon"
+  },
+  "history": {
+    "title": "History of Saint Pierre and Miquelon",
+    "paragraphs": [
+      "The history of Saint Pierre and Miquelon is one of early settlement by Europeans taking advantage of the rich fishing grounds near Saint-Pierre and Miquelon, and is characterized by periods of conflict between the French and British.",
+      "There is evidence of prehistoric native inhabitants on the islands, but there is no record of native inhabitants at the time of European exploration. Europeans began to regularly visit from the early 16th century and their settlements are some of the oldest in the Americas. At first, Basque fishermen only visited the islands seasonally during the fishing season, but by the mid-17th century, permanent French residences existed on the islands.",
+      "From the end of the 17th century, English attacks led to the island's French settlers abandoning Saint Pierre and Miquelon, and the British took possession from 1713 to 1763. France eventually reclaimed them, and French settlers returned to live peacefully for 15 years. France joining the American Revolutionary War against Britain led to a British attack and the deportation of the French settlers. Possession of Saint Pierre and Miquelon passed back and forth between France and Great Britain for the next 38 years, as the islands experienced continued invasions from both countries, voluntary or forced removal of the island's residents, and upheaval associated with the French Revolution.",
+      "France finally reclaimed the islands after Napoleon's second abdication in 1815, and there followed 70 years of prosperity for the French fishing industry and residents. However, political and economic changes led to a slow decline of the fishing industry after the late 19th century. There was a short 13-year economic boom on the island associated with the period of Prohibition in the United States, when Saint Pierre and Miquelon were prominent bases for alcohol smuggling. This boom ended with the end of Prohibition in 1933, and the economy sank into depression.",
+      "The islands were an overseas territory of the Nazi-controlled regime of Vichy France after the fall of France in World War II, and were liberated a year and a half later by Free French forces in 1941. After the war, the fishing industry continued to languish, and now fish stocks have fallen so low that fishing is severely restricted. Saint Pierre and Miquelon are now trying to diversify their economy into tourism and other areas."
+    ],
+    "url": "https://en.wikipedia.org/wiki/History_of_Saint_Pierre_and_Miquelon"
+  },
+  "news": {
+    "local": {
+      "label": "No recent headlines found",
+      "items": []
+    },
+    "international": {
+      "label": "No recent headlines found",
+      "items": []
+    }
+  }
+}
