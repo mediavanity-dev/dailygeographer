@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updated": "2026-12-23T03:06:55.668Z",
+  "updated": "2026-12-23T05:54:50.441Z",
   "qid": "Q45",
   "name": "Portugal",
   "status": "UN member state",
@@ -44,16 +44,6 @@
   "weather": {
     "source": "MET Norway",
     "hours": [
-      [
-        "2026-12-23T03",
-        14,
-        "clearsky_night"
-      ],
-      [
-        "2026-12-23T04",
-        13,
-        "clearsky_night"
-      ],
       [
         "2026-12-23T05",
         13,
@@ -283,6 +273,16 @@
         "2026-12-25T02",
         10,
         "clearsky_night"
+      ],
+      [
+        "2026-12-25T03",
+        10,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-25T04",
+        9,
+        "clearsky_night"
       ]
     ]
   },
@@ -364,7 +364,7 @@
       ]
     },
     "international": {
-      "label": "Last 24 hours",
+      "label": "Last 7 days",
       "items": [
         {
           "title": "18 of the best family villa holidays in Europe for 2027",
@@ -435,13 +435,6 @@
           "lang": "Portuguese (Europe)"
         },
         {
-          "title": "Hospitais privados multados em 133 milhões de euros pela Autoridade da Concorrência",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVTZBWG01U3V3elQ0U1pHam1DS1lGZVFpYTFFUXA4RDJfVkZBMnBXQm43dUpmcjgzN0hLU3ZyTkdjRzBnZzVWeTlhRFl3U1VGUm95SGpLWC1qSEhCNzV1SUdJd1g3R1ZncE9ZMHBpVjZGb1FBLURkbmktOElhT05LLXNfVzVaTVlTdUw3N2JzcmQ1MlhOSGViWTNWUDIydGJ2S2R1dGo5eXBMeUpnZlNrYldXTGg1clB3aEJoUDBZMDRBcGs?oc=5",
-          "source": "rtp.pt",
-          "date": "2026-12-22T21:01:07.000Z",
-          "lang": "Portuguese (Europe)"
-        },
-        {
           "title": "Seguro decide Orçamento “hoje ou amanhã” e elogia projectos de habitação em Oeiras",
           "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbk1neC0tTldZN2RmU1JPOXk2RFVETk1QWDF4TFQ4clhualNGaHJOMTRtNHQ4ZWh1MzY2RDdIYWh1Mjlld202MmVxelgxV21NVUxKS1BnMU1uOFV2U3Nrd2g0ZndGckJmWWZxSkcwM2E3WTJvMV8weVJIUE9feXRxYkU1NDBla3lXZ195YnVjMzRuX2tXTXpBWXlkbURUYTZFajd5UlJJUWI1ZnN2Rkx5Mlp2Xy1KQVQ2NkhLUXdXTWVibjloNUNr?oc=5",
           "source": "publico.pt",
@@ -456,13 +449,6 @@
           "lang": "Portuguese (Europe)"
         },
         {
-          "title": "Catherine Pollard será a primeira mulher a liderar a ONU, ainda que de forma interina",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQzY2TEhxbTU5QzBHeDlEbUNIaUgwTmU0SUIyX1FTS2dKOHdDdmR4S1Z5bThWYzA1MXNpd3dFY1BHUGFaZVFxTE5IeTdpVkM3RHRrR0V0ZzNwMzRJWWdwc2VsRGFhVGZSaGdFQkUwcHdMYWRyaXVDUVE3cmw4czNBdnREZGR1WDB4TjRaOURqX0NBZHdBSkhRYllHQ2RtX0FrYUs1RHBiWWlleE5wTmlWWVlScl9WVUI2clM4Rm9R?oc=5",
-          "source": "publico.pt",
-          "date": "2026-12-22T14:54:58.000Z",
-          "lang": "Portuguese (Europe)"
-        },
-        {
           "title": "\"Burro que nem uma porta\": PS exige afastamento de diretor da Câmara de Braga por insultos a Seguro",
           "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQeno4TER2RTRNUlAtVUZCNVBtRzJxeW5jRzFmSHpGYTNlOVFtUjZUbHNDS1ZhMGNJeFBtaGRUM3ZiZ1cxeUx5bExoUGlyaldTRF8tVkc0azY0YWc1YXhtbHlFNE9MRW9uTEtOT081cDdlUUI1Y3Rha3FVanIzNXNPY3FuY1FLX3diUXpwdldOZE96eTJsZkhCTnhialJYWkZGMThiRjJCWi1sYTV3Tmt2WVhhLUVHR0ZCWmk0bkZoT1RNWGZKNjFIbmVtMnM3MzNtX1JCVzVzV3fSAccBQVVfeXFMTzBxYVBnZUdQX2FsdUE2X2RoQS1yRGFyRm1aOFJOclJlc3M1S0pIbXFKV3ZYMVpTVjJLT3pZXzdYNDhXbi04X3BWVUltU1B2MzFSWlJnMGJxbF9mdV9CYVUwaWtSVWdXU0lYYUpJbl91Y0kzTndyYUtlblVLbmF5cmhGWjNHcXByRldCbzdzaGpxc1pQQnRQSTBQbE5iTlM5ckt0aWNLOEFJT2NvYmg1RW90cVRmS0VLUjhLWmxsc1NqakxvQWpwNA?oc=5",
           "source": "tsf.pt",
@@ -470,10 +456,24 @@
           "lang": "Portuguese (Europe)"
         },
         {
-          "title": "PS quer ouvir ministros da Administração Interna, Justiça, PSP e PJ sobre repórter detido",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMjE2S0NUWG5nSXlfLUhZRXZ2SEtxTk9lREZkWnBvbG9qc2MxMUhZODBJM1BpX1djOS0tdVVXemJreHdrVTJYU1BFZ21hWFVuOXpCcEp5TEQ4NmpZUm5lcWxVeC1BTHNneDcyLW9OT3VSLUNRc3NYYUdKZi14Q1ZFcGxoaEZkVXpDUlhPcko0VkdaX182LUl2aFFtcm05TldvTmdTY1N0SGRUbEZRQmU5VlJEanJVSXRFcFNlREhUb3JIaS1uN1JoSGln0gG6AUFVX3lxTE9ieG1Hb1ZON3J0dks5WG9taVpvTTBoazAyNW5TOHJ5a0p5cDlFZzRiOWFsa0Zsa2JGaHRLaWZJUmJQYURDQ3kxQkV4amVWSHY2Q19waEh0My1tRjYyYUlKbkpCMTNXTW1ZdHJuQlJNRGFaWlNsOUZxLUE4U1RVUW5od0ZkbHpsbzQ4X2xOUXFJZVAyMWZWazA5NHpRTHBpZ2tZR0pnekdrME9GOFN3dDZvLU5jcEg1MmVFdw?oc=5",
-          "source": "jn.pt",
-          "date": "2026-12-21T22:38:00.000Z",
+          "title": "Montenegro defende \"esclarecimento cabal\" e eventuais responsabilidades por detenção de repórter",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQQmhCQTZwWXZWV2oxNHFsdTJ6cmZRQWNIZTNoMWI2VWFwV0pmcE5tRzZOazIzdE9RaUNhRC1zS2NUUkVtckNzZEdibE9qb095akNVTDI0V0xTSFJPRkd3d3dNREgweHo5Q0RHSjlITld5TFpUcmRocmZRVm9IT2F1MG14Zzl5MHZ3dUpsZ19QTlViT2daUUVfYzdfZ3h3Z21YcXVMMzNqTk9HdEZFdW5xN0pBdXpTZXZpQWZpTWtMWGNpSHo1Qld4NVBDbzRRUWFnM180VUZqQQ?oc=5",
+          "source": "rtp.pt",
+          "date": "2026-12-22T13:54:24.000Z",
+          "lang": "Portuguese (Europe)"
+        },
+        {
+          "title": "Comunicado do Conselho de Ministros de 21 de dezembro de 2026",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQdEtQWDdPWFBaRjVwa1hzaC1YSm1oRjRqejFTVE5ZLWhqODFKR1pnUk1tN3E4SW53VUJTRmcxenNCT0ppOUtNSy1EMXpleHVRazliYUREMVJqR05tWkl5YXhtbHFGWHc0TGVMaVNXTnV1VGs5dzBhVzhPejR5aDQ5T3FnNkFGdEhwM3pfUFZlcThPbS1IZXZvWjExQzQ1Z25pekxUSlRlSnRxOWZ4T184Q0tGUndzeFdTc1lfU1BSUjFMZ3M1YmZyWU1DWnc1SW1Y?oc=5",
+          "source": "portugal.gov.pt",
+          "date": "2026-12-22T07:50:47.000Z",
+          "lang": "Portuguese (Europe)"
+        },
+        {
+          "title": "Hospitais privados multados em 133 milhões de euros pela Autoridade da Concorrência",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVTZBWG01U3V3elQ0U1pHam1DS1lGZVFpYTFFUXA4RDJfVkZBMnBXQm43dUpmcjgzN0hLU3ZyTkdjRzBnZzVWeTlhRFl3U1VGUm95SGpLWC1qSEhCNzV1SUdJd1g3R1ZncE9ZMHBpVjZGb1FBLURkbmktOElhT05LLXNfVzVaTVlTdUw3N2JzcmQ1MlhOSGViWTNWUDIydGJ2S2R1dGo5eXBMeUpnZlNrYldXTGg1clB3aEJoUDBZMDRBcGs?oc=5",
+          "source": "rtp.pt",
+          "date": "2026-12-22T21:01:07.000Z",
           "lang": "Portuguese (Europe)"
         },
         {
