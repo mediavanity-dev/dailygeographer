@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updated": "2026-12-23T05:54:50.441Z",
+  "updated": "2026-12-23T13:39:36.269Z",
   "qid": "Q45",
   "name": "Portugal",
   "status": "UN member state",
@@ -45,46 +45,6 @@
     "source": "MET Norway",
     "hours": [
       [
-        "2026-12-23T05",
-        13,
-        "clearsky_night"
-      ],
-      [
-        "2026-12-23T06",
-        13,
-        "clearsky_night"
-      ],
-      [
-        "2026-12-23T07",
-        13,
-        "clearsky_night"
-      ],
-      [
-        "2026-12-23T08",
-        12,
-        "clearsky_day"
-      ],
-      [
-        "2026-12-23T09",
-        12,
-        "fair_day"
-      ],
-      [
-        "2026-12-23T10",
-        12,
-        "clearsky_day"
-      ],
-      [
-        "2026-12-23T11",
-        13,
-        "partlycloudy_day"
-      ],
-      [
-        "2026-12-23T12",
-        14,
-        "partlycloudy_day"
-      ],
-      [
         "2026-12-23T13",
         15,
         "partlycloudy_day"
@@ -92,7 +52,7 @@
       [
         "2026-12-23T14",
         16,
-        "fair_day"
+        "clearsky_day"
       ],
       [
         "2026-12-23T15",
@@ -101,7 +61,7 @@
       ],
       [
         "2026-12-23T16",
-        15,
+        16,
         "clearsky_day"
       ],
       [
@@ -122,12 +82,12 @@
       [
         "2026-12-23T20",
         13,
-        "clearsky_night"
+        "partlycloudy_night"
       ],
       [
         "2026-12-23T21",
-        12,
-        "clearsky_night"
+        13,
+        "fair_night"
       ],
       [
         "2026-12-23T22",
@@ -137,7 +97,7 @@
       [
         "2026-12-23T23",
         11,
-        "fair_night"
+        "clearsky_night"
       ],
       [
         "2026-12-24T00",
@@ -146,18 +106,18 @@
       ],
       [
         "2026-12-24T01",
-        10,
-        "partlycloudy_night"
+        11,
+        "fair_night"
       ],
       [
         "2026-12-24T02",
         10,
-        "fair_night"
+        "clearsky_night"
       ],
       [
         "2026-12-24T03",
         10,
-        "clearsky_night"
+        "fair_night"
       ],
       [
         "2026-12-24T04",
@@ -197,22 +157,22 @@
       [
         "2026-12-24T11",
         12,
-        "clearsky_day"
+        "fair_day"
       ],
       [
         "2026-12-24T12",
-        14,
+        13,
         "clearsky_day"
       ],
       [
         "2026-12-24T13",
-        15,
-        "clearsky_day"
+        14,
+        "partlycloudy_day"
       ],
       [
         "2026-12-24T14",
-        16,
-        "clearsky_day"
+        15,
+        "partlycloudy_day"
       ],
       [
         "2026-12-24T15",
@@ -251,7 +211,7 @@
       ],
       [
         "2026-12-24T22",
-        12,
+        11,
         "clearsky_night"
       ],
       [
@@ -276,13 +236,53 @@
       ],
       [
         "2026-12-25T03",
-        10,
+        9,
         "clearsky_night"
       ],
       [
         "2026-12-25T04",
         9,
         "clearsky_night"
+      ],
+      [
+        "2026-12-25T05",
+        9,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-25T06",
+        9,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-25T07",
+        9,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-25T08",
+        9,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-25T09",
+        10,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-25T10",
+        10,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-25T11",
+        12,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-25T12",
+        14,
+        "fair_day"
       ]
     ]
   },
@@ -428,59 +428,59 @@
       "label": "Top stories, PT:pt-150 edition",
       "items": [
         {
-          "title": "Ciberataques: ativado Gabinete de Crise em modo alerta por \"agravamento significativo\" na cibersegurança",
-          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPUzlQcFhLRWdoOFR4eE9VdHUzVlFjQUlybnlCNlpKOS1zaERwM1JValJ0OGJGOXJhUEdEUElMRFdWR3plWkxDS2Yta01UN2NoNEM0T2tFMkhHZWNTZkVRVEZQM3BCYnFpZjJ0ODRMQWxjOUdRS3B3RjFnNFM5X0dpMEJYN2I3Mzc5SEcyQjUwa0xqdUMyVTBNSktqOGs2WWROZHlJeTlyZFJpREo2V01pNTkwRDJCeXNZejZ6Q1ptWlFLZlFCaHZLUjBkSDdISW55R2JlVGR3ZXNJcUltNTI5U3hXRTdZTURoSHRZLQ?oc=5",
+          "title": "\"Um inferno na Terra\": bombardeamentos russos incessantes devastaram uma das maiores cidades da Ucrânia",
+          "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOM2NJamFuWDIzTTFHRFBTMlFGSzRtUFg0SV9vbVUxdXdzM2k1NlQxbDU0djVUN1FBRExDWmNnd0hJcjNBTUNMeWlKcExHNXBseGlydWxhZWVWbktNRlY5XzVqRkt0dmRhMmtHX1RtcXpHQ0JqY0lTQXB0LUV0TDhQSU55V0pHTzQyOWV4SkN0ZVk1X3ZoamJqd2hsZWY5SWV1OU40bWNCMkg5UkxiZzZHTm0xSVVERXBIMklOZnMyZDhxdjJrNUZSMVZuSXplT2lfalpCVU0tM2ZuenY3ZHNOLUVOQng4SW0zTEJuUjdnODRQSm5ZSFFlNDJqbWVnUncxYVBuUg?oc=5",
+          "source": "cnnportugal.iol.pt",
+          "date": "2026-12-23T08:37:41.000Z",
+          "lang": "Portuguese (Europe)"
+        },
+        {
+          "title": "Especialistas lamentam falta de investimento na cibersegurança e alertam para sistemas informáticos obsoletos",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOblB2ajJWUzFpRGFPRWk1OVVQMldkM29OVFFxdlNtblVRc3lVX0h5ZnlOblRNY0FCcTloSmgtTVJhTW1NdTZzQ2RTUWpDZmUtd091V2xleDhOdzNwSUNZYnlRVzczUGdtTzBNSkJQZkwwYm1uMlQ4Tm15cURxZXBFYllTcXJ4OVJaOG55VFgyR1RsZWRneTVDUGx0QldpUXdtcHhENVlhTHhOVWxjT0k0dTV1OE5NVkNNdzg3aDgtanhKVW16STZhZTBLZXVrRFlIQm5UT1FPbTI1d01qY212LTdsSktPUQ?oc=5",
+          "source": "rtp.pt",
+          "date": "2026-12-23T10:40:28.000Z",
+          "lang": "Portuguese (Europe)"
+        },
+        {
+          "title": "Seguro já decidiu sobre Orçamento. Anúncio esperado para esta quarta-feira",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUVR4MWtvb3l2YWlGTm1uRHU0ZTdTUkNZZVp1cWN3ZGFKX0NDQXJsdE9DeWY5OTlCa2tzOGlKRzRGdWxOX3EzVDNtVk5Kb2NEdDZWMXl6R250dUhwVDV1WnZpZTVjUVZoVk1TZEFoSnVwYTdDY2NvS19sSHdmb2w4TUhxc0E1OEVOTUV1QnhBdmplcndGalRyS0lUQkVidUJuam1MR2pHeHZmblBxaWg4XzFRR1k5Q0NaWS0w?oc=5",
+          "source": "rtp.pt",
+          "date": "2026-12-23T07:40:16.000Z",
+          "lang": "Portuguese (Europe)"
+        },
+        {
+          "title": "Diretor da Câmara de Braga que insultou Seguro apresenta pedido de exoneração de funções",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVVVMaGFuSUMtVU5kbGR1cldBT29JZU1nMm80NTZOZ3hoWGpiQWRxS2QwNnBrOEwxWTJPczhEeVVaVGtCNUhKWlBwSzRrRTRYLU5yM1A3eWIyU3NpazhneUtZam9ZTXlnenE4UWwxZVp5MEpldVAxeElYR3VuV3hybENqR1VXaWlBU1dyX2JhV1loRDlJMndOQm1GQ3Nob1Njak9iZG1qSktrUGZfNWI5UmhYd1NtN0FyMVRFUnltVVVRWHEtWHVPYg?oc=5",
+          "source": "cmjornal.pt",
+          "date": "2026-12-23T11:56:00.000Z",
+          "lang": "Portuguese (Europe)"
+        },
+        {
+          "title": "Concorrência multa em 133 ME hospitais privados por concertação nas negociações com ADSE",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZ1oxam9HYXBKZlJnSzU1RUdUVldlYUZRbkRnWE9jajA0Vm5PdkpBbkMxaDN5TkpVNG8yRTNPenYxYmdxN1NYNzNrWXpvMk4xSS1sV0thZUZWNFdYdllBYmlxVGlYWVhpc2UxZGxYb05nc3NWUGt3LVA5emZCcnhnb2p1UVgyYmotVzBydkxCaGhLVTZNeWcwdFh6VG9JQ2xNZTBOeGxqWnRmUHpMdFpiS2JEazFKMnZxWWs2TFV4X2VONWhmTHFGQnI3b056Nm5NODdZ?oc=5",
           "source": "expresso.pt",
-          "date": "2026-12-22T17:32:29.000Z",
+          "date": "2026-12-22T22:24:51.000Z",
           "lang": "Portuguese (Europe)"
         },
         {
-          "title": "Seguro decide Orçamento “hoje ou amanhã” e elogia projectos de habitação em Oeiras",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbk1neC0tTldZN2RmU1JPOXk2RFVETk1QWDF4TFQ4clhualNGaHJOMTRtNHQ4ZWh1MzY2RDdIYWh1Mjlld202MmVxelgxV21NVUxKS1BnMU1uOFV2U3Nrd2g0ZndGckJmWWZxSkcwM2E3WTJvMV8weVJIUE9feXRxYkU1NDBla3lXZ195YnVjMzRuX2tXTXpBWXlkbURUYTZFajd5UlJJUWI1ZnN2Rkx5Mlp2Xy1KQVQ2NkhLUXdXTWVibjloNUNr?oc=5",
+          "title": "Governo dá mais três meses às ULS para adaptarem contratos aos novos valores a pagar a tarefeiros",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPcWI2eGtSVk1FRkI2Znh2eVEzdmxPQWRBa1pQRWluTkVrWFlRdmpMRS1hTmdTYjI4azRkVUh6TEs5THlpNkJnLWpBQnNoWHpyT1FVZU42VnV6a3FjMlh6ZHR4ZzZsUTVDR2JHbFhjQ21TbFFXY3ZFakM2MVBTaEFUVm9aZDFiV3QxcU9ESnJPcFQxYzZwNmxjaFFQVmxYRk5NQ1NxM0xzV2tVM2FxRFJDQWN1Nm5XaE91ZjdkRUlGS2pla2s5bks3QVMxeG9fdw?oc=5",
           "source": "publico.pt",
-          "date": "2026-12-22T18:25:00.000Z",
+          "date": "2026-12-23T07:24:00.000Z",
           "lang": "Portuguese (Europe)"
         },
         {
-          "title": "\"Quis armar-me em engraçado\": polícias condenados por tortura no Rato justificam agressões com imaturidade",
-          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQaWtLcjhNYzNiaElXMFY1Z0s2T1NmWnNCQk8zRllOdWl3b2NWNGVRM3dXUWFKRDk1X0tpMkpEVzlWTlNUSGtJWW5UQi1zZF9SeE9UMWZSeXA4TWc0M1ktaTdIMVJUX0hvUTB2NGpJdXRvQ0hXNEdGdjhBeGdiLTRBQUZFQmpIMXZZR2pRZUxXNjZLWUFoR2h5NkhOVGxVakpfZ0hWbC1MejdxRFl6djBWVU13TmdGOGJBeHI0Nll3NkFBakJ2YnR0eUFwU3g5WEc5SkJTaTBNOEZNcUp3NVZxTzZqZDBNRmhRWlo4eEROT1E?oc=5",
-          "source": "sicnoticias.pt",
-          "date": "2026-12-22T19:46:58.000Z",
+          "title": "Trabalhadores com corte de milhares de euros no apoio salarial da Segurança Social",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVm1kWmZaSi13XzI5cThzbXJra3dLbU1EcDJWbllIWjQ1LUNpOHhUVmtPcXVQLUVXc3NoVTdONFJzdmFXenhEai1ISGhlSExLYlhNVHlzUmJuNFJuRnVCSF96ZV9NbmlLb0RhcDBCZWFVRi1idXEyWVV3VDVVT0lsREk0MnJvd1lYdmtoNXpSdGhWc01GYUNGb2dJLXVfWC0yRERkVkFJb1Y3LTQtTWstb2t0d2ZpSzdRaExaQmxVMFFObkE?oc=5",
+          "source": "jn.pt",
+          "date": "2026-12-23T07:04:00.000Z",
           "lang": "Portuguese (Europe)"
         },
         {
-          "title": "\"Burro que nem uma porta\": PS exige afastamento de diretor da Câmara de Braga por insultos a Seguro",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQeno4TER2RTRNUlAtVUZCNVBtRzJxeW5jRzFmSHpGYTNlOVFtUjZUbHNDS1ZhMGNJeFBtaGRUM3ZiZ1cxeUx5bExoUGlyaldTRF8tVkc0azY0YWc1YXhtbHlFNE9MRW9uTEtOT081cDdlUUI1Y3Rha3FVanIzNXNPY3FuY1FLX3diUXpwdldOZE96eTJsZkhCTnhialJYWkZGMThiRjJCWi1sYTV3Tmt2WVhhLUVHR0ZCWmk0bkZoT1RNWGZKNjFIbmVtMnM3MzNtX1JCVzVzV3fSAccBQVVfeXFMTzBxYVBnZUdQX2FsdUE2X2RoQS1yRGFyRm1aOFJOclJlc3M1S0pIbXFKV3ZYMVpTVjJLT3pZXzdYNDhXbi04X3BWVUltU1B2MzFSWlJnMGJxbF9mdV9CYVUwaWtSVWdXU0lYYUpJbl91Y0kzTndyYUtlblVLbmF5cmhGWjNHcXByRldCbzdzaGpxc1pQQnRQSTBQbE5iTlM5ckt0aWNLOEFJT2NvYmg1RW90cVRmS0VLUjhLWmxsc1NqakxvQWpwNA?oc=5",
-          "source": "tsf.pt",
-          "date": "2026-12-22T18:30:00.000Z",
-          "lang": "Portuguese (Europe)"
-        },
-        {
-          "title": "Montenegro defende \"esclarecimento cabal\" e eventuais responsabilidades por detenção de repórter",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQQmhCQTZwWXZWV2oxNHFsdTJ6cmZRQWNIZTNoMWI2VWFwV0pmcE5tRzZOazIzdE9RaUNhRC1zS2NUUkVtckNzZEdibE9qb095akNVTDI0V0xTSFJPRkd3d3dNREgweHo5Q0RHSjlITld5TFpUcmRocmZRVm9IT2F1MG14Zzl5MHZ3dUpsZ19QTlViT2daUUVfYzdfZ3h3Z21YcXVMMzNqTk9HdEZFdW5xN0pBdXpTZXZpQWZpTWtMWGNpSHo1Qld4NVBDbzRRUWFnM180VUZqQQ?oc=5",
-          "source": "rtp.pt",
-          "date": "2026-12-22T13:54:24.000Z",
-          "lang": "Portuguese (Europe)"
-        },
-        {
-          "title": "Comunicado do Conselho de Ministros de 21 de dezembro de 2026",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQdEtQWDdPWFBaRjVwa1hzaC1YSm1oRjRqejFTVE5ZLWhqODFKR1pnUk1tN3E4SW53VUJTRmcxenNCT0ppOUtNSy1EMXpleHVRazliYUREMVJqR05tWkl5YXhtbHFGWHc0TGVMaVNXTnV1VGs5dzBhVzhPejR5aDQ5T3FnNkFGdEhwM3pfUFZlcThPbS1IZXZvWjExQzQ1Z25pekxUSlRlSnRxOWZ4T184Q0tGUndzeFdTc1lfU1BSUjFMZ3M1YmZyWU1DWnc1SW1Y?oc=5",
-          "source": "portugal.gov.pt",
-          "date": "2026-12-22T07:50:47.000Z",
-          "lang": "Portuguese (Europe)"
-        },
-        {
-          "title": "Hospitais privados multados em 133 milhões de euros pela Autoridade da Concorrência",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVTZBWG01U3V3elQ0U1pHam1DS1lGZVFpYTFFUXA4RDJfVkZBMnBXQm43dUpmcjgzN0hLU3ZyTkdjRzBnZzVWeTlhRFl3U1VGUm95SGpLWC1qSEhCNzV1SUdJd1g3R1ZncE9ZMHBpVjZGb1FBLURkbmktOElhT05LLXNfVzVaTVlTdUw3N2JzcmQ1MlhOSGViWTNWUDIydGJ2S2R1dGo5eXBMeUpnZlNrYldXTGg1clB3aEJoUDBZMDRBcGs?oc=5",
-          "source": "rtp.pt",
-          "date": "2026-12-22T21:01:07.000Z",
-          "lang": "Portuguese (Europe)"
-        },
-        {
-          "title": "Papa Leão XIV vem a Portugal em 2027. Igreja portuguesa aponta para visita entre 10 e 14 de junho",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNS1NwdnltOXEwclZhLXN0V2E3SklZb2hpMDhGbERqTnNHSC1ieVFKSWdGT3RVSlpvMXhxa2JCYXd2NklEaTFOa1l6Wkd6LW1UMWZyXzZYcnV6NGlpeXlnY2VkdDN1Mmc1Q3BIRmJBbjlKWGV5bHVEZHZmeWZEdTlJLXZaR1d1SFduaUNQeWNhWnpKWE8wc00tSTd4dF8xLUpMaTBLS3ZrWUFpUnFJQ0twNURLVzFqa09kdVpqdnpqei1QTzNLc1VIY0pxOA?oc=5",
+          "title": "Espanha. Cayetana Álvarez de Toledo vai presidir ao Congresso dos Deputados após acordo do PP com o Vox",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNa1ZGN0tuREUxVFRPaGdITnk2R3F1bmRCcEFaZWl1SkVtVUlibGVzX284TERmNnRmLVZrRWRfeG8wU2VDR09jdDVhUUxVa3FGX1Zsa3EtRUlrc1MydngzOGc1RkV0VldRTzhrVlA5dWU1UG9OVngzM1FET2FNTXgwU1ZmNm9LQ0dkVGl4alp5VFBnWVJVVlFCeFJSWTBVUGtJcDlmMU44XzNEVkp5elVPVk5ManNiQ3RMeVEwVTVWcExRYWVSbWh3SXhyQXpOLWxhcnc?oc=5",
           "source": "observador.pt",
-          "date": "2026-12-21T23:43:00.000Z",
+          "date": "2026-12-22T22:44:00.000Z",
           "lang": "Portuguese (Europe)"
         }
       ]
