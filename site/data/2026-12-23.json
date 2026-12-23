@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updated": "2026-12-22T23:10:00.536Z",
+  "updated": "2026-12-23T03:06:55.668Z",
   "qid": "Q45",
   "name": "Portugal",
   "status": "UN member state",
@@ -45,26 +45,6 @@
     "source": "MET Norway",
     "hours": [
       [
-        "2026-12-22T23",
-        14,
-        "clearsky_night"
-      ],
-      [
-        "2026-12-23T00",
-        14,
-        "clearsky_night"
-      ],
-      [
-        "2026-12-23T01",
-        14,
-        "clearsky_night"
-      ],
-      [
-        "2026-12-23T02",
-        14,
-        "clearsky_night"
-      ],
-      [
         "2026-12-23T03",
         14,
         "clearsky_night"
@@ -86,7 +66,7 @@
       ],
       [
         "2026-12-23T07",
-        12,
+        13,
         "clearsky_night"
       ],
       [
@@ -97,7 +77,7 @@
       [
         "2026-12-23T09",
         12,
-        "clearsky_day"
+        "fair_day"
       ],
       [
         "2026-12-23T10",
@@ -107,7 +87,7 @@
       [
         "2026-12-23T11",
         13,
-        "fair_day"
+        "partlycloudy_day"
       ],
       [
         "2026-12-23T12",
@@ -122,7 +102,7 @@
       [
         "2026-12-23T14",
         16,
-        "clearsky_day"
+        "fair_day"
       ],
       [
         "2026-12-23T15",
@@ -131,7 +111,7 @@
       ],
       [
         "2026-12-23T16",
-        16,
+        15,
         "clearsky_day"
       ],
       [
@@ -141,7 +121,7 @@
       ],
       [
         "2026-12-23T18",
-        15,
+        14,
         "clearsky_night"
       ],
       [
@@ -172,7 +152,7 @@
       [
         "2026-12-24T00",
         11,
-        "fair_night"
+        "partlycloudy_night"
       ],
       [
         "2026-12-24T01",
@@ -182,12 +162,12 @@
       [
         "2026-12-24T02",
         10,
-        "partlycloudy_night"
+        "fair_night"
       ],
       [
         "2026-12-24T03",
         10,
-        "partlycloudy_night"
+        "clearsky_night"
       ],
       [
         "2026-12-24T04",
@@ -196,7 +176,7 @@
       ],
       [
         "2026-12-24T05",
-        10,
+        9,
         "clearsky_night"
       ],
       [
@@ -217,7 +197,7 @@
       [
         "2026-12-24T09",
         9,
-        "fair_day"
+        "clearsky_day"
       ],
       [
         "2026-12-24T10",
@@ -237,32 +217,32 @@
       [
         "2026-12-24T13",
         15,
-        "fair_day"
+        "clearsky_day"
       ],
       [
         "2026-12-24T14",
         16,
-        "partlycloudy_day"
+        "clearsky_day"
       ],
       [
         "2026-12-24T15",
         16,
-        "partlycloudy_day"
+        "clearsky_day"
       ],
       [
         "2026-12-24T16",
         16,
-        "partlycloudy_day"
+        "clearsky_day"
       ],
       [
         "2026-12-24T17",
         15,
-        "partlycloudy_night"
+        "clearsky_night"
       ],
       [
         "2026-12-24T18",
         14,
-        "fair_night"
+        "clearsky_night"
       ],
       [
         "2026-12-24T19",
@@ -281,7 +261,27 @@
       ],
       [
         "2026-12-24T22",
+        12,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-24T23",
         11,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-25T00",
+        10,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-25T01",
+        10,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-25T02",
+        10,
         "clearsky_night"
       ]
     ]
@@ -428,17 +428,10 @@
       "label": "Top stories, PT:pt-150 edition",
       "items": [
         {
-          "title": "Portugal ativa Gabinete de Crise em modo de alerta perante escalada de ciberataques",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOOWxOU1Fzc2p2TW1lWHdTVG9BVTAyZm1XVUc1RmR0elg3aUQ2WnJEcVJZZm82TmgzNUdJRjVJeTBhSk9ldDJJQ0Q3eVlVa1N1V2t1cFE1MzdyUVNmWXJEYXIxRjFBdHVFbHhsSmZ5QV9Da2JERzViMTJsWDhQSkVMaG1SSHJDY2RLMWNSVmVScExqWXNnVkdTVjdSVW9XdnAxbkRQaHhqcHdpVDUxbGptRDhpYw?oc=5",
-          "source": "sicnoticias.pt",
-          "date": "2026-12-22T17:31:18.000Z",
-          "lang": "Portuguese (Europe)"
-        },
-        {
-          "title": "Seguro decide Orçamento “hoje ou amanhã” e elogia projectos de habitação em Oeiras",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbk1neC0tTldZN2RmU1JPOXk2RFVETk1QWDF4TFQ4clhualNGaHJOMTRtNHQ4ZWh1MzY2RDdIYWh1Mjlld202MmVxelgxV21NVUxKS1BnMU1uOFV2U3Nrd2g0ZndGckJmWWZxSkcwM2E3WTJvMV8weVJIUE9feXRxYkU1NDBla3lXZ195YnVjMzRuX2tXTXpBWXlkbURUYTZFajd5UlJJUWI1ZnN2Rkx5Mlp2Xy1KQVQ2NkhLUXdXTWVibjloNUNr?oc=5",
-          "source": "publico.pt",
-          "date": "2026-12-22T18:25:00.000Z",
+          "title": "Ciberataques: ativado Gabinete de Crise em modo alerta por \"agravamento significativo\" na cibersegurança",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPUzlQcFhLRWdoOFR4eE9VdHUzVlFjQUlybnlCNlpKOS1zaERwM1JValJ0OGJGOXJhUEdEUElMRFdWR3plWkxDS2Yta01UN2NoNEM0T2tFMkhHZWNTZkVRVEZQM3BCYnFpZjJ0ODRMQWxjOUdRS3B3RjFnNFM5X0dpMEJYN2I3Mzc5SEcyQjUwa0xqdUMyVTBNSktqOGs2WWROZHlJeTlyZFJpREo2V01pNTkwRDJCeXNZejZ6Q1ptWlFLZlFCaHZLUjBkSDdISW55R2JlVGR3ZXNJcUltNTI5U3hXRTdZTURoSHRZLQ?oc=5",
+          "source": "expresso.pt",
+          "date": "2026-12-22T17:32:29.000Z",
           "lang": "Portuguese (Europe)"
         },
         {
@@ -449,24 +442,38 @@
           "lang": "Portuguese (Europe)"
         },
         {
-          "title": "Greve de maquinistas da CP volta a parar comboios urbanos de Lisboa",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRVBRVC1wNVpPaGNzWC00aEJQa3RZQXhzZ2NkQXdZeGo0WW83YnNqSktSbFhRbVBzYzJRd18zeUJoaGprYWRmNmN2aGVxOWJXMnBubEFJUDVZYmpDa3Q3NTJsc1lfcWQtNmZpNXpEUDVsQ3p1dkphR0dmaXFZVDc0NEtHeVVSTU45VDd5M1pBWmk4WTFtNlRhNW13cVpUeDJ5TkZCWjNLWWNfYzN2MmFqaGFOcw?oc=5",
-          "source": "rtp.pt",
-          "date": "2026-12-22T13:42:30.000Z",
+          "title": "Seguro decide Orçamento “hoje ou amanhã” e elogia projectos de habitação em Oeiras",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbk1neC0tTldZN2RmU1JPOXk2RFVETk1QWDF4TFQ4clhualNGaHJOMTRtNHQ4ZWh1MzY2RDdIYWh1Mjlld202MmVxelgxV21NVUxKS1BnMU1uOFV2U3Nrd2g0ZndGckJmWWZxSkcwM2E3WTJvMV8weVJIUE9feXRxYkU1NDBla3lXZ195YnVjMzRuX2tXTXpBWXlkbURUYTZFajd5UlJJUWI1ZnN2Rkx5Mlp2Xy1KQVQ2NkhLUXdXTWVibjloNUNr?oc=5",
+          "source": "publico.pt",
+          "date": "2026-12-22T18:25:00.000Z",
           "lang": "Portuguese (Europe)"
         },
         {
-          "title": "ONU vai ser liderada por uma mulher durante dois meses: Catherine Pollard é a escolhida até à eleição de novo secretário-geral",
-          "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQNGpkSVRlX0JvNnRLcHVGLWR1SXZpbVYtSzZKWEhjekRFeVUybVZwNnpRNDZpQTBVS3pwcDRfRHhySkYtd0EybTJLdVFDZWw5dThZNVpxU3k1dTFYRlVCUTJvZGdyQkhJU3VOTXB6a2hPd2I3TF9SaE9tWUF6dFV3NFBwSnJnNF9WX1VEYUNKS1pwLTlDZUtQczFJdEhUTy1KT0lqcVh3SDh5LVpicFRjTGZsRTRhbi1kcHA0a3RnRVJrNk9VaWZYWU42aWFXVDF4YXVtY0ZBTVhaVi03QWF3TllSck8tY2xKdkQ3LWJ3dU1ZSUwzZmQ5dzB3WElHdEpVTHkzaUQ5ZXVwWm8?oc=5",
-          "source": "expresso.pt",
-          "date": "2026-12-21T22:00:36.000Z",
+          "title": "\"Quis armar-me em engraçado\": polícias condenados por tortura no Rato justificam agressões com imaturidade",
+          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQaWtLcjhNYzNiaElXMFY1Z0s2T1NmWnNCQk8zRllOdWl3b2NWNGVRM3dXUWFKRDk1X0tpMkpEVzlWTlNUSGtJWW5UQi1zZF9SeE9UMWZSeXA4TWc0M1ktaTdIMVJUX0hvUTB2NGpJdXRvQ0hXNEdGdjhBeGdiLTRBQUZFQmpIMXZZR2pRZUxXNjZLWUFoR2h5NkhOVGxVakpfZ0hWbC1MejdxRFl6djBWVU13TmdGOGJBeHI0Nll3NkFBakJ2YnR0eUFwU3g5WEc5SkJTaTBNOEZNcUp3NVZxTzZqZDBNRmhRWlo4eEROT1E?oc=5",
+          "source": "sicnoticias.pt",
+          "date": "2026-12-22T19:46:58.000Z",
           "lang": "Portuguese (Europe)"
         },
         {
-          "title": "Diretor de comunicação da Câmara de Braga pede desculpa a Seguro por comentários ofensivos",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNd2k5TTdnaWV3T2hNSmh6YnRsOTQ0STBMcVprOFJKdWtzR3FBaTVNNEJmZk0zUVMyZWk5TVF5c2RpQ3dqY2Q4MFdQeWFLZE92NmFEcjFYdGhfdkNuR3c2bkNNZUFCd3hTR2ljN1RvTDBBWk9vSDNHZ0NzMDBacUJXdTM5VE9kUERZbEpHbHc3bzNxSEEyanJ6N19xZmR1QTBIRGdjVUREVnNlN0VfSVNLSlh1LWpXMlN3Y3hfckx6V1l2OWZrcmJvR1YtWmwyVmdtVVZad0xn?oc=5",
-          "source": "expresso.pt",
-          "date": "2026-12-22T19:51:45.000Z",
+          "title": "Catherine Pollard será a primeira mulher a liderar a ONU, ainda que de forma interina",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQzY2TEhxbTU5QzBHeDlEbUNIaUgwTmU0SUIyX1FTS2dKOHdDdmR4S1Z5bThWYzA1MXNpd3dFY1BHUGFaZVFxTE5IeTdpVkM3RHRrR0V0ZzNwMzRJWWdwc2VsRGFhVGZSaGdFQkUwcHdMYWRyaXVDUVE3cmw4czNBdnREZGR1WDB4TjRaOURqX0NBZHdBSkhRYllHQ2RtX0FrYUs1RHBiWWlleE5wTmlWWVlScl9WVUI2clM4Rm9R?oc=5",
+          "source": "publico.pt",
+          "date": "2026-12-22T14:54:58.000Z",
+          "lang": "Portuguese (Europe)"
+        },
+        {
+          "title": "\"Burro que nem uma porta\": PS exige afastamento de diretor da Câmara de Braga por insultos a Seguro",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQeno4TER2RTRNUlAtVUZCNVBtRzJxeW5jRzFmSHpGYTNlOVFtUjZUbHNDS1ZhMGNJeFBtaGRUM3ZiZ1cxeUx5bExoUGlyaldTRF8tVkc0azY0YWc1YXhtbHlFNE9MRW9uTEtOT081cDdlUUI1Y3Rha3FVanIzNXNPY3FuY1FLX3diUXpwdldOZE96eTJsZkhCTnhialJYWkZGMThiRjJCWi1sYTV3Tmt2WVhhLUVHR0ZCWmk0bkZoT1RNWGZKNjFIbmVtMnM3MzNtX1JCVzVzV3fSAccBQVVfeXFMTzBxYVBnZUdQX2FsdUE2X2RoQS1yRGFyRm1aOFJOclJlc3M1S0pIbXFKV3ZYMVpTVjJLT3pZXzdYNDhXbi04X3BWVUltU1B2MzFSWlJnMGJxbF9mdV9CYVUwaWtSVWdXU0lYYUpJbl91Y0kzTndyYUtlblVLbmF5cmhGWjNHcXByRldCbzdzaGpxc1pQQnRQSTBQbE5iTlM5ckt0aWNLOEFJT2NvYmg1RW90cVRmS0VLUjhLWmxsc1NqakxvQWpwNA?oc=5",
+          "source": "tsf.pt",
+          "date": "2026-12-22T18:30:00.000Z",
+          "lang": "Portuguese (Europe)"
+        },
+        {
+          "title": "PS quer ouvir ministros da Administração Interna, Justiça, PSP e PJ sobre repórter detido",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMjE2S0NUWG5nSXlfLUhZRXZ2SEtxTk9lREZkWnBvbG9qc2MxMUhZODBJM1BpX1djOS0tdVVXemJreHdrVTJYU1BFZ21hWFVuOXpCcEp5TEQ4NmpZUm5lcWxVeC1BTHNneDcyLW9OT3VSLUNRc3NYYUdKZi14Q1ZFcGxoaEZkVXpDUlhPcko0VkdaX182LUl2aFFtcm05TldvTmdTY1N0SGRUbEZRQmU5VlJEanJVSXRFcFNlREhUb3JIaS1uN1JoSGln0gG6AUFVX3lxTE9ieG1Hb1ZON3J0dks5WG9taVpvTTBoazAyNW5TOHJ5a0p5cDlFZzRiOWFsa0Zsa2JGaHRLaWZJUmJQYURDQ3kxQkV4amVWSHY2Q19waEh0My1tRjYyYUlKbkpCMTNXTW1ZdHJuQlJNRGFaWlNsOUZxLUE4U1RVUW5od0ZkbHpsbzQ4X2xOUXFJZVAyMWZWazA5NHpRTHBpZ2tZR0pnekdrME9GOFN3dDZvLU5jcEg1MmVFdw?oc=5",
+          "source": "jn.pt",
+          "date": "2026-12-21T22:38:00.000Z",
           "lang": "Portuguese (Europe)"
         },
         {
@@ -474,13 +481,6 @@
           "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNS1NwdnltOXEwclZhLXN0V2E3SklZb2hpMDhGbERqTnNHSC1ieVFKSWdGT3RVSlpvMXhxa2JCYXd2NklEaTFOa1l6Wkd6LW1UMWZyXzZYcnV6NGlpeXlnY2VkdDN1Mmc1Q3BIRmJBbjlKWGV5bHVEZHZmeWZEdTlJLXZaR1d1SFduaUNQeWNhWnpKWE8wc00tSTd4dF8xLUpMaTBLS3ZrWUFpUnFJQ0twNURLVzFqa09kdVpqdnpqei1QTzNLc1VIY0pxOA?oc=5",
           "source": "observador.pt",
           "date": "2026-12-21T23:43:00.000Z",
-          "lang": "Portuguese (Europe)"
-        },
-        {
-          "title": "Comunicado do Conselho de Ministros de 21 de dezembro de 2026",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQdEtQWDdPWFBaRjVwa1hzaC1YSm1oRjRqejFTVE5ZLWhqODFKR1pnUk1tN3E4SW53VUJTRmcxenNCT0ppOUtNSy1EMXpleHVRazliYUREMVJqR05tWkl5YXhtbHFGWHc0TGVMaVNXTnV1VGs5dzBhVzhPejR5aDQ5T3FnNkFGdEhwM3pfUFZlcThPbS1IZXZvWjExQzQ1Z25pekxUSlRlSnRxOWZ4T184Q0tGUndzeFdTc1lfU1BSUjFMZ3M1YmZyWU1DWnc1SW1Y?oc=5",
-          "source": "portugal.gov.pt",
-          "date": "2026-12-22T07:50:47.000Z",
           "lang": "Portuguese (Europe)"
         }
       ]
