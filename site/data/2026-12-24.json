@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "updated": "2026-12-23T23:02:38.598Z",
+  "updated": "2026-12-24T03:05:44.164Z",
   "qid": "Q34617",
   "name": "Saint Pierre and Miquelon",
   "status": "Overseas collectivity of France",
@@ -45,26 +45,6 @@
     "source": "MET Norway",
     "hours": [
       [
-        "2026-12-23T23",
-        0,
-        "clearsky_night"
-      ],
-      [
-        "2026-12-24T00",
-        -1,
-        "clearsky_night"
-      ],
-      [
-        "2026-12-24T01",
-        -1,
-        "clearsky_night"
-      ],
-      [
-        "2026-12-24T02",
-        -1,
-        "fair_night"
-      ],
-      [
         "2026-12-24T03",
         -2,
         "clearsky_night"
@@ -82,7 +62,7 @@
       [
         "2026-12-24T06",
         -3,
-        "clearsky_night"
+        "fair_night"
       ],
       [
         "2026-12-24T07",
@@ -121,7 +101,7 @@
       ],
       [
         "2026-12-24T14",
-        -3,
+        -2,
         "fair_day"
       ],
       [
@@ -132,17 +112,17 @@
       [
         "2026-12-24T16",
         -2,
-        "fair_day"
+        "partlycloudy_day"
       ],
       [
         "2026-12-24T17",
-        -2,
-        "partlycloudy_day"
+        -1,
+        "fair_day"
       ],
       [
         "2026-12-24T18",
         -1,
-        "partlycloudy_day"
+        "clearsky_day"
       ],
       [
         "2026-12-24T19",
@@ -166,13 +146,13 @@
       ],
       [
         "2026-12-24T23",
-        1,
-        "cloudy"
+        2,
+        "partlycloudy_night"
       ],
       [
         "2026-12-25T00",
         1,
-        "cloudy"
+        "partlycloudy_night"
       ],
       [
         "2026-12-25T01",
@@ -187,12 +167,12 @@
       [
         "2026-12-25T03",
         2,
-        "partlycloudy_night"
+        "cloudy"
       ],
       [
         "2026-12-25T04",
         2,
-        "cloudy"
+        "partlycloudy_night"
       ],
       [
         "2026-12-25T05",
@@ -212,7 +192,7 @@
       [
         "2026-12-25T08",
         3,
-        "partlycloudy_night"
+        "cloudy"
       ],
       [
         "2026-12-25T09",
@@ -247,12 +227,12 @@
       [
         "2026-12-25T15",
         5,
-        "cloudy"
+        "lightrain"
       ],
       [
         "2026-12-25T16",
         5,
-        "cloudy"
+        "lightrain"
       ],
       [
         "2026-12-25T17",
@@ -262,7 +242,7 @@
       [
         "2026-12-25T18",
         5,
-        "lightrain"
+        "cloudy"
       ],
       [
         "2026-12-25T19",
@@ -283,6 +263,26 @@
         "2026-12-25T22",
         6,
         "cloudy"
+      ],
+      [
+        "2026-12-25T23",
+        6,
+        "cloudy"
+      ],
+      [
+        "2026-12-26T00",
+        6,
+        "cloudy"
+      ],
+      [
+        "2026-12-26T01",
+        6,
+        "cloudy"
+      ],
+      [
+        "2026-12-26T02",
+        7,
+        "fog"
       ]
     ]
   },
