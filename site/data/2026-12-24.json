@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "updated": "2026-12-24T03:05:44.164Z",
+  "updated": "2026-12-24T06:04:58.972Z",
   "qid": "Q34617",
   "name": "Saint Pierre and Miquelon",
   "status": "Overseas collectivity of France",
@@ -44,21 +44,6 @@
   "weather": {
     "source": "MET Norway",
     "hours": [
-      [
-        "2026-12-24T03",
-        -2,
-        "clearsky_night"
-      ],
-      [
-        "2026-12-24T04",
-        -2,
-        "clearsky_night"
-      ],
-      [
-        "2026-12-24T05",
-        -2,
-        "clearsky_night"
-      ],
       [
         "2026-12-24T06",
         -3,
@@ -283,6 +268,21 @@
         "2026-12-26T02",
         7,
         "fog"
+      ],
+      [
+        "2026-12-26T03",
+        7,
+        "rain"
+      ],
+      [
+        "2026-12-26T04",
+        7,
+        "heavyrain"
+      ],
+      [
+        "2026-12-26T05",
+        7,
+        "heavyrain"
       ]
     ]
   },
