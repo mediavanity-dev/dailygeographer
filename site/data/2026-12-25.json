@@ -1,0 +1,308 @@
+{
+  "date": "2026-12-25",
+  "updated": "2026-12-24T22:59:25.732Z",
+  "qid": "Q35555",
+  "name": "Wallis and Futuna",
+  "status": "Overseas collectivity of France",
+  "officialName": "Wallis and Futuna",
+  "code": "WF",
+  "flag": {
+    "svg": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag%20of%20Wallis%20and%20Futuna.svg",
+    "alt": "Flag of Wallis and Futuna"
+  },
+  "facts": {
+    "Capital": "Mata-Utu",
+    "Continent": "Insular Oceania",
+    "Population": "11,558",
+    "Area": "142 km²",
+    "Languages": "French, Futunan, Wallisian",
+    "Currency": "CFP Franc",
+    "Time zones": "UTC+12:00",
+    "Calling code": "+681"
+  },
+  "map": "https://www.openstreetmap.org/?mlat=-14.30181&mlon=-178.10932#map=5/-14.30181/-178.10932",
+  "center": [
+    -14.30181,
+    -178.10932
+  ],
+  "neighbours": [],
+  "capital": {
+    "name": "Mata-Utu",
+    "lat": -13.2827,
+    "lon": -176.1737,
+    "tz": "Pacific/Wallis"
+  },
+  "hello": {
+    "text": "Bonjour",
+    "lang": "French"
+  },
+  "weather": {
+    "source": "MET Norway",
+    "hours": [
+      [
+        "2026-12-24T22",
+        28,
+        "cloudy"
+      ],
+      [
+        "2026-12-24T23",
+        28,
+        "cloudy"
+      ],
+      [
+        "2026-12-25T00",
+        28,
+        "cloudy"
+      ],
+      [
+        "2026-12-25T01",
+        28,
+        "cloudy"
+      ],
+      [
+        "2026-12-25T02",
+        29,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-25T03",
+        29,
+        "cloudy"
+      ],
+      [
+        "2026-12-25T04",
+        29,
+        "cloudy"
+      ],
+      [
+        "2026-12-25T05",
+        29,
+        "heavyrain"
+      ],
+      [
+        "2026-12-25T06",
+        27,
+        "heavyrain"
+      ],
+      [
+        "2026-12-25T07",
+        27,
+        "cloudy"
+      ],
+      [
+        "2026-12-25T08",
+        27,
+        "cloudy"
+      ],
+      [
+        "2026-12-25T09",
+        27,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-25T10",
+        27,
+        "cloudy"
+      ],
+      [
+        "2026-12-25T11",
+        27,
+        "lightrain"
+      ],
+      [
+        "2026-12-25T12",
+        27,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-25T13",
+        27,
+        "cloudy"
+      ],
+      [
+        "2026-12-25T14",
+        27,
+        "cloudy"
+      ],
+      [
+        "2026-12-25T15",
+        27,
+        "cloudy"
+      ],
+      [
+        "2026-12-25T16",
+        28,
+        "lightrain"
+      ],
+      [
+        "2026-12-25T17",
+        28,
+        "rain"
+      ],
+      [
+        "2026-12-25T18",
+        27,
+        "rainshowers_day"
+      ],
+      [
+        "2026-12-25T19",
+        27,
+        "lightrain"
+      ],
+      [
+        "2026-12-25T20",
+        27,
+        "rain"
+      ],
+      [
+        "2026-12-25T21",
+        27,
+        "rain"
+      ],
+      [
+        "2026-12-25T22",
+        27,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-25T23",
+        27,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-26T00",
+        27,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-26T01",
+        27,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-26T02",
+        28,
+        "cloudy"
+      ],
+      [
+        "2026-12-26T03",
+        28,
+        "cloudy"
+      ],
+      [
+        "2026-12-26T04",
+        28,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-26T05",
+        28,
+        "cloudy"
+      ],
+      [
+        "2026-12-26T06",
+        28,
+        "cloudy"
+      ],
+      [
+        "2026-12-26T07",
+        28,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-26T08",
+        28,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-26T09",
+        28,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-26T10",
+        28,
+        "cloudy"
+      ],
+      [
+        "2026-12-26T11",
+        28,
+        "cloudy"
+      ],
+      [
+        "2026-12-26T12",
+        28,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-26T13",
+        28,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-26T14",
+        27,
+        "lightrain"
+      ],
+      [
+        "2026-12-26T15",
+        27,
+        "lightrain"
+      ],
+      [
+        "2026-12-26T16",
+        27,
+        "cloudy"
+      ],
+      [
+        "2026-12-26T17",
+        28,
+        "cloudy"
+      ],
+      [
+        "2026-12-26T18",
+        28,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-26T19",
+        28,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-26T20",
+        28,
+        "lightrainshowers_day"
+      ],
+      [
+        "2026-12-26T21",
+        28,
+        "lightrain"
+      ]
+    ]
+  },
+  "summary": {
+    "extract": "Wallis and Futuna, officially the Territory of the Wallis and Futuna Islands, is a French island collectivity in the South Pacific, situated between Tuvalu to the northwest, Fiji to the southwest, Tonga to the southeast, Samoa to the east, and Tokelau to the northeast.",
+    "url": "https://en.wikipedia.org/wiki/Wallis_and_Futuna"
+  },
+  "history": {
+    "title": "Wallis and Futuna: History",
+    "paragraphs": [
+      "The earliest signs of human habitation on these islands are artifacts characteristic of the Lapita culture, dating roughly to between 850 and 800 BCE. The islands served as natural stopover points for boat traffic, mostly between Fiji and Samoa. During Tongan invasions in the 15th and 16th centuries, the islands defended themselves with varying levels of resistance, but also accepted varying degrees of assimilation. Futuna retained more of its pre-Tongan cultural features, while Wallis underwent greater fundamental changes in its society, language, and culture. The original inhabitants built forts and other identifiable structures on the islands (many of which are in ruins), some of which are still partially intact. Oral history and archaeological evidence suggests that the Tongan invaders re-occupied and modified some of these structures. The oral history also preserves a cultural memory of relationships between Samoa and Futuna that are so longstanding that they are described in the islanders' origin stories.",
+      "Futuna was first put on European maps by Willem Schouten and Jacob Le Maire, during their circumnavigation of the globe, in 1616. They named the islands of Futuna \"Hoornse Eylanden\", after the Dutch town of Hoorn where they hailed from. This was later translated into French, as \"Isles de Horne\". The Wallis Islands are named after the British explorer Samuel Wallis, who sailed past them in 1767, after being the first European to visit Tahiti. The French were the first Europeans to settle in the territory, with the arrival of French missionaries in 1837, who converted the population to Roman Catholicism. Pierre Chanel, canonized in 1954, is a major patron saint of the island of Futuna and of the region.",
+      "On 5 April 1842, the missionaries asked for the protection of France, after the uprising of part of the local population.  On 5 April 1887, the queen of Uvea (of the traditional chiefdom of Wallis) signed a treaty, officially establishing a French protectorate. The kings of Sigave and Alo (on the islands of Futuna and Alofi) also signed a treaty establishing a French protectorate, on 16 February 1888. From that moment, the islands were officially under the authority of the French colony of New Caledonia.",
+      "In 1917, the three traditional kingdoms of Uvea, Sigave, and Alo were annexed by France, integrated into the colony of Wallis and Futuna, and remained under the authority of the colony of New Caledonia."
+    ],
+    "url": "https://en.wikipedia.org/wiki/Wallis_and_Futuna#History"
+  },
+  "news": {
+    "local": {
+      "label": "No recent headlines found",
+      "items": []
+    },
+    "international": {
+      "label": "No recent headlines found",
+      "items": []
+    }
+  }
+}
