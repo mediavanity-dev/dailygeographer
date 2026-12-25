@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "updated": "2026-12-25T02:57:22.748Z",
+  "updated": "2026-12-25T05:58:44.835Z",
   "qid": "Q35555",
   "name": "Wallis and Futuna",
   "status": "Overseas collectivity of France",
@@ -39,21 +39,6 @@
   "weather": {
     "source": "MET Norway",
     "hours": [
-      [
-        "2026-12-25T02",
-        28,
-        "cloudy"
-      ],
-      [
-        "2026-12-25T03",
-        28,
-        "partlycloudy_day"
-      ],
-      [
-        "2026-12-25T04",
-        28,
-        "partlycloudy_day"
-      ],
       [
         "2026-12-25T05",
         29,
@@ -278,6 +263,21 @@
         "2026-12-27T01",
         28,
         "rain"
+      ],
+      [
+        "2026-12-27T02",
+        27,
+        "lightrain"
+      ],
+      [
+        "2026-12-27T03",
+        27,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-27T04",
+        27,
+        "partlycloudy_day"
       ]
     ]
   },
