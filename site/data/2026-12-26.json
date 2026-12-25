@@ -1,0 +1,391 @@
+{
+  "date": "2026-12-26",
+  "updated": "2026-12-25T22:58:33.691Z",
+  "qid": "Q796",
+  "name": "Iraq",
+  "status": "UN member state",
+  "officialName": "Republic of Iraq",
+  "code": "IQ",
+  "flag": {
+    "svg": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag%20of%20Iraq.svg",
+    "alt": "Flag of Iraq"
+  },
+  "facts": {
+    "Capital": "Baghdad",
+    "Continent": "Asia",
+    "Population": "38,274,618",
+    "Area": "437,072 km²",
+    "Languages": "Arabic, Kurdish",
+    "Currency": "Iraqi dinar",
+    "Time zones": "Asia/Baghdad, UTC+03:00",
+    "Calling code": "+964"
+  },
+  "map": "https://www.openstreetmap.org/?mlat=33.0&mlon=43.0#map=5/33.0/43.0",
+  "center": [
+    33,
+    43
+  ],
+  "neighbours": [
+    {
+      "code": "IR",
+      "name": "Iran"
+    },
+    {
+      "code": "JO",
+      "name": "Jordan"
+    },
+    {
+      "code": "KW",
+      "name": "Kuwait"
+    },
+    {
+      "code": "SA",
+      "name": "Saudi Arabia"
+    },
+    {
+      "code": "SY",
+      "name": "Syria"
+    },
+    {
+      "code": "TR",
+      "name": "Turkey"
+    }
+  ],
+  "capital": {
+    "name": "Baghdad",
+    "lat": 33.315277777,
+    "lon": 44.366111111,
+    "tz": "Asia/Baghdad"
+  },
+  "hello": {
+    "text": "مرحبا",
+    "say": "Marhaban",
+    "lang": "Arabic"
+  },
+  "weather": {
+    "source": "MET Norway",
+    "hours": [
+      [
+        "2026-12-25T22",
+        11,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-25T23",
+        10,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-26T00",
+        10,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-26T01",
+        10,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-26T02",
+        10,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-26T03",
+        9,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-26T04",
+        9,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-26T05",
+        10,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-26T06",
+        11,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-26T07",
+        14,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-26T08",
+        16,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-26T09",
+        18,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-26T10",
+        19,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-26T11",
+        20,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-26T12",
+        20,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-26T13",
+        19,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-26T14",
+        18,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-26T15",
+        16,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-26T16",
+        15,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-26T17",
+        15,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-26T18",
+        14,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-26T19",
+        14,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-26T20",
+        13,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-26T21",
+        13,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-26T22",
+        12,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-26T23",
+        12,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-27T00",
+        11,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-27T01",
+        11,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-27T02",
+        11,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-27T03",
+        11,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-27T04",
+        11,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-27T05",
+        12,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-27T06",
+        13,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-27T07",
+        15,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-27T08",
+        17,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-27T09",
+        19,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-27T10",
+        20,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-27T11",
+        21,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-27T12",
+        20,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-27T13",
+        20,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-27T14",
+        18,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-27T15",
+        18,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-27T16",
+        17,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-27T17",
+        17,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-27T18",
+        16,
+        "fair_night"
+      ],
+      [
+        "2026-12-27T19",
+        16,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-27T20",
+        16,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-27T21",
+        15,
+        "clearsky_night"
+      ]
+    ]
+  },
+  "summary": {
+    "extract": "Iraq, officially the Republic of Iraq, is a country in West Asia. Located within the Middle East, it is bordered by Saudi Arabia to the south, Turkey to the north, Iran to the east, the Persian Gulf and Kuwait to the southeast, Jordan to the southwest, and Syria to the west. The country covers an area of 438,317 square kilometres (169,235 sq mi) and has a population of over 46 million, making it the 58th largest country by area and the 31st most populous in the world. Baghdad, home to over 8 million people, is the capital city and the largest in the country.",
+    "url": "https://en.wikipedia.org/wiki/Iraq"
+  },
+  "history": {
+    "title": "History of Iraq",
+    "paragraphs": [
+      "Iraq, a country located in West Asia, largely coincides with the ancient region of Mesopotamia, often referred to as the cradle of civilization. The history of Mesopotamia extends back to the Lower Paleolithic period, with significant developments continuing through the establishment of the Caliphate in the late 7th century AD, after which the region became known as Iraq. Within its borders lies the ancient land of Sumer, which emerged between 6000 and 5000 BC during the Neolithic Ubaid period. Sumer is recognized as the world's earliest civilization, marking the beginning of urban development, written language, and monumental architecture. Iraq's territory also includes the heartlands of the Akkadian, Neo-Sumerian, Babylonian, Neo-Assyrian, and Neo-Babylonian empires, which dominated Mesopotamia and much of the Ancient Near East during the Bronze and Iron Ages.",
+      "Iraq was a center of innovation in antiquity, producing early written languages, literary works, and significant advancements in astronomy, mathematics, law, and philosophy. This era of indigenous rule ended in 539 BC when the Neo-Babylonian Empire was conquered by the Achaemenid Empire under Cyrus the Great, who declared himself the \"King of Babylon.\" The city of Babylon, the ancient seat of Babylonian power, became one of the key capitals of the Achaemenid Empire.",
+      "In the following centuries, the regions constituting modern Iraq came under the control of several empires, including the Greeks, Parthians, and Romans, establishing new centers like Seleucia and Ctesiphon. By the 3rd century AD, the region fell under Persian control through the Sasanian Empire, during which time Arab tribes from South Arabia migrated into Lower Mesopotamia, leading to the formation of the Sassanid-aligned Lakhmid kingdom. The Arabic name al-ʿIrāq likely originated during this period. The Sasanian Empire was eventually conquered by the Rashidun Caliphate in the 7th century, bringing Iraq under Islamic rule after the Battle of al-Qadisiyyah in 636. The city of Kufa, founded shortly thereafter, became a central hub for the Rashidun dynasty until their overthrow by the Umayyads in 661.",
+      "With the rise of the Abbasid Caliphate in the mid-8th century, Iraq became the center of Islamic rule, with Baghdad, founded in 762, serving as the capital. Baghdad flourished during the Islamic Golden Age, becoming a global center for culture, science, and intellectualism. However, the city's prosperity declined following the Buwayhid and Seljuq invasions in the 10th century and suffered further with the Mongol invasion of 1258. Iraq came under Ottoman rule in the 16th century and, apart from a Safavid occupation from 1623 to 1638, remained part of the empire until the end of World War I, after which Mandatory Iraq was established by the British Empire. Initially united under the province of Baghdad, Ottoman Iraq was by the 17th century divided into the provinces of Baghdad, Basra, Mosul, and Shahrizor, which Ottoman officials collectively referred to as Hıtta-i Irakiyye (\"the Iraq Region\"). Iraq gained independence in 1932 as the Kingdom of Iraq, which became a republic in 1958. In the modern era, Iraq has faced significant challenges, including the rule of Saddam Hussein, the United-States-led 2003 invasion of Iraq, and subsequent efforts to rebuild the country amidst sectarian violence and the rise of the Islamic State. Despite these difficulties, Iraq plays a vital role in the geopolitics of the Middle East."
+    ],
+    "url": "https://en.wikipedia.org/wiki/History_of_Iraq"
+  },
+  "news": {
+    "local": {
+      "label": "Last 7 days",
+      "items": [
+        {
+          "title": "تهاني المكتب السياسي للحزب الشيوعي بمناسبة أعياد الميلاد",
+          "url": "https://www.iraqicp.com/index.php/sections/party/70394-thany-almktb-alsyasy-llhzb-alshyw-y-bmnasbt-a-yad-almylad",
+          "source": "iraqicp.com",
+          "date": "20261225T120000Z",
+          "lang": "Arabic"
+        },
+        {
+          "title": "قتيلان ومصابون بانفجار سيارة في العاصمة السورية دمشق",
+          "url": "https://almadapaper.net/466457/",
+          "source": "almadapaper.net",
+          "date": "20261224T164500Z",
+          "lang": "Arabic"
+        },
+        {
+          "title": "Al - Dala Bridge Opens on Baghdad - Karbala Route | Iraq Business News",
+          "url": "https://www.iraq-businessnews.com/2026/12/24/al-dala-bridge-opens-on-baghdad-karbala-route/",
+          "source": "iraq-businessnews.com",
+          "date": "20261224T011500Z",
+          "lang": "English"
+        },
+        {
+          "title": "New Tugboat for Umm Qasr Port | Iraq Business News",
+          "url": "https://www.iraq-businessnews.com/2026/12/24/new-tugboat-for-umm-qasr-port/",
+          "source": "iraq-businessnews.com",
+          "date": "20261224T011500Z",
+          "lang": "English"
+        },
+        {
+          "title": "Abdullah bin Zayed affirms UAE full solidarity with State of Kuwait, commends security service vigilance in foiling Daesh, Al - Qaeda terrorist plots",
+          "url": "http://www.iraqsun.com/news/279521315/abdullah-bin-zayed-affirms-uae-full-solidarity-with-state-of-kuwait-commends-security-services-vigilance-in-foiling-daesh-al-qaeda-terrorist-plots",
+          "source": "iraqsun.com",
+          "date": "20261223T211500Z",
+          "lang": "English"
+        },
+        {
+          "title": "Kyiv, Zaporizhzhia hit by deadly Russian attacks",
+          "url": "http://www.iraqsun.com/news/279521123/kyiv-zaporizhzhia-hit-by-deadly-russian-attacks",
+          "source": "iraqsun.com",
+          "date": "20261223T211500Z",
+          "lang": "English"
+        },
+        {
+          "title": "دراسة: المحاصصة والقيود الحكومية تهدد استقلالية المجتمع المدني",
+          "url": "https://almadapaper.net/466310/",
+          "source": "almadapaper.net",
+          "date": "20261223T211500Z",
+          "lang": "Arabic"
+        },
+        {
+          "title": "تآكل القوة الشرائية يرفع معدل الفقر في مصر",
+          "url": "https://middle-east-online.com/%D8%AA%D8%A2%D9%83%D9%84-%D8%A7%D9%84%D9%82%D9%88%D8%A9-%D8%A7%D9%84%D8%B4%D8%B1%D8%A7%D8%A6%D9%8A%D8%A9-%D9%8A%D8%B1%D9%81%D8%B9-%D9%85%D8%B9%D8%AF%D9%84-%D8%A7%D9%84%D9%81%D9%82%D8%B1-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1",
+          "source": "middle-east-online.com",
+          "date": "20261222T181500Z",
+          "lang": "Arabic"
+        }
+      ]
+    },
+    "international": {
+      "label": "No recent headlines found",
+      "items": []
+    }
+  }
+}
