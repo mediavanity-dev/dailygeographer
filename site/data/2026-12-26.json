@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "updated": "2026-12-25T22:58:33.691Z",
+  "updated": "2026-12-26T02:47:14.294Z",
   "qid": "Q796",
   "name": "Iraq",
   "status": "UN member state",
@@ -66,26 +66,6 @@
     "source": "MET Norway",
     "hours": [
       [
-        "2026-12-25T22",
-        11,
-        "partlycloudy_night"
-      ],
-      [
-        "2026-12-25T23",
-        10,
-        "partlycloudy_night"
-      ],
-      [
-        "2026-12-26T00",
-        10,
-        "partlycloudy_night"
-      ],
-      [
-        "2026-12-26T01",
-        10,
-        "partlycloudy_night"
-      ],
-      [
         "2026-12-26T02",
         10,
         "partlycloudy_night"
@@ -107,7 +87,7 @@
       ],
       [
         "2026-12-26T06",
-        11,
+        12,
         "partlycloudy_day"
       ],
       [
@@ -117,7 +97,7 @@
       ],
       [
         "2026-12-26T08",
-        16,
+        17,
         "partlycloudy_day"
       ],
       [
@@ -142,27 +122,27 @@
       ],
       [
         "2026-12-26T13",
-        19,
-        "partlycloudy_day"
+        20,
+        "fair_day"
       ],
       [
         "2026-12-26T14",
         18,
-        "partlycloudy_night"
+        "clearsky_night"
       ],
       [
         "2026-12-26T15",
         16,
-        "partlycloudy_night"
+        "fair_night"
       ],
       [
         "2026-12-26T16",
         15,
-        "partlycloudy_night"
+        "clearsky_night"
       ],
       [
         "2026-12-26T17",
-        15,
+        14,
         "clearsky_night"
       ],
       [
@@ -222,7 +202,7 @@
       ],
       [
         "2026-12-27T05",
-        12,
+        11,
         "clearsky_day"
       ],
       [
@@ -252,7 +232,7 @@
       ],
       [
         "2026-12-27T11",
-        21,
+        20,
         "clearsky_day"
       ],
       [
@@ -283,7 +263,7 @@
       [
         "2026-12-27T17",
         17,
-        "clearsky_night"
+        "fair_night"
       ],
       [
         "2026-12-27T18",
@@ -293,17 +273,37 @@
       [
         "2026-12-27T19",
         16,
-        "partlycloudy_night"
+        "fair_night"
       ],
       [
         "2026-12-27T20",
         16,
-        "clearsky_night"
+        "partlycloudy_night"
       ],
       [
         "2026-12-27T21",
         15,
         "clearsky_night"
+      ],
+      [
+        "2026-12-27T22",
+        15,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-27T23",
+        14,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-28T00",
+        14,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-28T01",
+        14,
+        "partlycloudy_night"
       ]
     ]
   },
