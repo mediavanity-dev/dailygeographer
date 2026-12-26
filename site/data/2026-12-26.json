@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "updated": "2026-12-26T05:48:40.954Z",
+  "updated": "2026-12-26T12:59:10.535Z",
   "qid": "Q796",
   "name": "Iraq",
   "status": "UN member state",
@@ -66,43 +66,8 @@
     "source": "MET Norway",
     "hours": [
       [
-        "2026-12-26T05",
-        10,
-        "partlycloudy_day"
-      ],
-      [
-        "2026-12-26T06",
-        12,
-        "partlycloudy_day"
-      ],
-      [
-        "2026-12-26T07",
-        14,
-        "partlycloudy_day"
-      ],
-      [
-        "2026-12-26T08",
-        17,
-        "partlycloudy_day"
-      ],
-      [
-        "2026-12-26T09",
-        18,
-        "partlycloudy_day"
-      ],
-      [
-        "2026-12-26T10",
-        19,
-        "partlycloudy_day"
-      ],
-      [
-        "2026-12-26T11",
-        20,
-        "partlycloudy_day"
-      ],
-      [
         "2026-12-26T12",
-        20,
+        21,
         "partlycloudy_day"
       ],
       [
@@ -113,52 +78,52 @@
       [
         "2026-12-26T14",
         18,
-        "clearsky_night"
+        "partlycloudy_night"
       ],
       [
         "2026-12-26T15",
-        16,
-        "fair_night"
+        17,
+        "partlycloudy_night"
       ],
       [
         "2026-12-26T16",
-        15,
-        "clearsky_night"
+        16,
+        "partlycloudy_night"
       ],
       [
         "2026-12-26T17",
-        14,
-        "clearsky_night"
+        15,
+        "partlycloudy_night"
       ],
       [
         "2026-12-26T18",
         14,
-        "clearsky_night"
+        "fair_night"
       ],
       [
         "2026-12-26T19",
         14,
-        "clearsky_night"
+        "fair_night"
       ],
       [
         "2026-12-26T20",
         13,
-        "clearsky_night"
+        "fair_night"
       ],
       [
         "2026-12-26T21",
         13,
-        "clearsky_night"
+        "fair_night"
       ],
       [
         "2026-12-26T22",
         12,
-        "clearsky_night"
+        "fair_night"
       ],
       [
         "2026-12-26T23",
         12,
-        "clearsky_night"
+        "fair_night"
       ],
       [
         "2026-12-27T00",
@@ -187,7 +152,7 @@
       ],
       [
         "2026-12-27T05",
-        11,
+        12,
         "clearsky_day"
       ],
       [
@@ -218,12 +183,12 @@
       [
         "2026-12-27T11",
         20,
-        "clearsky_day"
+        "fair_day"
       ],
       [
         "2026-12-27T12",
         20,
-        "clearsky_day"
+        "fair_day"
       ],
       [
         "2026-12-27T13",
@@ -232,7 +197,7 @@
       ],
       [
         "2026-12-27T14",
-        18,
+        19,
         "clearsky_night"
       ],
       [
@@ -248,36 +213,36 @@
       [
         "2026-12-27T17",
         17,
-        "fair_night"
+        "clearsky_night"
       ],
       [
         "2026-12-27T18",
-        16,
+        17,
         "fair_night"
       ],
       [
         "2026-12-27T19",
         16,
-        "fair_night"
+        "partlycloudy_night"
       ],
       [
         "2026-12-27T20",
         16,
-        "partlycloudy_night"
+        "fair_night"
       ],
       [
         "2026-12-27T21",
-        15,
-        "clearsky_night"
+        16,
+        "partlycloudy_night"
       ],
       [
         "2026-12-27T22",
         15,
-        "clearsky_night"
+        "partlycloudy_night"
       ],
       [
         "2026-12-27T23",
-        14,
+        15,
         "partlycloudy_night"
       ],
       [
@@ -298,12 +263,47 @@
       [
         "2026-12-28T03",
         14,
-        "clearsky_night"
+        "partlycloudy_night"
       ],
       [
         "2026-12-28T04",
         14,
-        "clearsky_day"
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-28T05",
+        14,
+        "fair_day"
+      ],
+      [
+        "2026-12-28T06",
+        15,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-28T07",
+        17,
+        "lightrainshowers_day"
+      ],
+      [
+        "2026-12-28T08",
+        17,
+        "rainshowers_day"
+      ],
+      [
+        "2026-12-28T09",
+        19,
+        "lightrainshowers_day"
+      ],
+      [
+        "2026-12-28T10",
+        20,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-28T11",
+        20,
+        "rainshowers_day"
       ]
     ]
   },
@@ -325,6 +325,20 @@
     "local": {
       "label": "Last 7 days",
       "items": [
+        {
+          "title": "اللاعنف عند الإمام علي عليه السلام: ماذا يمكن أن نتعلم اليوم ؟",
+          "url": "https://annabaa.org/arabic/ahlalbayt/48428",
+          "source": "annabaa.org",
+          "date": "20261226T063000Z",
+          "lang": "Arabic"
+        },
+        {
+          "title": "الإمام علي في ضوء نظرية الإمامة القرآنية",
+          "url": "https://annabaa.org/arabic/ahlalbayt/48420",
+          "source": "annabaa.org",
+          "date": "20261226T063000Z",
+          "lang": "Arabic"
+        },
         {
           "title": "تهاني المكتب السياسي للحزب الشيوعي بمناسبة أعياد الميلاد",
           "url": "https://www.iraqicp.com/index.php/sections/party/70394-thany-almktb-alsyasy-llhzb-alshyw-y-bmnasbt-a-yad-almylad",
@@ -366,20 +380,6 @@
           "source": "iraqsun.com",
           "date": "20261223T211500Z",
           "lang": "English"
-        },
-        {
-          "title": "دراسة: المحاصصة والقيود الحكومية تهدد استقلالية المجتمع المدني",
-          "url": "https://almadapaper.net/466310/",
-          "source": "almadapaper.net",
-          "date": "20261223T211500Z",
-          "lang": "Arabic"
-        },
-        {
-          "title": "تآكل القوة الشرائية يرفع معدل الفقر في مصر",
-          "url": "https://middle-east-online.com/%D8%AA%D8%A2%D9%83%D9%84-%D8%A7%D9%84%D9%82%D9%88%D8%A9-%D8%A7%D9%84%D8%B4%D8%B1%D8%A7%D8%A6%D9%8A%D8%A9-%D9%8A%D8%B1%D9%81%D8%B9-%D9%85%D8%B9%D8%AF%D9%84-%D8%A7%D9%84%D9%81%D9%82%D8%B1-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1",
-          "source": "middle-east-online.com",
-          "date": "20261222T181500Z",
-          "lang": "Arabic"
         }
       ]
     },
