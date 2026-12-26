@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "updated": "2026-12-26T02:47:14.294Z",
+  "updated": "2026-12-26T05:48:40.954Z",
   "qid": "Q796",
   "name": "Iraq",
   "status": "UN member state",
@@ -65,21 +65,6 @@
   "weather": {
     "source": "MET Norway",
     "hours": [
-      [
-        "2026-12-26T02",
-        10,
-        "partlycloudy_night"
-      ],
-      [
-        "2026-12-26T03",
-        9,
-        "partlycloudy_night"
-      ],
-      [
-        "2026-12-26T04",
-        9,
-        "partlycloudy_day"
-      ],
       [
         "2026-12-26T05",
         10,
@@ -304,6 +289,21 @@
         "2026-12-28T01",
         14,
         "partlycloudy_night"
+      ],
+      [
+        "2026-12-28T02",
+        14,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-28T03",
+        14,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-28T04",
+        14,
+        "clearsky_day"
       ]
     ]
   },
@@ -384,8 +384,65 @@
       ]
     },
     "international": {
-      "label": "No recent headlines found",
-      "items": []
+      "label": "Last 7 days",
+      "items": [
+        {
+          "title": "US and Israel shift to covert tactics against Iran as Senate summons Hegseth",
+          "url": "https://www.bankingnews.gr/diethni/articles/919183/us-and-israel-shift-to-covert-tactics-against-iran-as-senate-summons-hegseth%20title=",
+          "source": "bankingnews.gr",
+          "date": "20261225T120000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Older, mostly white and losing faith: Who Canada is now",
+          "url": "https://nationalpost.com/longreads/canadas-demographics-problem-immigration/",
+          "source": "nationalpost.com",
+          "date": "20261225T101500Z",
+          "lang": "English"
+        },
+        {
+          "title": "Ahmed al - Sharaa: Has Syria former jihadist commander really changed?",
+          "url": "https://weeklyblitz.net/2026/12/25/ahmed-al-sharaa-syria-former-jihadist-commander/",
+          "source": "weeklyblitz.net",
+          "date": "20261225T101500Z",
+          "lang": "English"
+        },
+        {
+          "title": "Iranian, French presidents discuss regional crisis by phone",
+          "url": "http://www.iranherald.com/news/279524435/iranian-french-presidents-discuss-regional-crisis-by-phone",
+          "source": "iranherald.com",
+          "date": "20261225T101500Z",
+          "lang": "English"
+        },
+        {
+          "title": "Turkiye, Iraq sign  historic  accord to advance Development",
+          "url": "https://www.pakistantoday.com.pk/2026/12/24/turkiye-iraq-sign-historic-accord-to-advance-development-road-project",
+          "source": "pakistantoday.com.pk",
+          "date": "20261224T164500Z",
+          "lang": "English"
+        },
+        {
+          "title": "Attacks hit Gaza and Saudi Arabia, Beirut Christmas tree replaced, and other Mideast news",
+          "url": "https://toronto.citynews.ca/2026/12/24/attacks-hit-gaza-and-saudi-arabia-beirut-christmas-tree-replaced-and-other-mideast-news/",
+          "source": "toronto.citynews.ca",
+          "date": "20261224T164500Z",
+          "lang": "English"
+        },
+        {
+          "title": "BILKUL ONLINE | DAILY NEWS WRAP - Bilkul Online",
+          "url": "https://bilkulonline.com/2026/12/24/bilkul-online-daily-news-wrap-2/",
+          "source": "bilkulonline.com",
+          "date": "20261224T164500Z",
+          "lang": "English"
+        },
+        {
+          "title": "Most people thought Clint Eastwood was a Republican . The truth was complicated",
+          "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/most-people-thought-clint-eastwood-191700690.html",
+          "source": "yahoo.com",
+          "date": "20261224T160000Z",
+          "lang": "English"
+        }
+      ]
     }
   }
 }
