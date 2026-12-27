@@ -1,6 +1,6 @@
 {
   "date": "2026-12-27",
-  "updated": "2026-12-27T02:08:25.716Z",
+  "updated": "2026-12-27T05:44:01.039Z",
   "qid": "Q1042",
   "name": "Seychelles",
   "status": "UN member state",
@@ -60,21 +60,6 @@
   "weather": {
     "source": "MET Norway",
     "hours": [
-      [
-        "2026-12-27T02",
-        27,
-        "lightrain"
-      ],
-      [
-        "2026-12-27T03",
-        27,
-        "rain"
-      ],
-      [
-        "2026-12-27T04",
-        27,
-        "heavyrain"
-      ],
       [
         "2026-12-27T05",
         27,
@@ -299,6 +284,21 @@
         "2026-12-29T01",
         27,
         "lightrainshowers_night"
+      ],
+      [
+        "2026-12-29T02",
+        27,
+        "heavyrainshowers_day"
+      ],
+      [
+        "2026-12-29T03",
+        26,
+        "heavyrain"
+      ],
+      [
+        "2026-12-29T04",
+        27,
+        "rainshowers_day"
       ]
     ]
   },
