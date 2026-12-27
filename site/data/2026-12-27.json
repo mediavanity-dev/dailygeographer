@@ -1,0 +1,349 @@
+{
+  "date": "2026-12-27",
+  "updated": "2026-12-27T02:08:25.716Z",
+  "qid": "Q1042",
+  "name": "Seychelles",
+  "status": "UN member state",
+  "officialName": "Seychelles",
+  "code": "SC",
+  "flag": {
+    "svg": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag%20of%20Seychelles.svg",
+    "alt": "Flag of Seychelles"
+  },
+  "facts": {
+    "Capital": "Victoria",
+    "Continent": "Africa",
+    "Population": "119,773",
+    "Area": "459 km²",
+    "Languages": "English, French, Seychellois Creole",
+    "Currency": "Seychellois rupee",
+    "Time zones": "Indian/Mahe, UTC+04:00",
+    "Calling code": "+248"
+  },
+  "map": "https://www.openstreetmap.org/?mlat=-7.1&mlon=52.766667#map=5/-7.1/52.766667",
+  "center": [
+    -7.1,
+    52.766667
+  ],
+  "neighbours": [
+    {
+      "code": "KM",
+      "name": "Comoros"
+    },
+    {
+      "code": "FR",
+      "name": "France"
+    },
+    {
+      "code": "MG",
+      "name": "Madagascar"
+    },
+    {
+      "code": "MU",
+      "name": "Mauritius"
+    },
+    {
+      "code": "TZ",
+      "name": "Tanzania"
+    }
+  ],
+  "capital": {
+    "name": "Victoria",
+    "lat": -4.623611111,
+    "lon": 55.454444444,
+    "tz": "Indian/Mahe"
+  },
+  "hello": {
+    "text": "Bonzour",
+    "lang": "Seychellois Creole"
+  },
+  "weather": {
+    "source": "MET Norway",
+    "hours": [
+      [
+        "2026-12-27T02",
+        27,
+        "lightrain"
+      ],
+      [
+        "2026-12-27T03",
+        27,
+        "rain"
+      ],
+      [
+        "2026-12-27T04",
+        27,
+        "heavyrain"
+      ],
+      [
+        "2026-12-27T05",
+        27,
+        "rain"
+      ],
+      [
+        "2026-12-27T06",
+        27,
+        "lightrain"
+      ],
+      [
+        "2026-12-27T07",
+        27,
+        "cloudy"
+      ],
+      [
+        "2026-12-27T08",
+        27,
+        "lightrain"
+      ],
+      [
+        "2026-12-27T09",
+        27,
+        "lightrain"
+      ],
+      [
+        "2026-12-27T10",
+        27,
+        "lightrainshowers_day"
+      ],
+      [
+        "2026-12-27T11",
+        28,
+        "cloudy"
+      ],
+      [
+        "2026-12-27T12",
+        28,
+        "lightrain"
+      ],
+      [
+        "2026-12-27T13",
+        28,
+        "rainshowers_day"
+      ],
+      [
+        "2026-12-27T14",
+        27,
+        "rain"
+      ],
+      [
+        "2026-12-27T15",
+        27,
+        "lightrainshowers_night"
+      ],
+      [
+        "2026-12-27T16",
+        27,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-27T17",
+        27,
+        "heavyrainshowers_night"
+      ],
+      [
+        "2026-12-27T18",
+        26,
+        "lightrain"
+      ],
+      [
+        "2026-12-27T19",
+        26,
+        "cloudy"
+      ],
+      [
+        "2026-12-27T20",
+        26,
+        "cloudy"
+      ],
+      [
+        "2026-12-27T21",
+        27,
+        "rain"
+      ],
+      [
+        "2026-12-27T22",
+        26,
+        "lightrain"
+      ],
+      [
+        "2026-12-27T23",
+        26,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-28T00",
+        26,
+        "cloudy"
+      ],
+      [
+        "2026-12-28T01",
+        26,
+        "lightrain"
+      ],
+      [
+        "2026-12-28T02",
+        27,
+        "rainshowers_day"
+      ],
+      [
+        "2026-12-28T03",
+        27,
+        "lightrainshowers_day"
+      ],
+      [
+        "2026-12-28T04",
+        27,
+        "fair_day"
+      ],
+      [
+        "2026-12-28T05",
+        27,
+        "lightrainshowers_day"
+      ],
+      [
+        "2026-12-28T06",
+        28,
+        "lightrainshowers_day"
+      ],
+      [
+        "2026-12-28T07",
+        28,
+        "rainshowers_day"
+      ],
+      [
+        "2026-12-28T08",
+        27,
+        "rainshowers_day"
+      ],
+      [
+        "2026-12-28T09",
+        28,
+        "lightrainshowers_day"
+      ],
+      [
+        "2026-12-28T10",
+        28,
+        "rainshowers_day"
+      ],
+      [
+        "2026-12-28T11",
+        28,
+        "rain"
+      ],
+      [
+        "2026-12-28T12",
+        28,
+        "heavyrain"
+      ],
+      [
+        "2026-12-28T13",
+        26,
+        "rain"
+      ],
+      [
+        "2026-12-28T14",
+        27,
+        "lightrainshowers_day"
+      ],
+      [
+        "2026-12-28T15",
+        27,
+        "lightrainshowers_night"
+      ],
+      [
+        "2026-12-28T16",
+        27,
+        "heavyrainshowers_night"
+      ],
+      [
+        "2026-12-28T17",
+        27,
+        "rain"
+      ],
+      [
+        "2026-12-28T18",
+        27,
+        "rainshowers_night"
+      ],
+      [
+        "2026-12-28T19",
+        27,
+        "lightrain"
+      ],
+      [
+        "2026-12-28T20",
+        26,
+        "lightrainshowers_night"
+      ],
+      [
+        "2026-12-28T21",
+        27,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-28T22",
+        27,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-28T23",
+        27,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-29T00",
+        27,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-29T01",
+        27,
+        "lightrainshowers_night"
+      ]
+    ]
+  },
+  "summary": {
+    "extract": "Seychelles, officially the Republic of Seychelles, is an archipelagic country consisting of 115 islands in the Indian Ocean. Its capital and largest city, Victoria, is 1,500 kilometres east of mainland Africa. Nearby island countries and territories include the Maldives, Comoros, Madagascar, Mauritius, and the French overseas departments of Mayotte and Réunion to the south; and the Chagos Archipelago to the east.\nSeychelles is the smallest country in Africa as well as the least populated sovereign African country, with an estimated population of 100,600 in 2022.",
+    "url": "https://en.wikipedia.org/wiki/Seychelles"
+  },
+  "history": {
+    "title": "History of Seychelles",
+    "paragraphs": [
+      "The history of Seychelles dates back to the fourth of the Portuguese India Armadas led by Vasco da Gama, though Seychelles was likely already known to Arab navigators and other sailors for many centuries. On 15 March 1503, the scrivener Thomé Lopes noted the sighting of an elevated island, doubtless one of the granitic islands and almost certainly Silhouette Island. The first recorded landing was by the men of the English East India Company ship Ascension, which arrived in Seychelles in January 1609. The islands were claimed by France in 1756. Seychelles remained uninhabited until the first settlers arrived on board the ship Thélemaque, which arrived on 27 August 1770. Captain Leblanc Lecore landed the first colonists, comprising 15 white men, eight Africans and five Indians. The Seychellois Creole language developed as a means of communication between the different races. The British frigate Orpheus commanded by Captain Henry Newcome arrived at Mahé on 16 May 1794. Terms of capitulation were drawn up and the next day Seychelles was surrendered to Britain. Following the fall of Mauritius to British forces, Captain Phillip Beaver of the Nisus arrived at Mahé on 23 April 1811 and took possession of Seychelles as a permanent colony of Britain. The Seychelles became an independent republic in 1976. Following a coup d'état, a socialist one-party state ruled the country from 1977 to 1993. The subsequent democratic Presidential elections were won by candidates of the same party."
+    ],
+    "url": "https://en.wikipedia.org/wiki/History_of_Seychelles"
+  },
+  "news": {
+    "local": {
+      "label": "Last month",
+      "items": [
+        {
+          "title": "Prison commissioner visits youth offenders facilities on Praslin",
+          "url": "https://www.nation.sc/articles/33401/prison-commissioner-visits-youth-offenders-facilities-on-praslin",
+          "source": "nation.sc",
+          "date": "20261128T071500Z",
+          "lang": "English"
+        },
+        {
+          "title": "Seychelles urged to explore rare earth mining potential",
+          "url": "https://www.nation.sc/articles/33397/seychelles-urged-to-explore-rare-earth-mining-potential",
+          "source": "nation.sc",
+          "date": "20261128T071500Z",
+          "lang": "English"
+        }
+      ]
+    },
+    "international": {
+      "label": "Last 24 hours",
+      "items": [
+        {
+          "title": "Tamil Nadu: Fishermen observe strike, offer special prayers on 22nd anniversary of tsunami",
+          "url": "http://www.indiagazette.com/news/279525499/tamil-nadu-fishermen-observe-strike-offer-special-prayers-on-22nd-anniversary-of-tsunami",
+          "source": "indiagazette.com",
+          "date": "20261226T063000Z",
+          "lang": "English"
+        }
+      ]
+    }
+  }
+}
