@@ -1,6 +1,6 @@
 {
   "date": "2026-12-27",
-  "updated": "2026-12-27T05:44:01.039Z",
+  "updated": "2026-12-27T13:10:10.583Z",
   "qid": "Q1042",
   "name": "Seychelles",
   "status": "UN member state",
@@ -61,134 +61,99 @@
     "source": "MET Norway",
     "hours": [
       [
-        "2026-12-27T05",
-        27,
-        "rain"
-      ],
-      [
-        "2026-12-27T06",
-        27,
-        "lightrain"
-      ],
-      [
-        "2026-12-27T07",
-        27,
-        "cloudy"
-      ],
-      [
-        "2026-12-27T08",
-        27,
-        "lightrain"
-      ],
-      [
-        "2026-12-27T09",
-        27,
-        "lightrain"
-      ],
-      [
-        "2026-12-27T10",
-        27,
-        "lightrainshowers_day"
-      ],
-      [
-        "2026-12-27T11",
-        28,
-        "cloudy"
-      ],
-      [
         "2026-12-27T12",
-        28,
-        "lightrain"
+        27,
+        "rainshowers_day"
       ],
       [
         "2026-12-27T13",
-        28,
-        "rainshowers_day"
+        27,
+        "partlycloudy_day"
       ],
       [
         "2026-12-27T14",
         27,
-        "rain"
+        "partlycloudy_day"
       ],
       [
         "2026-12-27T15",
         27,
-        "lightrainshowers_night"
+        "heavyrainshowers_night"
       ],
       [
         "2026-12-27T16",
-        27,
-        "partlycloudy_night"
+        26,
+        "heavyrain"
       ],
       [
         "2026-12-27T17",
         27,
-        "heavyrainshowers_night"
+        "lightrainshowers_night"
       ],
       [
         "2026-12-27T18",
-        26,
-        "lightrain"
+        27,
+        "lightrainshowers_night"
       ],
       [
         "2026-12-27T19",
-        26,
-        "cloudy"
+        27,
+        "rainshowers_night"
       ],
       [
         "2026-12-27T20",
-        26,
-        "cloudy"
+        27,
+        "lightrainshowers_night"
       ],
       [
         "2026-12-27T21",
         27,
-        "rain"
+        "rainshowers_night"
       ],
       [
         "2026-12-27T22",
-        26,
-        "lightrain"
+        27,
+        "heavyrainshowers_night"
       ],
       [
         "2026-12-27T23",
-        26,
-        "partlycloudy_night"
+        27,
+        "lightrainshowers_night"
       ],
       [
         "2026-12-28T00",
-        26,
-        "cloudy"
+        27,
+        "partlycloudy_night"
       ],
       [
         "2026-12-28T01",
-        26,
-        "lightrain"
+        27,
+        "partlycloudy_night"
       ],
       [
         "2026-12-28T02",
         27,
-        "rainshowers_day"
-      ],
-      [
-        "2026-12-28T03",
-        27,
-        "lightrainshowers_day"
-      ],
-      [
-        "2026-12-28T04",
-        27,
         "fair_day"
       ],
       [
+        "2026-12-28T03",
+        28,
+        "fair_day"
+      ],
+      [
+        "2026-12-28T04",
+        28,
+        "partlycloudy_day"
+      ],
+      [
         "2026-12-28T05",
-        27,
-        "lightrainshowers_day"
+        28,
+        "fair_day"
       ],
       [
         "2026-12-28T06",
         28,
-        "lightrainshowers_day"
+        "rainshowers_day"
       ],
       [
         "2026-12-28T07",
@@ -198,7 +163,7 @@
       [
         "2026-12-28T08",
         27,
-        "rainshowers_day"
+        "lightrainshowers_day"
       ],
       [
         "2026-12-28T09",
@@ -208,22 +173,22 @@
       [
         "2026-12-28T10",
         28,
-        "rainshowers_day"
+        "lightrainshowers_day"
       ],
       [
         "2026-12-28T11",
         28,
-        "rain"
+        "lightrainshowers_day"
       ],
       [
         "2026-12-28T12",
         28,
-        "heavyrain"
+        "rainshowers_day"
       ],
       [
         "2026-12-28T13",
-        26,
-        "rain"
+        27,
+        "heavyrainshowers_day"
       ],
       [
         "2026-12-28T14",
@@ -233,72 +198,107 @@
       [
         "2026-12-28T15",
         27,
-        "lightrainshowers_night"
+        "fair_night"
       ],
       [
         "2026-12-28T16",
         27,
-        "heavyrainshowers_night"
+        "partlycloudy_night"
       ],
       [
         "2026-12-28T17",
         27,
-        "rain"
+        "lightrainshowers_night"
       ],
       [
         "2026-12-28T18",
         27,
-        "rainshowers_night"
+        "partlycloudy_night"
       ],
       [
         "2026-12-28T19",
         27,
-        "lightrain"
+        "partlycloudy_night"
       ],
       [
         "2026-12-28T20",
-        26,
-        "lightrainshowers_night"
+        27,
+        "clearsky_night"
       ],
       [
         "2026-12-28T21",
         27,
-        "partlycloudy_night"
+        "fair_night"
       ],
       [
         "2026-12-28T22",
         27,
-        "partlycloudy_night"
+        "rainshowers_night"
       ],
       [
         "2026-12-28T23",
         27,
-        "partlycloudy_night"
+        "rainshowers_night"
       ],
       [
         "2026-12-29T00",
         27,
-        "partlycloudy_night"
+        "fair_night"
       ],
       [
         "2026-12-29T01",
         27,
-        "lightrainshowers_night"
+        "rainshowers_night"
       ],
       [
         "2026-12-29T02",
         27,
-        "heavyrainshowers_day"
+        "rainshowers_day"
       ],
       [
         "2026-12-29T03",
-        26,
-        "heavyrain"
+        27,
+        "fair_day"
       ],
       [
         "2026-12-29T04",
         27,
-        "rainshowers_day"
+        "fair_day"
+      ],
+      [
+        "2026-12-29T05",
+        28,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-29T06",
+        28,
+        "fair_day"
+      ],
+      [
+        "2026-12-29T07",
+        28,
+        "lightrainshowers_day"
+      ],
+      [
+        "2026-12-29T08",
+        28,
+        "lightrainshowers_day"
+      ],
+      [
+        "2026-12-29T09",
+        28,
+        "lightrainshowers_day"
+      ],
+      [
+        "2026-12-29T10",
+        28,
+        "lightrainshowers_day"
+      ],
+      [
+        "2026-12-29T11",
+        28,
+        "lightrainshowers_day"
       ]
     ]
   },
