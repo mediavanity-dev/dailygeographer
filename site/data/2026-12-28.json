@@ -1,6 +1,6 @@
 {
   "date": "2026-12-28",
-  "updated": "2026-12-28T02:36:56.805Z",
+  "updated": "2026-12-28T06:20:52.912Z",
   "qid": "Q1000",
   "name": "Gabon",
   "status": "UN member state",
@@ -60,26 +60,6 @@
   "weather": {
     "source": "MET Norway",
     "hours": [
-      [
-        "2026-12-28T02",
-        25,
-        "partlycloudy_night"
-      ],
-      [
-        "2026-12-28T03",
-        25,
-        "partlycloudy_night"
-      ],
-      [
-        "2026-12-28T04",
-        25,
-        "fair_night"
-      ],
-      [
-        "2026-12-28T05",
-        25,
-        "fair_day"
-      ],
       [
         "2026-12-28T06",
         25,
@@ -299,6 +279,26 @@
         "2026-12-30T01",
         26,
         "cloudy"
+      ],
+      [
+        "2026-12-30T02",
+        27,
+        "cloudy"
+      ],
+      [
+        "2026-12-30T03",
+        26,
+        "cloudy"
+      ],
+      [
+        "2026-12-30T04",
+        26,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-30T05",
+        26,
+        "partlycloudy_day"
       ]
     ]
   },
@@ -318,7 +318,7 @@
   },
   "news": {
     "local": {
-      "label": "Last 24 hours",
+      "label": "Last month",
       "items": [
         {
           "title": "Jacques Ekomié brille avec un but et une passe décisive pour Wrexham",
@@ -353,6 +353,20 @@
           "url": "https://www.gabonews.com/fr/actus/societe/article/noel-ensemble-ca-arrive-chez-vous-justine-judith",
           "source": "gabonews.com",
           "date": "20261227T080000Z",
+          "lang": "French"
+        },
+        {
+          "title": "Système scolaire et universitaire: Professeur Serge Loungou * appelle à une  Révolution académique  -",
+          "url": "https://gabonactu.com/blog/2026/12/06/systeme-scolaire-et-universitaire-professeur-serge-loungou-appelle-a-une-revolution-academique/",
+          "source": "gabonactu.com",
+          "date": "20261206T160000Z",
+          "lang": "French"
+        },
+        {
+          "title": "Affaire Bob Mengome: une libération possible le 19 janvier 2027 -",
+          "url": "https://gabonactu.com/blog/2026/12/06/affaire-bob-mengome-une-liberation-possible-le-19-janvier-2027/",
+          "source": "gabonactu.com",
+          "date": "20261206T160000Z",
           "lang": "French"
         }
       ]
