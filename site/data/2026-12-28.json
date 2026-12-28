@@ -1,6 +1,6 @@
 {
   "date": "2026-12-28",
-  "updated": "2026-12-28T06:20:52.912Z",
+  "updated": "2026-12-28T16:49:36.625Z",
   "qid": "Q1000",
   "name": "Gabon",
   "status": "UN member state",
@@ -61,89 +61,39 @@
     "source": "MET Norway",
     "hours": [
       [
-        "2026-12-28T06",
-        25,
-        "rainshowers_day"
-      ],
-      [
-        "2026-12-28T07",
-        25,
-        "lightrain"
-      ],
-      [
-        "2026-12-28T08",
-        26,
-        "partlycloudy_day"
-      ],
-      [
-        "2026-12-28T09",
-        27,
-        "partlycloudy_day"
-      ],
-      [
-        "2026-12-28T10",
-        28,
-        "partlycloudy_day"
-      ],
-      [
-        "2026-12-28T11",
-        28,
-        "fair_day"
-      ],
-      [
-        "2026-12-28T12",
-        28,
-        "lightrainshowers_day"
-      ],
-      [
-        "2026-12-28T13",
-        28,
-        "lightrainshowers_day"
-      ],
-      [
-        "2026-12-28T14",
-        28,
-        "cloudy"
-      ],
-      [
-        "2026-12-28T15",
-        28,
-        "rain"
-      ],
-      [
         "2026-12-28T16",
-        28,
-        "rain"
+        27,
+        "lightrainshowers_day"
       ],
       [
         "2026-12-28T17",
         28,
-        "heavyrain"
+        "lightrainshowers_night"
       ],
       [
         "2026-12-28T18",
         27,
-        "heavyrain"
+        "cloudy"
       ],
       [
         "2026-12-28T19",
         27,
-        "lightrain"
+        "lightrainshowers_night"
       ],
       [
         "2026-12-28T20",
-        28,
-        "cloudy"
+        27,
+        "rain"
       ],
       [
         "2026-12-28T21",
-        28,
-        "rain"
+        27,
+        "cloudy"
       ],
       [
         "2026-12-28T22",
         27,
-        "lightrain"
+        "cloudy"
       ],
       [
         "2026-12-28T23",
@@ -152,18 +102,18 @@
       ],
       [
         "2026-12-29T00",
-        26,
-        "partlycloudy_night"
+        27,
+        "lightrain"
       ],
       [
         "2026-12-29T01",
-        26,
-        "partlycloudy_night"
+        27,
+        "cloudy"
       ],
       [
         "2026-12-29T02",
         26,
-        "partlycloudy_night"
+        "cloudy"
       ],
       [
         "2026-12-29T03",
@@ -177,52 +127,52 @@
       ],
       [
         "2026-12-29T05",
-        26,
-        "heavyrain"
+        25,
+        "lightrain"
       ],
       [
         "2026-12-29T06",
-        25,
+        26,
         "heavyrain"
       ],
       [
         "2026-12-29T07",
         25,
-        "rain"
+        "heavyrain"
       ],
       [
         "2026-12-29T08",
         26,
-        "lightrain"
+        "rain"
       ],
       [
         "2026-12-29T09",
-        26,
-        "rain"
+        27,
+        "lightrain"
       ],
       [
         "2026-12-29T10",
         27,
-        "heavyrain"
-      ],
-      [
-        "2026-12-29T11",
-        27,
         "lightrain"
       ],
       [
-        "2026-12-29T12",
-        27,
+        "2026-12-29T11",
+        28,
         "partlycloudy_day"
+      ],
+      [
+        "2026-12-29T12",
+        28,
+        "lightrain"
       ],
       [
         "2026-12-29T13",
         28,
-        "lightrainshowers_day"
+        "rain"
       ],
       [
         "2026-12-29T14",
-        28,
+        27,
         "rainshowers_day"
       ],
       [
@@ -233,17 +183,17 @@
       [
         "2026-12-29T16",
         28,
-        "rain"
+        "rainshowers_day"
       ],
       [
         "2026-12-29T17",
         28,
-        "lightrainshowers_night"
+        "rainshowers_night"
       ],
       [
         "2026-12-29T18",
         28,
-        "partlycloudy_night"
+        "cloudy"
       ],
       [
         "2026-12-29T19",
@@ -252,22 +202,22 @@
       ],
       [
         "2026-12-29T20",
-        28,
-        "cloudy"
+        27,
+        "lightrain"
       ],
       [
         "2026-12-29T21",
-        28,
-        "heavyrain"
+        27,
+        "rain"
       ],
       [
         "2026-12-29T22",
         27,
-        "heavyrain"
+        "lightrain"
       ],
       [
         "2026-12-29T23",
-        26,
+        27,
         "lightrain"
       ],
       [
@@ -278,17 +228,17 @@
       [
         "2026-12-30T01",
         26,
-        "cloudy"
+        "heavyrain"
       ],
       [
         "2026-12-30T02",
-        27,
-        "cloudy"
+        25,
+        "lightrain"
       ],
       [
         "2026-12-30T03",
         26,
-        "cloudy"
+        "partlycloudy_night"
       ],
       [
         "2026-12-30T04",
@@ -298,7 +248,57 @@
       [
         "2026-12-30T05",
         26,
-        "partlycloudy_day"
+        "lightrain"
+      ],
+      [
+        "2026-12-30T06",
+        26,
+        "cloudy"
+      ],
+      [
+        "2026-12-30T07",
+        26,
+        "lightrain"
+      ],
+      [
+        "2026-12-30T08",
+        27,
+        "cloudy"
+      ],
+      [
+        "2026-12-30T09",
+        28,
+        "cloudy"
+      ],
+      [
+        "2026-12-30T10",
+        28,
+        "cloudy"
+      ],
+      [
+        "2026-12-30T11",
+        28,
+        "lightrain"
+      ],
+      [
+        "2026-12-30T12",
+        28,
+        "rain"
+      ],
+      [
+        "2026-12-30T13",
+        28,
+        "rainshowers_day"
+      ],
+      [
+        "2026-12-30T14",
+        28,
+        "rainshowers_day"
+      ],
+      [
+        "2026-12-30T15",
+        28,
+        "heavyrainshowers_day"
       ]
     ]
   },
@@ -372,8 +372,51 @@
       ]
     },
     "international": {
-      "label": "No recent headlines found",
-      "items": []
+      "label": "Last 7 days",
+      "items": [
+        {
+          "title": "Cameroon: Nine Women Killed in Stampede At Concert in Cameroon",
+          "url": "https://allafrica.com/stories/202612280081.html",
+          "source": "allafrica.com",
+          "date": "20261228T070000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Cybastion and Endeavor sign power MoU for African comms",
+          "url": "https://developingtelecoms.com/telecom-technology/energy-sustainability/21337-cybastion-and-endeavor-sign-power-mou-for-african-comms.html",
+          "source": "developingtelecoms.com",
+          "date": "20261228T003000Z",
+          "lang": "English"
+        },
+        {
+          "title": "DNA Reveals a Mysterious Population Collapse in The Congo Rainforest 1, 400 Years Ago",
+          "url": "https://www.sciencealert.com/dna-reveals-a-mysterious-population-collapse-in-the-congo-rainforest-1400-years-ago",
+          "source": "sciencealert.com",
+          "date": "20261227T174500Z",
+          "lang": "English"
+        },
+        {
+          "title": "Nine women killed in stampede at concert in Cameroon",
+          "url": "https://www.premiumtimesng.com/foreign/935093-nine-women-killed-in-stampede-at-concert-in-cameroon.html",
+          "source": "premiumtimesng.com",
+          "date": "20261227T171500Z",
+          "lang": "English"
+        },
+        {
+          "title": "The Heroes That Molded Me: Thomas Sankara",
+          "url": "https://www.ghanamma.com/2026/12/27/the-heroes-that-molded-me-thomas-sankara-4/",
+          "source": "ghanamma.com",
+          "date": "20261227T160000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Free route airspace cut 1, 218 tonnes of fuel in East Africa trials",
+          "url": "https://www.ghanamma.com/2026/12/22/free-route-airspace-cut-1218-tonnes-of-fuel-in-east-africa-trials-2/",
+          "source": "ghanamma.com",
+          "date": "20261222T063000Z",
+          "lang": "English"
+        }
+      ]
     }
   }
 }
