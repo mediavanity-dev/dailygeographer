@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "updated": "2026-12-29T01:51:17.039Z",
+  "updated": "2026-12-29T04:29:36.620Z",
   "qid": "Q1025",
   "name": "Mauritania",
   "status": "UN member state",
@@ -57,21 +57,6 @@
   "weather": {
     "source": "MET Norway",
     "hours": [
-      [
-        "2026-12-29T01",
-        19,
-        "clearsky_night"
-      ],
-      [
-        "2026-12-29T02",
-        18,
-        "clearsky_night"
-      ],
-      [
-        "2026-12-29T03",
-        18,
-        "fair_night"
-      ],
       [
         "2026-12-29T04",
         17,
@@ -296,6 +281,21 @@
         "2026-12-31T00",
         21,
         "clearsky_night"
+      ],
+      [
+        "2026-12-31T01",
+        20,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-31T02",
+        19,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-31T03",
+        18,
+        "clearsky_night"
       ]
     ]
   },
@@ -318,6 +318,34 @@
     "local": {
       "label": "Last 24 hours",
       "items": [
+        {
+          "title": "La crise de la commercialisation du poulpe perturbe sérieusement la pêche traditionnelle à Nouadhibou",
+          "url": "http://www.cridem.org/C_Info.php?article=799813",
+          "source": "cridem.org",
+          "date": "20261229T031500Z",
+          "lang": "French"
+        },
+        {
+          "title": "Mauritanie: les inspecteurs de lenseignement secondaire et technique manifestent devant le ministère de l  Éducation",
+          "url": "http://www.cridem.org/C_Info.php?article=799811",
+          "source": "cridem.org",
+          "date": "20261229T031500Z",
+          "lang": "French"
+        },
+        {
+          "title": "الضرائب توفر أزيد من 104 مليارات أوقية من موارد ميزانية 2027%",
+          "url": "https://saharamedias.net/272350/",
+          "source": "saharamedias.net",
+          "date": "20261229T020000Z",
+          "lang": "Arabic"
+        },
+        {
+          "title": "وزارة التربية تفتح باب الترشح الحر للامتحانات الوطنية%",
+          "url": "https://saharamedias.net/272353/",
+          "source": "saharamedias.net",
+          "date": "20261229T020000Z",
+          "lang": "Arabic"
+        },
         {
           "title": "نيجيريا تغلق معابر حدودية مع النيجر بعد تدفق 20 ألفًا من عرب المحاميد",
           "url": "https://www.aqlame.com/node/44963",
@@ -344,34 +372,6 @@
           "url": "https://www.alakhbar.info/6b32c96507b13b00017d128f/",
           "source": "alakhbar.info",
           "date": "20261228T230000Z",
-          "lang": "Arabic"
-        },
-        {
-          "title": "La Mauritanie prévoit des recettes de 64 millions de dollars du projet GTA en 2027",
-          "url": "http://www.cridem.org/C_Info.php?article=799809",
-          "source": "cridem.org",
-          "date": "20261228T230000Z",
-          "lang": "French"
-        },
-        {
-          "title": "La Mauritanie projette un excédent budgétaire global de 6, 2 milliards douguiyas porté par la hausse des recettes fiscales et extractives",
-          "url": "http://www.cridem.org/C_Info.php?article=799804",
-          "source": "cridem.org",
-          "date": "20261228T230000Z",
-          "lang": "French"
-        },
-        {
-          "title": "Des députés de lopposition critiquent le déclin des performances de lAssemblée nationale",
-          "url": "https://www.lecalame.info/?q=node/19310",
-          "source": "lecalame.info",
-          "date": "20261228T214500Z",
-          "lang": "French"
-        },
-        {
-          "title": "ميزانية 2027 .. انسحاب المعارضة والأغلبية تدافع عن رفض تعديلاتها%",
-          "url": "https://saharamedias.net/272317/",
-          "source": "saharamedias.net",
-          "date": "20261228T210000Z",
           "lang": "Arabic"
         }
       ]
