@@ -1,0 +1,441 @@
+{
+  "date": "2026-12-29",
+  "updated": "2026-12-29T01:51:17.039Z",
+  "qid": "Q1025",
+  "name": "Mauritania",
+  "status": "UN member state",
+  "officialName": "Mauritania",
+  "code": "MR",
+  "flag": {
+    "svg": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag%20of%20Mauritania.svg",
+    "alt": "Flag of Mauritania"
+  },
+  "facts": {
+    "Capital": "Nouakchott",
+    "Continent": "Africa",
+    "Population": "4,736,139",
+    "Area": "1,030,700 km²",
+    "Languages": "Arabic, French",
+    "Currency": "Mauritanian ouguiya",
+    "Time zones": "Africa/Nouakchott, UTC+00:00",
+    "Calling code": "+222"
+  },
+  "map": "https://www.openstreetmap.org/?mlat=21.0&mlon=-11.0#map=5/21.0/-11.0",
+  "center": [
+    21,
+    -11
+  ],
+  "neighbours": [
+    {
+      "code": "DZ",
+      "name": "Algeria"
+    },
+    {
+      "code": "ML",
+      "name": "Mali"
+    },
+    {
+      "code": "SN",
+      "name": "Senegal"
+    },
+    {
+      "code": "EH",
+      "name": "Western Sahara"
+    }
+  ],
+  "capital": {
+    "name": "Nouakchott",
+    "lat": 18.08581,
+    "lon": -15.9785,
+    "tz": "Africa/Nouakchott"
+  },
+  "hello": {
+    "text": "مرحبا",
+    "say": "Marhaban",
+    "lang": "Arabic"
+  },
+  "weather": {
+    "source": "MET Norway",
+    "hours": [
+      [
+        "2026-12-29T01",
+        19,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-29T02",
+        18,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-29T03",
+        18,
+        "fair_night"
+      ],
+      [
+        "2026-12-29T04",
+        17,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-29T05",
+        17,
+        "fair_night"
+      ],
+      [
+        "2026-12-29T06",
+        16,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-29T07",
+        16,
+        "fair_night"
+      ],
+      [
+        "2026-12-29T08",
+        16,
+        "fair_day"
+      ],
+      [
+        "2026-12-29T09",
+        17,
+        "fair_day"
+      ],
+      [
+        "2026-12-29T10",
+        18,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-29T11",
+        20,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-29T12",
+        22,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-29T13",
+        24,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-29T14",
+        25,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-29T15",
+        25,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-29T16",
+        25,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-29T17",
+        25,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-29T18",
+        25,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-29T19",
+        24,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-29T20",
+        23,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-29T21",
+        22,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-29T22",
+        21,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-29T23",
+        21,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-30T00",
+        20,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-30T01",
+        20,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-30T02",
+        20,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-30T03",
+        19,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-30T04",
+        18,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-30T05",
+        18,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-30T06",
+        17,
+        "fair_night"
+      ],
+      [
+        "2026-12-30T07",
+        17,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-30T08",
+        17,
+        "fair_day"
+      ],
+      [
+        "2026-12-30T09",
+        17,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-30T10",
+        19,
+        "fair_day"
+      ],
+      [
+        "2026-12-30T11",
+        21,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-30T12",
+        23,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-30T13",
+        24,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-30T14",
+        25,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-30T15",
+        26,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-30T16",
+        26,
+        "fair_day"
+      ],
+      [
+        "2026-12-30T17",
+        26,
+        "fair_day"
+      ],
+      [
+        "2026-12-30T18",
+        25,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-30T19",
+        24,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-30T20",
+        23,
+        "fair_night"
+      ],
+      [
+        "2026-12-30T21",
+        23,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-30T22",
+        22,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-30T23",
+        22,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-31T00",
+        21,
+        "clearsky_night"
+      ]
+    ]
+  },
+  "summary": {
+    "extract": "Mauritania, officially the Islamic Republic of Mauritania, is a country in the Maghreb region of West Africa. It is bordered by the Atlantic Ocean to the west, Western Sahara to the north and northwest, Algeria to the northeast, Mali to the east and southeast, and Senegal to the southwest. By land area, Mauritania is the 11th-largest country in Africa and the 28th-largest in the world; 90% of its territory is in the Sahara desert. Most of its population of 5.4 million live in the temperate south of the country; roughly a third of the population is concentrated in the capital and largest city, Nouakchott, on the Atlantic coast.",
+    "url": "https://en.wikipedia.org/wiki/Mauritania"
+  },
+  "history": {
+    "title": "History of Mauritania",
+    "paragraphs": [
+      "The original inhabitants of Mauritania were the Bafour, presumably a mixed Berber–Mande ethnic group, connected to the contemporary Arabized minor social group of Imraguen (\"fishermen\") on the Atlantic coast.",
+      "The territory of Mauritania was on the fringe of geographical knowledge of Libya in classical antiquity. Berber immigration took place from about the 3rd century. Mauritania takes its name from the ancient Berber kingdom and later Roman province of Mauretania, and thus ultimately from the Mauri people, even though the respective territories do not overlap, historical Mauritania being considerably further north than modern Mauritania.",
+      "The Umayyads were the first Arab Muslims to enter Mauritania. During the Islamic conquests, they made incursions into Mauritania and were present in the region by the end of the 7th century. Many Berber tribes in Mauritania fled the arrival of the Arabs to the Gao region in Mali.",
+      "The European colonial powers of the 19th century had little interest in Mauritania. The French Republic was mostly interested in the territory for strategic reason, as a connection between their possessions in North and in West Africa. Mauritania thus became part of French West Africa in 1904, but colonial control was mostly limited to the coast and the Saharan trade routes, and there were territories nominally within French West Africa which were not reached by European control as late as 1955.",
+      "In 1960, the Islamic Republic of Mauritania became Independent of France. The conflict over the former Spanish territory of Western Sahara in 1976 resulted in partial annexation by Mauritania, withdrawn in favour of Morocco in 1979. The long-serving President Maaouya Ould Sid'Ahmed Taya was ousted by the military of Mauritania and replaced by the Military Council for Justice and Democracy in a coup d'état in 2005. A new constitution was passed in 2006. An indecisive election in 2007 triggered another coup in 2008. A leader of the 2005 coup, Mohamed Ould Abdel Aziz, was elected president in 2009. After his ten-year presidency, Mohamed Ould Ghazouani's victory in the 2019 Mauritanian presidential election was presented as having been the country's first peaceful transition of power since independence."
+    ],
+    "url": "https://en.wikipedia.org/wiki/History_of_Mauritania"
+  },
+  "news": {
+    "local": {
+      "label": "Last 24 hours",
+      "items": [
+        {
+          "title": "نيجيريا تغلق معابر حدودية مع النيجر بعد تدفق 20 ألفًا من عرب المحاميد",
+          "url": "https://www.aqlame.com/node/44963",
+          "source": "aqlame.com",
+          "date": "20261228T234500Z",
+          "lang": "Arabic"
+        },
+        {
+          "title": "تجدد الاحتجاجات في واد أمور إثر حريق بالمولد الكهربائي",
+          "url": "https://www.alakhbar.info/6b32ea1d07b13b00017d12a6/",
+          "source": "alakhbar.info",
+          "date": "20261228T234500Z",
+          "lang": "Arabic"
+        },
+        {
+          "title": "موريتانيا تتجه إلى تشديد العقوبات على مستوردي وموزعي الأكياس البلاستيكية المحظورة",
+          "url": "https://www.aqlame.com/node/44962",
+          "source": "aqlame.com",
+          "date": "20261228T234500Z",
+          "lang": "Arabic"
+        },
+        {
+          "title": "مفتشو التعليم الثانوي يحتجون أمام الوزارة لتلبية مطالبهم",
+          "url": "https://www.alakhbar.info/6b32c96507b13b00017d128f/",
+          "source": "alakhbar.info",
+          "date": "20261228T230000Z",
+          "lang": "Arabic"
+        },
+        {
+          "title": "La Mauritanie prévoit des recettes de 64 millions de dollars du projet GTA en 2027",
+          "url": "http://www.cridem.org/C_Info.php?article=799809",
+          "source": "cridem.org",
+          "date": "20261228T230000Z",
+          "lang": "French"
+        },
+        {
+          "title": "La Mauritanie projette un excédent budgétaire global de 6, 2 milliards douguiyas porté par la hausse des recettes fiscales et extractives",
+          "url": "http://www.cridem.org/C_Info.php?article=799804",
+          "source": "cridem.org",
+          "date": "20261228T230000Z",
+          "lang": "French"
+        },
+        {
+          "title": "Des députés de lopposition critiquent le déclin des performances de lAssemblée nationale",
+          "url": "https://www.lecalame.info/?q=node/19310",
+          "source": "lecalame.info",
+          "date": "20261228T214500Z",
+          "lang": "French"
+        },
+        {
+          "title": "ميزانية 2027 .. انسحاب المعارضة والأغلبية تدافع عن رفض تعديلاتها%",
+          "url": "https://saharamedias.net/272317/",
+          "source": "saharamedias.net",
+          "date": "20261228T210000Z",
+          "lang": "Arabic"
+        }
+      ]
+    },
+    "international": {
+      "label": "Last 7 days",
+      "items": [
+        {
+          "title": "Gambia Brings Home 371 Migrants From Morocco",
+          "url": "https://www.riotimesonline.com/gambia-repatriates-371-migrants-morocco-december-2026/",
+          "source": "riotimesonline.com",
+          "date": "20261228T224500Z",
+          "lang": "English"
+        },
+        {
+          "title": "When Christmas Became A Fight For Freedom In The Caribbean - Dominican Republic Post – Caribbean News, Business, Travel & Culture",
+          "url": "https://dominicanrepublicpost.com/when-christmas-became-a-fight-for-freedom-in-the-caribbean/",
+          "source": "dominicanrepublicpost.com",
+          "date": "20261228T210000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Ukraine supplies al - Qaeda - linked rebels in Mali with drones, training",
+          "url": "https://www.jpost.com:443/international/internationalrussia-ukraine-war/article-919548",
+          "source": "jpost.com",
+          "date": "20261228T150000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Govt reaffirms commitment to national languages in schools",
+          "url": "https://thepoint.gm/africa/gambia/national-news/govt-reaffirms-commitment-to-national-languages-in-schools",
+          "source": "thepoint.gm",
+          "date": "20261228T144500Z",
+          "lang": "English"
+        },
+        {
+          "title": "Cybastion and Endeavor sign power MoU for African comms",
+          "url": "https://developingtelecoms.com/telecom-technology/energy-sustainability/21337-cybastion-and-endeavor-sign-power-mou-for-african-comms.html",
+          "source": "developingtelecoms.com",
+          "date": "20261228T003000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Africa | The Peninsula Qatar",
+          "url": "https://thepeninsulaqatar.com/category/Africa",
+          "source": "thepeninsulaqatar.com",
+          "date": "20261227T120000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Arab News | IsDB 2026: Big - ticket infrastructure, new partnerships and a Baku milestone",
+          "url": "https://www.arabnews.com/business/isdbs-2026-big-ticket-infrastructure-new-partnerships-and-a-baku-milestone-3016833",
+          "source": "arabnews.com",
+          "date": "20261225T120000Z",
+          "lang": "English"
+        },
+        {
+          "title": "What Africa can learn from Latin America in building economic resilience { Business Africa }}",
+          "url": "https://www.africanews.com/2026/12/24/what-africa-can-learn-from-latin-america-in-building-economic-resilience-business-africa/",
+          "source": "africanews.com",
+          "date": "20261224T160000Z",
+          "lang": "English"
+        }
+      ]
+    }
+  }
+}
