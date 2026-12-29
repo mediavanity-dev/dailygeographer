@@ -1,0 +1,315 @@
+{
+  "date": "2026-12-30",
+  "updated": "2026-12-29T23:42:36.209Z",
+  "qid": "Q778",
+  "name": "The Bahamas",
+  "status": "UN member state",
+  "officialName": "Commonwealth of the Bahamas",
+  "code": "BS",
+  "flag": {
+    "svg": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag%20of%20the%20Bahamas.svg",
+    "alt": "Flag of The Bahamas"
+  },
+  "facts": {
+    "Capital": "Nassau",
+    "Continent": "North America",
+    "Population": "399,440",
+    "Area": "13,878 km²",
+    "Languages": "English",
+    "Currency": "Bahamian dollar",
+    "Time zones": "America/Nassau",
+    "Calling code": "+1242"
+  },
+  "map": "https://www.openstreetmap.org/?mlat=25.0&mlon=-77.4#map=5/25.0/-77.4",
+  "center": [
+    25,
+    -77.4
+  ],
+  "neighbours": [
+    {
+      "code": "TC",
+      "name": "Turks and Caicos Islands"
+    },
+    {
+      "code": "GB",
+      "name": "United Kingdom"
+    },
+    {
+      "code": "US",
+      "name": "United States"
+    }
+  ],
+  "capital": {
+    "name": "Nassau",
+    "lat": 25.078055555,
+    "lon": -77.338611111,
+    "tz": "America/Nassau"
+  },
+  "weather": {
+    "source": "MET Norway",
+    "hours": [
+      [
+        "2026-12-29T23",
+        24,
+        "cloudy"
+      ],
+      [
+        "2026-12-30T00",
+        24,
+        "cloudy"
+      ],
+      [
+        "2026-12-30T01",
+        24,
+        "cloudy"
+      ],
+      [
+        "2026-12-30T02",
+        24,
+        "fair_night"
+      ],
+      [
+        "2026-12-30T03",
+        24,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-30T04",
+        24,
+        "cloudy"
+      ],
+      [
+        "2026-12-30T05",
+        24,
+        "cloudy"
+      ],
+      [
+        "2026-12-30T06",
+        24,
+        "cloudy"
+      ],
+      [
+        "2026-12-30T07",
+        24,
+        "cloudy"
+      ],
+      [
+        "2026-12-30T08",
+        24,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-30T09",
+        24,
+        "cloudy"
+      ],
+      [
+        "2026-12-30T10",
+        24,
+        "cloudy"
+      ],
+      [
+        "2026-12-30T11",
+        24,
+        "lightrain"
+      ],
+      [
+        "2026-12-30T12",
+        24,
+        "rain"
+      ],
+      [
+        "2026-12-30T13",
+        24,
+        "lightrain"
+      ],
+      [
+        "2026-12-30T14",
+        24,
+        "lightrain"
+      ],
+      [
+        "2026-12-30T15",
+        24,
+        "cloudy"
+      ],
+      [
+        "2026-12-30T16",
+        24,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-30T17",
+        24,
+        "heavyrain"
+      ],
+      [
+        "2026-12-30T18",
+        23,
+        "heavyrain"
+      ],
+      [
+        "2026-12-30T19",
+        23,
+        "heavyrain"
+      ],
+      [
+        "2026-12-30T20",
+        23,
+        "heavyrain"
+      ],
+      [
+        "2026-12-30T21",
+        23,
+        "heavyrain"
+      ],
+      [
+        "2026-12-30T22",
+        23,
+        "heavyrain"
+      ],
+      [
+        "2026-12-30T23",
+        23,
+        "heavyrain"
+      ],
+      [
+        "2026-12-31T00",
+        23,
+        "heavyrain"
+      ],
+      [
+        "2026-12-31T01",
+        23,
+        "rainshowers_night"
+      ],
+      [
+        "2026-12-31T02",
+        23,
+        "lightrain"
+      ],
+      [
+        "2026-12-31T03",
+        23,
+        "rainshowers_night"
+      ],
+      [
+        "2026-12-31T04",
+        23,
+        "heavyrain"
+      ],
+      [
+        "2026-12-31T05",
+        22,
+        "heavyrain"
+      ],
+      [
+        "2026-12-31T06",
+        23,
+        "rain"
+      ],
+      [
+        "2026-12-31T07",
+        22,
+        "rain"
+      ],
+      [
+        "2026-12-31T08",
+        23,
+        "lightrain"
+      ],
+      [
+        "2026-12-31T09",
+        23,
+        "cloudy"
+      ],
+      [
+        "2026-12-31T10",
+        23,
+        "cloudy"
+      ],
+      [
+        "2026-12-31T11",
+        23,
+        "lightrain"
+      ],
+      [
+        "2026-12-31T12",
+        23,
+        "rain"
+      ],
+      [
+        "2026-12-31T13",
+        23,
+        "heavyrain"
+      ],
+      [
+        "2026-12-31T14",
+        23,
+        "heavyrain"
+      ],
+      [
+        "2026-12-31T15",
+        23,
+        "lightrainshowers_day"
+      ],
+      [
+        "2026-12-31T16",
+        23,
+        "cloudy"
+      ],
+      [
+        "2026-12-31T17",
+        23,
+        "fair_day"
+      ],
+      [
+        "2026-12-31T18",
+        23,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-31T19",
+        23,
+        "partlycloudy_day"
+      ],
+      [
+        "2026-12-31T20",
+        23,
+        "fair_day"
+      ],
+      [
+        "2026-12-31T21",
+        23,
+        "fair_day"
+      ],
+      [
+        "2026-12-31T22",
+        23,
+        "fair_day"
+      ]
+    ]
+  },
+  "summary": {
+    "extract": "The Bahamas, officially the Commonwealth of The Bahamas, is an archipelagic country in the Caribbean located within the Lucayan Archipelago in the Atlantic Ocean. The country comprises 700 islands, and more than 2,500 cays in the Atlantic Ocean, located north of Cuba and north-west of the island of Hispaniola and the Turks and Caicos Islands, southeast of the US state of Florida and east of the Florida Keys. The capital and largest city is Nassau on the island of New Providence. The Royal Bahamas Defence Force describes the Bahamas' territory as encompassing 470,000 km2 (180,000 sq mi) of ocean space.",
+    "url": "https://en.wikipedia.org/wiki/The_Bahamas"
+  },
+  "history": {
+    "title": "History of the Bahamas",
+    "paragraphs": [
+      "The earliest arrival of people in the islands now known as The Bahamas was in the first millennium AD. The first inhabitants of the islands were the Lucayans, an Arawakan language-speaking Taino people, who arrived between about 500 and 800 AD from other islands of the Caribbean.",
+      "Recorded history began on 12 October 1492, when Christopher Columbus landed on the island of Guanahani, which he renamed San Salvador Island, on his first voyage to the New World. The earliest permanent European settlement was in 1648 on Eleuthera, settled by the British. During the 18th century slave trade, many purchased African slaves were brought to The Bahamas to work unpaid. Their descendants now constitute 85% of the Bahamian population. The Bahamas gained independence from the United Kingdom on July 10, 1973."
+    ],
+    "url": "https://en.wikipedia.org/wiki/History_of_the_Bahamas"
+  },
+  "news": {
+    "local": {
+      "label": "No recent headlines found",
+      "items": []
+    },
+    "international": {
+      "label": "No recent headlines found",
+      "items": []
+    }
+  }
+}

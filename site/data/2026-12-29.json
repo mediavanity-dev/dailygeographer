@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "updated": "2026-12-29T14:59:33.899Z",
+  "updated": "2026-12-29T23:37:41.531Z",
   "qid": "Q1025",
   "name": "Mauritania",
   "status": "UN member state",
@@ -58,53 +58,8 @@
     "source": "MET Norway",
     "hours": [
       [
-        "2026-12-29T14",
-        24,
-        "clearsky_day"
-      ],
-      [
-        "2026-12-29T15",
-        25,
-        "clearsky_day"
-      ],
-      [
-        "2026-12-29T16",
-        25,
-        "clearsky_day"
-      ],
-      [
-        "2026-12-29T17",
-        25,
-        "clearsky_day"
-      ],
-      [
-        "2026-12-29T18",
-        24,
-        "clearsky_day"
-      ],
-      [
-        "2026-12-29T19",
-        23,
-        "partlycloudy_night"
-      ],
-      [
-        "2026-12-29T20",
-        22,
-        "partlycloudy_night"
-      ],
-      [
-        "2026-12-29T21",
-        21,
-        "partlycloudy_night"
-      ],
-      [
-        "2026-12-29T22",
-        21,
-        "partlycloudy_night"
-      ],
-      [
         "2026-12-29T23",
-        20,
+        21,
         "clearsky_night"
       ],
       [
@@ -119,7 +74,7 @@
       ],
       [
         "2026-12-30T02",
-        19,
+        20,
         "clearsky_night"
       ],
       [
@@ -134,7 +89,7 @@
       ],
       [
         "2026-12-30T05",
-        17,
+        18,
         "clearsky_night"
       ],
       [
@@ -144,13 +99,13 @@
       ],
       [
         "2026-12-30T07",
-        16,
-        "clearsky_night"
+        17,
+        "partlycloudy_night"
       ],
       [
         "2026-12-30T08",
         16,
-        "clearsky_day"
+        "partlycloudy_day"
       ],
       [
         "2026-12-30T09",
@@ -169,7 +124,7 @@
       ],
       [
         "2026-12-30T12",
-        22,
+        23,
         "clearsky_day"
       ],
       [
@@ -200,7 +155,7 @@
       [
         "2026-12-30T18",
         25,
-        "clearsky_day"
+        "fair_day"
       ],
       [
         "2026-12-30T19",
@@ -224,7 +179,7 @@
       ],
       [
         "2026-12-30T23",
-        21,
+        22,
         "clearsky_night"
       ],
       [
@@ -234,12 +189,12 @@
       ],
       [
         "2026-12-31T01",
-        19,
+        20,
         "clearsky_night"
       ],
       [
         "2026-12-31T02",
-        18,
+        19,
         "clearsky_night"
       ],
       [
@@ -249,7 +204,7 @@
       ],
       [
         "2026-12-31T04",
-        17,
+        18,
         "clearsky_night"
       ],
       [
@@ -264,7 +219,7 @@
       ],
       [
         "2026-12-31T07",
-        16,
+        17,
         "clearsky_night"
       ],
       [
@@ -294,8 +249,53 @@
       ],
       [
         "2026-12-31T13",
-        24,
+        25,
         "clearsky_day"
+      ],
+      [
+        "2026-12-31T14",
+        26,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-31T15",
+        26,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-31T16",
+        27,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-31T17",
+        27,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-31T18",
+        26,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-31T19",
+        25,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-31T20",
+        24,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-31T21",
+        23,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-31T22",
+        23,
+        "clearsky_night"
       ]
     ]
   },
@@ -380,6 +380,27 @@
       "label": "Last 7 days",
       "items": [
         {
+          "title": "Arab News | Over 5, 700 migrants died trying to reach Spain in 2026: aid group",
+          "url": "https://www.arabnews.com/world/over-5700-migrants-died-trying-to-reach-spain-in-2026-aid-group-3018194",
+          "source": "arabnews.com",
+          "date": "20261229T181500Z",
+          "lang": "English"
+        },
+        {
+          "title": "More than 5, 700 migrants die attempting to reach Spain in 2026",
+          "url": "https://english.wafa.ps/Pages/Details/178251",
+          "source": "english.wafa.ps",
+          "date": "20261229T174500Z",
+          "lang": "English"
+        },
+        {
+          "title": "Over 5, 700 migrants died trying to reach Spain in 2026, Caminando Fronteras says",
+          "url": "https://www.euronews.com/2026/12/29/over-5700-migrants-died-trying-to-reach-spain-in-2026-caminando-fronteras-says",
+          "source": "euronews.com",
+          "date": "20261229T150000Z",
+          "lang": "English"
+        },
+        {
           "title": "America war - fighting footprint in Africa",
           "url": "https://www.nationofchange.org/2017/04/28/americas-war-fighting-footprint-africa/",
           "source": "nationofchange.org",
@@ -412,27 +433,6 @@
           "url": "https://thepoint.gm/africa/gambia/national-news/govt-reaffirms-commitment-to-national-languages-in-schools",
           "source": "thepoint.gm",
           "date": "20261228T144500Z",
-          "lang": "English"
-        },
-        {
-          "title": "Cybastion and Endeavor sign power MoU for African comms",
-          "url": "https://developingtelecoms.com/telecom-technology/energy-sustainability/21337-cybastion-and-endeavor-sign-power-mou-for-african-comms.html",
-          "source": "developingtelecoms.com",
-          "date": "20261228T003000Z",
-          "lang": "English"
-        },
-        {
-          "title": "Africa | The Peninsula Qatar",
-          "url": "https://thepeninsulaqatar.com/category/Africa",
-          "source": "thepeninsulaqatar.com",
-          "date": "20261227T120000Z",
-          "lang": "English"
-        },
-        {
-          "title": "Arab News | IsDB 2026: Big - ticket infrastructure, new partnerships and a Baku milestone",
-          "url": "https://www.arabnews.com/business/isdbs-2026-big-ticket-infrastructure-new-partnerships-and-a-baku-milestone-3016833",
-          "source": "arabnews.com",
-          "date": "20261225T120000Z",
           "lang": "English"
         }
       ]
