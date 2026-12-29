@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "updated": "2026-12-29T04:29:36.620Z",
+  "updated": "2026-12-29T14:59:33.899Z",
   "qid": "Q1025",
   "name": "Mauritania",
   "status": "UN member state",
@@ -58,58 +58,8 @@
     "source": "MET Norway",
     "hours": [
       [
-        "2026-12-29T04",
-        17,
-        "partlycloudy_night"
-      ],
-      [
-        "2026-12-29T05",
-        17,
-        "fair_night"
-      ],
-      [
-        "2026-12-29T06",
-        16,
-        "clearsky_night"
-      ],
-      [
-        "2026-12-29T07",
-        16,
-        "fair_night"
-      ],
-      [
-        "2026-12-29T08",
-        16,
-        "fair_day"
-      ],
-      [
-        "2026-12-29T09",
-        17,
-        "fair_day"
-      ],
-      [
-        "2026-12-29T10",
-        18,
-        "clearsky_day"
-      ],
-      [
-        "2026-12-29T11",
-        20,
-        "clearsky_day"
-      ],
-      [
-        "2026-12-29T12",
-        22,
-        "clearsky_day"
-      ],
-      [
-        "2026-12-29T13",
-        24,
-        "clearsky_day"
-      ],
-      [
         "2026-12-29T14",
-        25,
+        24,
         "clearsky_day"
       ],
       [
@@ -129,32 +79,32 @@
       ],
       [
         "2026-12-29T18",
-        25,
+        24,
         "clearsky_day"
       ],
       [
         "2026-12-29T19",
-        24,
-        "clearsky_night"
+        23,
+        "partlycloudy_night"
       ],
       [
         "2026-12-29T20",
-        23,
-        "clearsky_night"
+        22,
+        "partlycloudy_night"
       ],
       [
         "2026-12-29T21",
-        22,
-        "clearsky_night"
+        21,
+        "partlycloudy_night"
       ],
       [
         "2026-12-29T22",
         21,
-        "clearsky_night"
+        "partlycloudy_night"
       ],
       [
         "2026-12-29T23",
-        21,
+        20,
         "clearsky_night"
       ],
       [
@@ -169,7 +119,7 @@
       ],
       [
         "2026-12-30T02",
-        20,
+        19,
         "clearsky_night"
       ],
       [
@@ -184,33 +134,33 @@
       ],
       [
         "2026-12-30T05",
-        18,
+        17,
         "clearsky_night"
       ],
       [
         "2026-12-30T06",
         17,
-        "fair_night"
+        "clearsky_night"
       ],
       [
         "2026-12-30T07",
-        17,
-        "partlycloudy_night"
+        16,
+        "clearsky_night"
       ],
       [
         "2026-12-30T08",
-        17,
-        "fair_day"
+        16,
+        "clearsky_day"
       ],
       [
         "2026-12-30T09",
         17,
-        "partlycloudy_day"
+        "clearsky_day"
       ],
       [
         "2026-12-30T10",
         19,
-        "fair_day"
+        "clearsky_day"
       ],
       [
         "2026-12-30T11",
@@ -219,7 +169,7 @@
       ],
       [
         "2026-12-30T12",
-        23,
+        22,
         "clearsky_day"
       ],
       [
@@ -235,17 +185,17 @@
       [
         "2026-12-30T15",
         26,
-        "partlycloudy_day"
+        "clearsky_day"
       ],
       [
         "2026-12-30T16",
         26,
-        "fair_day"
+        "clearsky_day"
       ],
       [
         "2026-12-30T17",
         26,
-        "fair_day"
+        "clearsky_day"
       ],
       [
         "2026-12-30T18",
@@ -260,11 +210,11 @@
       [
         "2026-12-30T20",
         23,
-        "fair_night"
+        "clearsky_night"
       ],
       [
         "2026-12-30T21",
-        23,
+        22,
         "clearsky_night"
       ],
       [
@@ -274,7 +224,7 @@
       ],
       [
         "2026-12-30T23",
-        22,
+        21,
         "clearsky_night"
       ],
       [
@@ -284,18 +234,68 @@
       ],
       [
         "2026-12-31T01",
-        20,
+        19,
         "clearsky_night"
       ],
       [
         "2026-12-31T02",
-        19,
+        18,
         "clearsky_night"
       ],
       [
         "2026-12-31T03",
         18,
         "clearsky_night"
+      ],
+      [
+        "2026-12-31T04",
+        17,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-31T05",
+        17,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-31T06",
+        17,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-31T07",
+        16,
+        "clearsky_night"
+      ],
+      [
+        "2026-12-31T08",
+        16,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-31T09",
+        17,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-31T10",
+        19,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-31T11",
+        21,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-31T12",
+        23,
+        "clearsky_day"
+      ],
+      [
+        "2026-12-31T13",
+        24,
+        "clearsky_day"
       ]
     ]
   },
@@ -319,10 +319,45 @@
       "label": "Last 24 hours",
       "items": [
         {
-          "title": "La crise de la commercialisation du poulpe perturbe sérieusement la pêche traditionnelle à Nouadhibou",
-          "url": "http://www.cridem.org/C_Info.php?article=799813",
+          "title": "من يصطاد أسماك موريتانيا ؟",
+          "url": "https://www.aqlame.com/node/44968",
+          "source": "aqlame.com",
+          "date": "20261229T140000Z",
+          "lang": "Arabic"
+        },
+        {
+          "title": "ميزانية 2027 .. ما الذي تغير بين المشروع الأصلي والقانون المصادق عليه ؟",
+          "url": "https://www.aqlame.com/node/44969",
+          "source": "aqlame.com",
+          "date": "20261229T140000Z",
+          "lang": "Arabic"
+        },
+        {
+          "title": "تبلغ 1 . 52 ترليون أوقية قديمة .. البرلمان يصادق على ميزانية 2027",
+          "url": "https://www.alakhbar.info/6b33903207b13b00017d12d8/",
+          "source": "alakhbar.info",
+          "date": "20261229T130000Z",
+          "lang": "Arabic"
+        },
+        {
+          "title": "نواكشوط تحتضن مؤتمرين لمنظمة التعاون الإسلامي حول الإرهاب وال ...",
+          "url": "https://saharamedias.net/272361/",
+          "source": "saharamedias.net",
+          "date": "20261229T114500Z",
+          "lang": "Arabic"
+        },
+        {
+          "title": "الأرصاد تتوقع انخفاضا ملحوظا في درجات الحرارة وانتشار الأتربة%",
+          "url": "https://saharamedias.net/272355/",
+          "source": "saharamedias.net",
+          "date": "20261229T114500Z",
+          "lang": "Arabic"
+        },
+        {
+          "title": "Le bilinguisme arabe - français: un choix pragmatique de réalisme et dintérêt national",
+          "url": "http://www.cridem.org/C_Info.php?article=799814",
           "source": "cridem.org",
-          "date": "20261229T031500Z",
+          "date": "20261229T084500Z",
           "lang": "French"
         },
         {
@@ -333,45 +368,10 @@
           "lang": "French"
         },
         {
-          "title": "الضرائب توفر أزيد من 104 مليارات أوقية من موارد ميزانية 2027%",
-          "url": "https://saharamedias.net/272350/",
-          "source": "saharamedias.net",
-          "date": "20261229T020000Z",
-          "lang": "Arabic"
-        },
-        {
-          "title": "وزارة التربية تفتح باب الترشح الحر للامتحانات الوطنية%",
-          "url": "https://saharamedias.net/272353/",
-          "source": "saharamedias.net",
-          "date": "20261229T020000Z",
-          "lang": "Arabic"
-        },
-        {
-          "title": "نيجيريا تغلق معابر حدودية مع النيجر بعد تدفق 20 ألفًا من عرب المحاميد",
-          "url": "https://www.aqlame.com/node/44963",
-          "source": "aqlame.com",
-          "date": "20261228T234500Z",
-          "lang": "Arabic"
-        },
-        {
           "title": "تجدد الاحتجاجات في واد أمور إثر حريق بالمولد الكهربائي",
           "url": "https://www.alakhbar.info/6b32ea1d07b13b00017d12a6/",
           "source": "alakhbar.info",
           "date": "20261228T234500Z",
-          "lang": "Arabic"
-        },
-        {
-          "title": "موريتانيا تتجه إلى تشديد العقوبات على مستوردي وموزعي الأكياس البلاستيكية المحظورة",
-          "url": "https://www.aqlame.com/node/44962",
-          "source": "aqlame.com",
-          "date": "20261228T234500Z",
-          "lang": "Arabic"
-        },
-        {
-          "title": "مفتشو التعليم الثانوي يحتجون أمام الوزارة لتلبية مطالبهم",
-          "url": "https://www.alakhbar.info/6b32c96507b13b00017d128f/",
-          "source": "alakhbar.info",
-          "date": "20261228T230000Z",
           "lang": "Arabic"
         }
       ]
@@ -379,6 +379,13 @@
     "international": {
       "label": "Last 7 days",
       "items": [
+        {
+          "title": "America war - fighting footprint in Africa",
+          "url": "https://www.nationofchange.org/2017/04/28/americas-war-fighting-footprint-africa/",
+          "source": "nationofchange.org",
+          "date": "20261229T051500Z",
+          "lang": "English"
+        },
         {
           "title": "Gambia Brings Home 371 Migrants From Morocco",
           "url": "https://www.riotimesonline.com/gambia-repatriates-371-migrants-morocco-december-2026/",
@@ -426,13 +433,6 @@
           "url": "https://www.arabnews.com/business/isdbs-2026-big-ticket-infrastructure-new-partnerships-and-a-baku-milestone-3016833",
           "source": "arabnews.com",
           "date": "20261225T120000Z",
-          "lang": "English"
-        },
-        {
-          "title": "What Africa can learn from Latin America in building economic resilience { Business Africa }}",
-          "url": "https://www.africanews.com/2026/12/24/what-africa-can-learn-from-latin-america-in-building-economic-resilience-business-africa/",
-          "source": "africanews.com",
-          "date": "20261224T160000Z",
           "lang": "English"
         }
       ]
