@@ -1,0 +1,507 @@
+{
+  "date": "2026-12-31",
+  "updated": "2026-12-30T23:39:13.543Z",
+  "qid": "Q833",
+  "name": "Malaysia",
+  "status": "UN member state",
+  "officialName": "Malaysia",
+  "code": "MY",
+  "flag": {
+    "svg": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag%20of%20Malaysia.svg",
+    "alt": "Flag of Malaysia"
+  },
+  "facts": {
+    "Capital": "Kuala Lumpur",
+    "Continent": "Asia",
+    "Population": "34,231,700",
+    "Area": "330,803 km²",
+    "Languages": "Malay",
+    "Currency": "Malaysian ringgit",
+    "Time zones": "Asia/Kuala_Lumpur, UTC+08:00",
+    "Calling code": "+60"
+  },
+  "map": "https://www.openstreetmap.org/?mlat=3.7805111&mlon=102.314361666#map=5/3.7805111/102.314361666",
+  "center": [
+    3.7805111,
+    102.314361666
+  ],
+  "neighbours": [
+    {
+      "code": "BN",
+      "name": "Brunei"
+    },
+    {
+      "code": "ID",
+      "name": "Indonesia"
+    },
+    {
+      "code": "PH",
+      "name": "Philippines"
+    },
+    {
+      "code": "SG",
+      "name": "Singapore"
+    },
+    {
+      "code": "TH",
+      "name": "Thailand"
+    }
+  ],
+  "capital": {
+    "name": "Kuala Lumpur",
+    "lat": 3.147777777,
+    "lon": 101.695277777,
+    "tz": "Asia/Kuala_Lumpur"
+  },
+  "hello": {
+    "text": "Apa khabar?",
+    "lang": "Malay",
+    "note": "how are you?"
+  },
+  "weather": {
+    "source": "MET Norway",
+    "hours": [
+      [
+        "2026-12-30T23",
+        25,
+        "heavyrain"
+      ],
+      [
+        "2026-12-31T00",
+        25,
+        "heavyrain"
+      ],
+      [
+        "2026-12-31T01",
+        25,
+        "rain"
+      ],
+      [
+        "2026-12-31T02",
+        25,
+        "rain"
+      ],
+      [
+        "2026-12-31T03",
+        25,
+        "lightrain"
+      ],
+      [
+        "2026-12-31T04",
+        26,
+        "rainshowers_day"
+      ],
+      [
+        "2026-12-31T05",
+        27,
+        "rain"
+      ],
+      [
+        "2026-12-31T06",
+        26,
+        "rainshowers_day"
+      ],
+      [
+        "2026-12-31T07",
+        28,
+        "lightrainshowers_day"
+      ],
+      [
+        "2026-12-31T08",
+        28,
+        "lightrain"
+      ],
+      [
+        "2026-12-31T09",
+        28,
+        "heavyrain"
+      ],
+      [
+        "2026-12-31T10",
+        26,
+        "rain"
+      ],
+      [
+        "2026-12-31T11",
+        26,
+        "rain"
+      ],
+      [
+        "2026-12-31T12",
+        26,
+        "lightrain"
+      ],
+      [
+        "2026-12-31T13",
+        25,
+        "cloudy"
+      ],
+      [
+        "2026-12-31T14",
+        25,
+        "cloudy"
+      ],
+      [
+        "2026-12-31T15",
+        25,
+        "cloudy"
+      ],
+      [
+        "2026-12-31T16",
+        25,
+        "cloudy"
+      ],
+      [
+        "2026-12-31T17",
+        25,
+        "cloudy"
+      ],
+      [
+        "2026-12-31T18",
+        25,
+        "lightrain"
+      ],
+      [
+        "2026-12-31T19",
+        25,
+        "cloudy"
+      ],
+      [
+        "2026-12-31T20",
+        25,
+        "cloudy"
+      ],
+      [
+        "2026-12-31T21",
+        25,
+        "cloudy"
+      ],
+      [
+        "2026-12-31T22",
+        25,
+        "partlycloudy_night"
+      ],
+      [
+        "2026-12-31T23",
+        24,
+        "cloudy"
+      ],
+      [
+        "2027-01-01T00",
+        25,
+        "cloudy"
+      ],
+      [
+        "2027-01-01T01",
+        25,
+        "cloudy"
+      ],
+      [
+        "2027-01-01T02",
+        27,
+        "lightrain"
+      ],
+      [
+        "2027-01-01T03",
+        29,
+        "lightrain"
+      ],
+      [
+        "2027-01-01T04",
+        30,
+        "lightrain"
+      ],
+      [
+        "2027-01-01T05",
+        31,
+        "cloudy"
+      ],
+      [
+        "2027-01-01T06",
+        32,
+        "partlycloudy_day"
+      ],
+      [
+        "2027-01-01T07",
+        31,
+        "lightrain"
+      ],
+      [
+        "2027-01-01T08",
+        29,
+        "heavyrain"
+      ],
+      [
+        "2027-01-01T09",
+        27,
+        "rain"
+      ],
+      [
+        "2027-01-01T10",
+        27,
+        "cloudy"
+      ],
+      [
+        "2027-01-01T11",
+        26,
+        "cloudy"
+      ],
+      [
+        "2027-01-01T12",
+        26,
+        "lightrain"
+      ],
+      [
+        "2027-01-01T13",
+        26,
+        "cloudy"
+      ],
+      [
+        "2027-01-01T14",
+        26,
+        "cloudy"
+      ],
+      [
+        "2027-01-01T15",
+        26,
+        "cloudy"
+      ],
+      [
+        "2027-01-01T16",
+        25,
+        "cloudy"
+      ],
+      [
+        "2027-01-01T17",
+        25,
+        "cloudy"
+      ],
+      [
+        "2027-01-01T18",
+        25,
+        "cloudy"
+      ],
+      [
+        "2027-01-01T19",
+        25,
+        "cloudy"
+      ],
+      [
+        "2027-01-01T20",
+        25,
+        "partlycloudy_night"
+      ],
+      [
+        "2027-01-01T21",
+        24,
+        "partlycloudy_night"
+      ],
+      [
+        "2027-01-01T22",
+        24,
+        "cloudy"
+      ]
+    ]
+  },
+  "summary": {
+    "extract": "Malaysia is a country in Southeast Asia. It is a federal constitutional monarchy that consists of 13 states and three federal territories, separated by the South China Sea into two regions: Peninsular Malaysia on Mainland Southeast Asia and East Malaysia on the island of Borneo. Peninsular Malaysia shares land and maritime borders with Thailand, as well as maritime borders with Singapore, Vietnam, and Indonesia; East Malaysia shares land borders with Brunei and Indonesia, and maritime borders with the Philippines and Vietnam. Kuala Lumpur is the country's national capital, largest city, and the seat of the legislative branch of the federal government, while Putrajaya is the federal administrative capital, representing the seat of both the executive branch and the judicial branch of the federal government. With a population of over 34 million, it is the world's 43rd-most populous country.",
+    "url": "https://en.wikipedia.org/wiki/Malaysia"
+  },
+  "history": {
+    "title": "History of Malaysia",
+    "paragraphs": [
+      "Malaysia is a modern concept, created in the second half of the 20th century. However, contemporary Malaysia regards the entire history of Malaya and Borneo, spanning thousands of years back to prehistoric times, as its own history. Significant events in Malaysia's modern history include the formation of the federation, the separation of Singapore, the racial riots, Mahathir Mohamad's era of modernisation, and the nation's political upheavals of the late 20th and early 21st centuries.",
+      "The first evidence of archaic human occupation in the region dates back at least 1.83 million years, while the earliest remnants of anatomically modern humans are approximately 40,000 years old. The ancestors of the present-day population of Malaysia entered the area in multiple waves during prehistoric and historical times.",
+      "Hinduism and Buddhism from India and China dominated early regional history, reaching their peak from the 7th to the 13th centuries during the reign of the Sumatra-based Srivijaya civilisation. Islam made its initial presence in the Malay Peninsula as early as the 10th century, but it was during the 15th century that the religion firmly took root, at least among the court elites, leading to the rise of several sultanates, the most prominent being the Sultanate of Malacca and the Sultanate of Brunei.",
+      "The Portuguese were the first European colonial power to establish themselves on the Malay Peninsula and in Southeast Asia, capturing Malacca in 1511. This event led to the establishment of several sultanates, such as Johor and Perak. Dutch hegemony over the Malay sultanates increased during the 17th to 18th centuries, with the Dutch capturing Malacca in 1641 with the aid of Johor. In the 19th century, the English ultimately gained hegemony across the territory that is now Malaysia. The Anglo-Dutch Treaty of 1824 defined the boundaries between British Malaya and the Dutch East Indies (which became Indonesia), and the Anglo-Siamese Treaty of 1909 defined the boundaries between British Malaya and Siam (which became Thailand). The fourth phase of foreign influence was marked by a wave of immigration of Chinese and Indian workers to meet the needs created by the colonial economy in the Malay Peninsula and Borneo.",
+      "The Japanese invasion during World War II ended British rule in Malaya. After the Japanese Empire was defeated by the Allies, the Malayan Union was established in 1946 and reorganized as the Federation of Malaya in 1948. In the peninsula, the Malayan Communist Party (MCP) took up arms against the British, leading to the declaration of emergency rule from 1948 to 1960. A forceful military response to the communist insurgency, followed by the Baling Talks in 1955, led to Malayan independence on August 31, 1957, through diplomatic negotiation with the British. On 16 September 1963, the Federation of Malaysia was formed, but in August 1965, Singapore was expelled from the federation and became a separate independent country. A racial riot in 1969 resulted in the imposition of emergency rule, the suspension of parliament, and the proclamation of the Rukun Negara, a national philosophy promoting unity among citizens. The New Economic Policy (NEP), adopted in 1971, sought to eradicate poverty and restructure society to eliminate the identification of race with economic function.",
+      "Under Prime Minister Mahathir Mohamad, Malaysia experienced rapid economic growth and urbanization beginning in the 1980s. The National Development Policy (NDP), succeeding the previous economic policy, was implemented from 1991 to 2000. The 1997 Asian financial crisis nearly caused the country's currency, stock, and property markets to collapse, though they subsequently recovered. The 1MDB scandal came to prominence in 2015 as a significant global corruption scandal, implicating then-Prime Minister Najib Razak. The scandal significantly influenced the 2018 general election, resulting in the first change of ruling political party since independence. In early 2020, Malaysia faced a political crisis, concurrent with the COVID-19 pandemic, leading to political, health, social, and economic disruptions. The 2022 general election resulted in Malaysia's first hung parliament, leading to Anwar Ibrahim's appointment as Prime Minister on November 24, 2022."
+    ],
+    "url": "https://en.wikipedia.org/wiki/History_of_Malaysia"
+  },
+  "news": {
+    "local": {
+      "label": "Last 24 hours",
+      "items": [
+        {
+          "title": "Duopharma, Biocon seal 10 - year insulin supply deal",
+          "url": "https://www.thestar.com.my/business/business-news/2026/12/31/duopharma-biocon-seal-10-year-insulin-supply-deal",
+          "source": "thestar.com.my",
+          "date": "20261230T230000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Treasuries fall as Cuba attack stirs fiscal angst",
+          "url": "https://www.thestar.com.my/business/business-news/2026/12/31/treasuries-fall-as-cuba-attack-stirs-fiscal-angst",
+          "source": "thestar.com.my",
+          "date": "20261230T230000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Russian President Putin extends Christmas, New Year greetings to President Murmu, PM Modi, other world leaders",
+          "url": "http://www.malaysiasun.com/news/279534403/russian-president-putin-extends-christmas-new-year-greetings-to-president-murmu-pm-modi-other-world-leaders",
+          "source": "malaysiasun.com",
+          "date": "20261230T213000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Former US NSA John Bolton says Trump good personal relationship with PM Modi",
+          "url": "http://www.malaysiasun.com/news/279534148/former-us-nsa-john-bolton-says-trump-good-personal-relationship-with-pm-modi-has-benefited-india",
+          "source": "malaysiasun.com",
+          "date": "20261230T213000Z",
+          "lang": "English"
+        },
+        {
+          "title": "AI热潮退烧? 单季暴跌34% 三星股价创26年来最差表现",
+          "url": "https://www.enanyang.my/news/20261231/Finance/1501844",
+          "source": "enanyang.my",
+          "date": "20261230T203000Z",
+          "lang": "Chinese"
+        },
+        {
+          "title": "Umno Says Cabinet Reshuffle Goes Against King  Status Quo  Decree",
+          "url": "https://www.therakyatpost.com/news/2026/12/31/umno-ministers-to-stay-until-party-decides-on-jan-9/",
+          "source": "therakyatpost.com",
+          "date": "20261230T200000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Penyampai radio, podcaster adalah dua kerja yang berbeza - Keanu",
+          "url": "https://www.kosmo.com.my/2026/12/31/penyampai-radio-podcaster-adalah-dua-kerja-yang-berbeza-keanu/",
+          "source": "kosmo.com.my",
+          "date": "20261230T194500Z",
+          "lang": "Malay"
+        },
+        {
+          "title": "Kenapa perlu peduli kata orang, saya hanya nak hidup dengan Nabila",
+          "url": "https://www.kosmo.com.my/2026/12/31/kenapa-perlu-peduli-kata-orang-saya-hanya-nak-hidup-dengan-nabila/",
+          "source": "kosmo.com.my",
+          "date": "20261230T194500Z",
+          "lang": "Malay"
+        }
+      ]
+    },
+    "international": {
+      "label": "Last 24 hours",
+      "items": [
+        {
+          "title": "Selloff in AI sector leads U . S . stocks lower Wednesday",
+          "url": "http://www.indiagazette.com/news/279534404/selloff-in-ai-sector-leads-u-s-stocks-lower-wednesday",
+          "source": "indiagazette.com",
+          "date": "20261230T231500Z",
+          "lang": "English"
+        },
+        {
+          "title": "IGP Disu names Akoh Force Secretary, redeploys three DIGs",
+          "url": "https://pmnewsnigeria.com/2026/12/30/igp-disu-names-akoh-force-secretary-redeploys-three-digs/",
+          "source": "pmnewsnigeria.com",
+          "date": "20261230T224500Z",
+          "lang": "English"
+        },
+        {
+          "title": "How much fertiliser stress will rising biofuel demand cause? | Queensland Country Life",
+          "url": "https://www.queenslandcountrylife.com.au/story/9404877/how-much-fertiliser-stress-will-rising-biofuel-demand-cause/",
+          "source": "queenslandcountrylife.com.au",
+          "date": "20261230T224500Z",
+          "lang": "English"
+        },
+        {
+          "title": "Sri Lanka tourism real crisis is not arrivals . It is branding",
+          "url": "https://www.ft.lk/columns/Sri-Lanka-tourism-s-real-crisis-is-not-arrivals-It-is-branding/4-802178",
+          "source": "ft.lk",
+          "date": "20261230T221500Z",
+          "lang": "English"
+        },
+        {
+          "title": "Wall Street tumbles Wednesday, Dow Jones dives 493 points",
+          "url": "http://www.bignewsnetwork.com/news/279534404/wall-street-tumbles-wednesday-dow-jones-dives-493-points",
+          "source": "bignewsnetwork.com",
+          "date": "20261230T220000Z",
+          "lang": "English"
+        },
+        {
+          "title": "U . S . stock markets remain on slippery slope Wednesday",
+          "url": "http://www.calcuttanews.net/news/279534404/u-s-stock-markets-remain-on-slippery-slope-wednesday",
+          "source": "calcuttanews.net",
+          "date": "20261230T220000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Maybank Islamic expands digital platform to support Malaysia halal trade - Shafaqna English",
+          "url": "https://en.shafaqna.com/503827/maybank-islamic-expands-digital-platform-to-support-malaysias-halal-trade/",
+          "source": "en.shafaqna.com",
+          "date": "20261230T214500Z",
+          "lang": "English"
+        },
+        {
+          "title": "Gombe govt approves recruitment of 5, 243 civil servants",
+          "url": "https://dailytrust.com/gombe-govt-approves-recruitment-of-5243-civil-servants/",
+          "source": "dailytrust.com",
+          "date": "20261230T213000Z",
+          "lang": "English"
+        }
+      ]
+    },
+    "google": {
+      "label": "Top stories, MY:en edition",
+      "items": [
+        {
+          "title": "Umno Youth tells Anwar to govern without BN in Cabinet",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVndmckMyaEF2cTZaZ1lQaW1XVF9ELVpPUDlLTTdfX21yVDI3R0lBOFc3Q2hJSklkcXdGUkNfbm5rVzBRMnZBMEk4NS01X0ZPSzlBX1dpOFlwUW5EdlRxLWI2dVF3aVl3N1JiZGgxN0hKNHdkNVJoRUUxaHlLMGJMRVBsQnRkRWNRNVVJTC1zV3NXcWdqTVJ6Y0QyWkFIQzk1bGpXcEptdw?oc=5",
+          "source": "thestar.com.my",
+          "date": "2026-12-30T13:15:00.000Z",
+          "lang": "English"
+        },
+        {
+          "title": "New finance minister to continue policies, Madani economy framework",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOOWZva2FIb29ScTNKVWhRbGxNeVU2bFF1Q1VsbXYzbTA2cnF4SXJSWVNxYTJ6Wm53MGxHNjdjREFFRGhhRHluVk05eDU0WTFwXzFPekFidE9zZ0lubktjdFByRHFWOGVCOGY5LUJjQTdHU2tPMUQyMXNiZ05uNXRGVWJMZU13R1FYRXFVLTN4T0oyNUJaa0JBSHNaY1BsUFV0RVN6dF9rakllRF8yVFFzVEtVeV96dENYQmhLT3oyYVczUGdaeGc?oc=5",
+          "source": "freemalaysiatoday.com",
+          "date": "2026-12-30T11:20:00.000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Umno to deliberate on Anwar's offer at special meeting tonight",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYjRBZFpUNVUyY2d2UXN4V0FEQkZVbGd6WHY0S21QVm0yTVBkY0R3Z3k4azhSbTN3N01zQURfSGJkRWFEczhHSlNqLUlGZWtnamtueG1ob1RtcWl4QmFCS1NRdGZSVnhqbWpnTmRQV3NaZkJZZXJLSkRQSUpVbUVKa0QtRndCSnVFeGxiUWRRMHZfZ2w0c3RUeTFIN2RxZ3QyTVFHY1FR0gGrAUFVX3lxTE5ZWGp6TDktRm1qRnhvSzNTTXJlLUdwUkt0WGFReFplcmhQbm1EOGhTeXZJVE5LZjQ2N3Z0RUZfbUdaRnloTTloWk9DR2FOUTF1Sm9XaEFzVTB4M1dfODZ1MURJQTNkVU41eXNUNWJzMWJOTDBiTUZGRE1qc2ZZWVlfb243Z3ZNWllHVzMtR09VaUZIdTZuSy0zQktxMzBueld3dlBsSUpVVWZQSQ?oc=5",
+          "source": "nst.com.my",
+          "date": "2026-12-30T09:27:05.000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Six-year-olds in Year One: Same syllabus as seven-year-olds, no separate classes, says education DG",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOVDZaWFI3dlRrUUxlNEl3ZFZTbkVCUzdiUzJqZzk1WDlOdWRXZHJtN1dXTmY3WUNQeFIyemlMTHVkWTR2a3d5aV9jRjE3emFPSXRsT0RleEctWFB0NDN4b29lX3Nlak92bVltYUpmaHFxa1A1RVBYOFM2TTRDSmFCNnlZMXNHNzdqZ2YzRkZyaFowS1MwWXdnMzRRUFVMSHFmWENQQ0ZvRHRULVNVZlczUWFJOFhaaXFxTFJKcGNLdWdjY2w3V1JHdTZEY09pZlByNVNEVFhuaHFaQWxRdmd0WjBhNldXQTRDOVHSAe8BQVVfeXFMUHlUa25TeGNhRUFxN1Fzc29MampHbnI0ejR6ODZVUDBBZ1VrSHdZdWtiWC0yWU9remxIaTdPbG5lQnBwNWprYjA2RVV5dkc3RVFDNElBZzRHMVBNUFZqUVlwYTBPcWt4UlJfSHduTHh2OUdzVF9kSTQ5cVAzc1ZnWUNnQTZ0dUVfX3ItUi1uXzVjdHdwME90YnV6M05tVUhlZlVKTWJOZlNDU0owRHFuMGtpdkhMZldsXzRHNFZaS3RIV19BZ2RuZ0RvOFViMnd3em94QzZaOHZPU3JqdU94N2lIUnVrUVhrc1Q0TmUydm8?oc=5",
+          "source": "malaymail.com",
+          "date": "2026-12-30T04:19:34.000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Minister calls for careful study of female circumcision in Islam, with focus on safety and preventing harm",
+          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPbVlMVWNpNlNCZFI0M0ZYOGo4V1VIU1M1TXdzU2xjbUkyd2FSU2NtenhMeWIteW1IUnItcjdGaDZSZEZXOHpfSmJTVUdDVWk1X05EQjJiZFFRR3o1N29RMEl2Q3BEb1pvczZwM0NMcnF5WGxnckk5X3N0QjlVLW5CUjJ4ekR4Nm52aVVhV2IxRW9mMkZGV3FibkpqcHJ6ZjNENnVRd1ZiU2ZIZ0tBdkkzbUNxc0V4eFNvcFhkZ25wcFVVU1BadTczbTJOQk5KRlkxTnZLVUxWVWFSQVRvOTYzSlhZbGJvUHVSbzVkR3ZUSy1Vb0UtVHfSAfsBQVVfeXFMTkczTEdZT3hsZ2lESTZWcjBjMXJuNWpEUThQQlgyLTlNVndjRHQ5SnJjbmw2dkw2Y1M4T2hkTHZnU1JOY2EwN1M5aXR0LXRlbHdIYWFsY2NET253NnJwOW5PMTJ1NTNHWWs4YW15bVkwUTVkM1AyWW42Und1d3Znby02THpMZFM5djVEWW1pLUVabzRZalZZbHl3Mi1fd0RWUmk1NmIwdTZnb3BSN1dGQnI5a0E4dk5JUTBJVVhOWU5oQkhRLW5aSlhGUlZDbnJDOGNLMmVuc29lTGhTbUhMYlBlVmdacUptX1Vab1c0UmNHUHBmZ1ZFTmhFaGs?oc=5",
+          "source": "malaymail.com",
+          "date": "2026-12-30T06:14:30.000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Zambry apologises, thanks PM Anwar after Cabinet exit",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQLXB2M0s1eDluanBucUEyOUZERko3d0dkNlV0Q1BiLU1rSjN2SVpGeEtORWs2UzNSY0tvRFZNanpFR3IyQlBtWkxjX0ZzNWhZUlEtNEQ5WkMwNnN3elVEZU9FNHlmVlRTMU1CVkh3ajFJcHktZG1XendwcWtKM1hvLW9uLVdKZ05uR2U3c3Vrcw?oc=5",
+          "source": "scoop.my",
+          "date": "2026-12-30T02:19:19.000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Umno Youth: Cabinet reshuffle not in line with King's decree",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMzFJTUZWRTJFb0kzcjlSQ2xIRWMyVUtPMGRXazVPdE1SOFhhelVfMDNEdFlwM2lOZi1lSUNTaXRfQzRaSUVfejBxem9ZRVBSWGhVYnlyWWFkX2RYTnNhdUNKN3hiOXAyRVhlOS1jREhRemRyZVl3a0JtTVJDUURRWTJkeFU2UU9WSmZkbHUxV3IxWDBzUXhBb2ZrZk11X21aYTRJ0gGoAUFVX3lxTE9FU2tmODJaeS1HOUVITFZkWWVTaEFqY1ZNUHhLREF2YVlhSVpZVW9YeHpjV0VPSjBsdGcxWGdnVVZ0RURwbFVCNnoyZUc0Q0hzbFRrSEUwSEFIV1lLeGE4ZGhVSmZGU2pubmp3czBwdEtXSF9falhuRVlsY2Y3cmtwLURVNkVvYWJ4ZC1oYldiMVJ5TEhKVVgxU1Rhdkl4aGRfVWN6a3VXbg?oc=5",
+          "source": "nst.com.my",
+          "date": "2026-12-30T13:16:19.000Z",
+          "lang": "English"
+        },
+        {
+          "title": "All eyes on Zahid’s decision",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSUktUzIteDRST0F6QkN0SjhQaXFkS0VYUVhyTFZFYVozNUJQUHBQQlVsblBKRTZfZmNuQWJGQy1lSC1jTzFIbGtCT1FDaHZHY0c5ajk4U3I2WkxsYjVuSU5aSldRVzdWNjJfaFFRTlNBTHZGZUExWVFfeGdhMmZ5amM3aw?oc=5",
+          "source": "thestar.com.my",
+          "date": "2026-12-29T23:03:18.000Z",
+          "lang": "English"
+        }
+      ]
+    }
+  }
+}
