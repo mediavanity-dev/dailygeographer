@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "updated": "2026-12-31T03:16:49.518Z",
+  "updated": "2026-12-31T06:13:11.189Z",
   "qid": "Q833",
   "name": "Malaysia",
   "status": "UN member state",
@@ -61,21 +61,6 @@
   "weather": {
     "source": "MET Norway",
     "hours": [
-      [
-        "2026-12-31T03",
-        26,
-        "cloudy"
-      ],
-      [
-        "2026-12-31T04",
-        27,
-        "lightrain"
-      ],
-      [
-        "2026-12-31T05",
-        27,
-        "lightrain"
-      ],
       [
         "2026-12-31T06",
         27,
@@ -300,6 +285,21 @@
         "2027-01-02T02",
         28,
         "fair_day"
+      ],
+      [
+        "2027-01-02T03",
+        30,
+        "fair_day"
+      ],
+      [
+        "2027-01-02T04",
+        32,
+        "fair_day"
+      ],
+      [
+        "2027-01-02T05",
+        33,
+        "fair_day"
       ]
     ]
   },
@@ -324,60 +324,60 @@
       "label": "Last 24 hours",
       "items": [
         {
-          "title": "Trump vetoes infrastructure amendment ahead of Democratic takeover of Congress",
-          "url": "https://www.freemalaysiatoday.com/category/world/2026/12/31/trump-vetoes-infrastructure-amendment-ahead-of-democratic-takeover-of-congress",
-          "source": "freemalaysiatoday.com",
-          "date": "20261231T030000Z",
-          "lang": "English"
-        },
-        {
-          "title": "Jumlah mangsa banjir 4 negeri turun kepada 1, 931 orang",
-          "url": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/31/jumlah-mangsa-banjir-4-negeri-turun-kepada-1-931-orang",
-          "source": "freemalaysiatoday.com",
-          "date": "20261231T030000Z",
-          "lang": "Malay"
-        },
-        {
-          "title": "Sambutan Ambang Tahun Baharu 2027, 18 Laluan Di Kuala Lumpur Ditutup Secara Berperingkat Seawal 10 Malam",
-          "url": "https://beautifulnara.com/sambutan-ambang-tahun-baharu-2027-18-laluan-di-kuala-lumpur-ditutup-secara-berperingkat-seawal-10-malam/",
-          "source": "beautifulnara.com",
-          "date": "20261231T030000Z",
-          "lang": "Malay"
-        },
-        {
-          "title": "A parcel is marked delivered at 8 . 04pm – whose clock was it?",
-          "url": "https://www.thestar.com.my/opinion/letters/2026/12/31/a-parcel-is-marked-delivered-at-804pm---whose-clock-was-it",
-          "source": "thestar.com.my",
-          "date": "20261231T020000Z",
-          "lang": "English"
-        },
-        {
-          "title": "Safer schools, consumer protection and unity among Malaysian hopes for 2027",
-          "url": "https://www.thestar.com.my/news/nation/2026/12/31/safer-schools-consumer-protection-and-unity-among-malaysians039-hopes-for-2027",
-          "source": "thestar.com.my",
-          "date": "20261231T020000Z",
-          "lang": "English"
-        },
-        {
-          "title": "法国蝉联全球最悲观国家 95% 民众叹2026年难熬",
-          "url": "https://www.enanyang.my/news/20261231/International/1501862",
-          "source": "enanyang.my",
-          "date": "20261231T013000Z",
+          "title": "法迪拉新年献词 ： 以事实驾驭科技 勿让AI与社媒撕裂社会",
+          "url": "https://www.chinapress.com.my/20261231/%E6%96%B0%E5%B9%B4%E7%8C%AE%E8%AF%8D%EF%BD%9C%E6%B3%95%E8%BF%AA%E6%8B%89%E4%BF%83%E4%BB%A5%E4%BA%8B%E5%AE%9E%E9%A9%BE%E9%A9%AD%E7%A7%91%E6%8A%80-%E5%8B%BF%E8%AE%A9ai%E4%B8%8E%E7%A4%BE/",
+          "source": "chinapress.com.my",
+          "date": "20261231T053000Z",
           "lang": "Chinese"
         },
         {
-          "title": "Persefahaman baharu bawa harapan kepada Selatan Thai",
-          "url": "https://www.utusan.com.my/nasional/2026/12/persefahaman-baharu-bawa-harapan-kepada-selatan-thai/",
-          "source": "utusan.com.my",
-          "date": "20261231T001500Z",
+          "title": "2026年国际体坛十大焦点 ： 西班牙称霸世界杯 中国169金称霸亚运会",
+          "url": "https://www.chinapress.com.my/20261231/2026%E5%B9%B4%E5%9B%BD%E9%99%85%E4%BD%93%E5%9D%9B%E5%8D%81%E5%A4%A7%E7%84%A6%E7%82%B9%EF%BD%9C%E8%A5%BF%E7%8F%AD%E7%89%99%E7%A7%B0%E9%9C%B8%E4%B8%96%E7%95%8C%E6%9D%AF-%E4%B8%AD%E5%9B%BD169%E9%87%91/",
+          "source": "chinapress.com.my",
+          "date": "20261231T053000Z",
+          "lang": "Chinese"
+        },
+        {
+          "title": "槟首9个月录411亿令吉投资额 曹观友 ： 发展成败不只看数字 | 北马 | 地方",
+          "url": "https://www.orientaldaily.com.my/news/north/2026/12/31/874026",
+          "source": "orientaldaily.com.my",
+          "date": "20261231T051500Z",
+          "lang": "Chinese"
+        },
+        {
+          "title": "PKR, Amanah gesa Anwar tidak tunggu keputusan Umno pada 9 Jan",
+          "url": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/31/pkr-amanah-gesa-anwar-tidak-tunggu-keputusan-umno-pada-9-jan",
+          "source": "freemalaysiatoday.com",
+          "date": "20261231T051500Z",
           "lang": "Malay"
         },
         {
-          "title": "Tiada gerakan jatuhkan Presiden",
-          "url": "https://www.utusan.com.my/berita/2026/12/tiada-gerakan-jatuhkan-presiden/",
+          "title": "全球最悲观国家 连两年蝉联榜首 | 财经",
+          "url": "https://www.orientaldaily.com.my/news/business/2026/12/31/873999",
+          "source": "orientaldaily.com.my",
+          "date": "20261231T051500Z",
+          "lang": "Chinese"
+        },
+        {
+          "title": "Furiou,  Widow Bay: Top TV shows of 2026",
+          "url": "https://www.thestar.com.my/lifestyle/entertainment/2026/12/31/039furious039-039widow039s-bay039-top-tv-shows-of-2026",
+          "source": "thestar.com.my",
+          "date": "20261231T051500Z",
+          "lang": "English"
+        },
+        {
+          "title": "Bukan mudah jadi penyampai radio atau podcaster – Keanu Azman",
+          "url": "https://www.utusan.com.my/gaya/hiburan/2026/12/bukan-mudah-jadi-penyampai-radio-atau-podcaster-keanu-azman/",
           "source": "utusan.com.my",
-          "date": "20261231T001500Z",
+          "date": "20261231T051500Z",
           "lang": "Malay"
+        },
+        {
+          "title": "Firefighters battle New Zealand wildfire as strong winds loom",
+          "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/31/firefighters-battle-new-zealand-wildfire-as-strong-winds-loom",
+          "source": "thestar.com.my",
+          "date": "20261231T051500Z",
+          "lang": "English"
         }
       ]
     },
@@ -446,17 +446,24 @@
       "label": "Top stories, MY:en edition",
       "items": [
         {
-          "title": "With 128 MPs, Anwar can govern without BN in Cabinet, says Umno Youth as it challenges reshuffle",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPTUdhVV9Wb19vaU1fbEpHR1ZHR3QtbzJkdFl1cXhoZmRUUkFxa3oySXpfdjJzZ2hhYTdxeUpwSHY4bWxuUDB6Y3VHZTNaZVgtQkZkMXJFbDNCS1pXb2FEUGN4V0tqOVdyVDBkbUFIcTZBVXh2QzVBZ2JDZVJJVFFLNjNGNHFrNWZwU3hlZGdQUzhPTVFaN2kySGo2VlM5RzB2MlIwa2tkd0JCMjVPRUV3dDJEeEJSNVlnRFVlTGhQMnlURS1DSGQ4a2k1c3BRZ2xNX1dtUzYyVDA3Z0UxVXBiNXBRbHFqU2PSAewBQVVfeXFMUFZLaGxITGdlczRGUGhKcFdxQXp1VmdKdWFVVlJ6MGJnYXltYUVHUU1DUWxyRmVIb0F0RXAxTW5INDBndWJOTXVjcm1uSXlrUVpzUEhmMUgwRHRMZlRRUjBhczdVMnJNZ2VxNm1oQmUxZjA5Xy04bDU4cUtTSzNvTTF2UTFVNlpTalp2bE1rYW9wRFJzU01UbUpKUjlybjVIRVNKQlhJUjNFR1o4VjQtQnd2YjdBS0lhRDQ0QlpmX0hDSkFMYjNsdEVZRjFsRnotaWZEUEZFTjlhdFF5S2gyYjJJN2xUUzR3c3J1MEM?oc=5",
+          "title": "King’s ‘status quo’ decree does not guarantee Umno ministers their old portfolios, says PKR’s Hassan Karim",
+          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOWWYtaFE0NFI2dFVLZy1nTE80c3NJVk95WEt1U19EYnIwdDlPY2c5NFFZeUhhSjR5UVoxNnItQ1RRM3dVV3pfVXpseWhvelN4dTZvS2cwY25PRXNCemlwSTg1Z2lxaW5PV2owekNCdHd1MHY4MmFIZnlIYXRYR1JlazBqRXZnLVJjNWpEVkdqNFhfOEpMOXY3UENORDdpUWlOY3JCbzR6OHNnQ1RZUkxTZm1Kd0hMWmVUUU84bUk1b2JNU1JESDBXNWQwLWRVQlBaeWdPQjJnNVNRNkdNdHEteXVmOU9tSlN6WXNFV3oyU23SAfYBQVVfeXFMTmFFaVZLLTcza2M0b09DZ1JzV2tUd3h0N0NCcVpzODhtak1RVmZWQ1lRVGxPdXQyVmRiVlpIYjJMR3NqRkJiMnZrMlJrNmt1cktLOFNsWGc2bWpTYW1uWFJCU0VmdUM4ZTNLZjVNQ2ZRazJub1FGc3NoQ252NkdEN0FEQUZPblFuX1E0aGdLeHM4WVFaX215RGExNUhLZEMzQnBCdkxLUnFuZ0JPS1gxMENVMDlXU2MyN3hOT2MwWVc2eVdTbElLLW8wb1NGV1VHcW1ZdVZEc2RkWXZXVHZTbUtUekRobEExdnVqY2UwV1d2ajRmb19n?oc=5",
           "source": "malaymail.com",
-          "date": "2026-12-30T13:39:33.000Z",
+          "date": "2026-12-31T03:29:09.000Z",
           "lang": "English"
         },
         {
-          "title": "PKR leader urges police probe into Akmal's Jalur Gemilang blunder",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVnFKbjZHekFEdXNuWHZjUGk0Zi1BVkZDUUU3NThDd0dqXzBUTWx5cy1oeVI4Y0hfN1RHT3dKMTJLc3dadHBnNFgwU1paeGRvZkJLblhTdkN2YkdWRG55Nl9FdG5CS0I0M0RUemFhZVBlUXplZUFMeElnQmtMSFp3cHZWaU9BOWdLSlZMWWtjbnNzR1REcjhyMkJGRDNXX3l6alJZdGlCQUs?oc=5",
+          "title": "Johari confirms staying in cabinet until end of term",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcXNqejFYMkFIajhsN3E4bEhsQ3VXMHdpM3EzNzIwMmwxTHVVQ2U3WTB4VmpoeWwxeXktMDJnU1JRQUVlNHNhd2NsaHlhOTdHeURNUVBOamlLTGJqRkc4RzhGNzU0UmtxOVNyNU91ZnZnWFdmNS0yNzc4cVVfeGozbEYzT3AxNTc0NWF5QnhNRTlQdEZUOFJtNw?oc=5",
           "source": "malaysiakini.com",
-          "date": "2026-12-30T15:04:00.000Z",
+          "date": "2026-12-31T02:15:00.000Z",
+          "lang": "English"
+        },
+        {
+          "title": "RMAF chief: Arrested senior officer served in squadron linked to drug-smuggling case",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZGZGSlRyVjFVWVluNWZ5cWl1bV9ONEFjSTdqb1pQT0YzVnh0SXNWVW9UeEdJUU13TDBaMXBpVnRmdnhQVGE0bXFaWGZnMEQwYXVxWGlldEVtZTZqOWN5bGx0YnZWTUJxMVdBQlQ3YjZTU21BTlZOSzRUZnpkeF8ycC0xRTBwc05tNXZIM2pYZVdraHJIZmRWMGQyV0R6SXFjT1Zua21WRzBRSmFSTDRma0hITdIBuAFBVV95cUxNMl9yb0g3Q01mRVNvUjlFeWgyUVAta1g2Z29xRUJISEdTYzVxZWtsYUpUY0RsaGtzQjc1M1g1dU9UZkRKLVpXdU9FTUVZU1FTYXlyTjJVN0p6bjI2T1RPUkFQbTB6cmUyTWlqaE10WFJOQldDS0EtRERBLXRKdnE5eVEtanlmcjBkeFUzLTNyV09ncHYzUkZsOFlIdXFZR3lUTnB0TlBQMWtsUXNNdWhtSVdGUk16dnhY?oc=5",
+          "source": "nst.com.my",
+          "date": "2026-12-30T13:28:06.000Z",
           "lang": "English"
         },
         {
@@ -467,31 +474,17 @@
           "lang": "English"
         },
         {
-          "title": "More Cabinet clout for GPS, but no quick wins on MA63",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQ0J1d2psSko4MUhkZkkxNjV3bkJEcWRra1hPbUZreEZDNEw0SG9YRmRrd01HWllYMy1tTkRMeVhxd1R3MkNVWXhNYXdJZnpRQVpLay0xcy1GckhZOUl6Y0FuajFDQ285UTlOUFZjTW80WUlMWVBiQXZURzI2SHgycHBTaW04RHBabjNmZVBsb1FzcEZnQy1NOTI5bEFHRXFleFNRNjJURmRTSWdGVkRDRTF5NA?oc=5",
-          "source": "freemalaysiatoday.com",
-          "date": "2026-12-31T01:00:00.000Z",
+          "title": "Couples urged to plan tax savings",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSmtGdWZiUzhfdlUza0taUkdlR0dKNGQxc1hVa0RvZU94ME9ORllqY1Fuell5UUtDcDkyVGxyNm1JbzAtREo3azVCSnNKNFVuV0JHMkRHbW5wS0lBZWl4ZkFueVMwWS1lTkx6M25sVjBKcHBYX1otNXlpOTl0YWM2MWFlOWlxc3BWdTNV?oc=5",
+          "source": "thestar.com.my",
+          "date": "2026-12-30T23:20:41.000Z",
           "lang": "English"
         },
         {
-          "title": "Umno may still be deciding, but Johari’s staying in the Cabinet, says King’s order comes first",
-          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPMldzU1ByNXp6LTcxZHM4dy1GM3hZdUtlUlg4ZUp6bWxmUUZLZEpZSXJWMC1FbjFPcUNabUNoYmRISjl5MHVIMDBSVDFSNk0tdlF0ekVUa0tpQTJOOUlXTGxpN2w1Z2E0ZTItLXcwNEpUdFV1S2dUYmlFRWdzSzRqRGR3RzZ6X1RYMXJJZFFyNEptM3FacmdoNDlZbWQ0TGR1YWJSWmNSSnhCcTRkYzNPUlA4RmkyVjhXUVg3d2JQbENGSzNPSndMalRHVnI0SC0wSE1qSXVFQUt0VExmMm84RTdB0gHnAUFVX3lxTE41ekJ5ZF9UcENId2NFVy1SZ0ppdWdLQ3NPOTJiV3lYRDlOTVBHVWE3amJoTlJKem9FTFF5UU1iVDNYMXllMjR4UWloQ09nSGxpYmxUMjJjSGd4YlVHYVRDaEtCLTRXcUwtbUh0aFR0d0wxVElIVGxvWlhtSXo1VkN5U0RrUV81dDlRVGw2LTV5b3BDLWJVUk52eXJYQ19MNlRXNVdydzJsdmpPUWtNZndaVUlkZ0x6d2hDNzZIU3N1dVZFM3JZU0ZYMlR5SXBqTHhCQ1hPVlliZ3ozeV9xcGVzakFFemFoSQ?oc=5",
+          "title": "Minister calls for careful study of female circumcision in Islam, with focus on safety and preventing harm",
+          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPbVlMVWNpNlNCZFI0M0ZYOGo4V1VIU1M1TXdzU2xjbUkyd2FSU2NtenhMeWIteW1IUnItcjdGaDZSZEZXOHpfSmJTVUdDVWk1X05EQjJiZFFRR3o1N29RMEl2Q3BEb1pvczZwM0NMcnF5WGxnckk5X3N0QjlVLW5CUjJ4ekR4Nm52aVVhV2IxRW9mMkZGV3FibkpqcHJ6ZjNENnVRd1ZiU2ZIZ0tBdkkzbUNxc0V4eFNvcFhkZ25wcFVVU1BadTczbTJOQk5KRlkxTnZLVUxWVWFSQVRvOTYzSlhZbGJvUHVSbzVkR3ZUSy1Vb0UtVHfSAfsBQVVfeXFMTkczTEdZT3hsZ2lESTZWcjBjMXJuNWpEUThQQlgyLTlNVndjRHQ5SnJjbmw2dkw2Y1M4T2hkTHZnU1JOY2EwN1M5aXR0LXRlbHdIYWFsY2NET253NnJwOW5PMTJ1NTNHWWs4YW15bVkwUTVkM1AyWW42Und1d3Znby02THpMZFM5djVEWW1pLUVabzRZalZZbHl3Mi1fd0RWUmk1NmIwdTZnb3BSN1dGQnI5a0E4dk5JUTBJVVhOWU5oQkhRLW5aSlhGUlZDbnJDOGNLMmVuc29lTGhTbUhMYlBlVmdacUptX1Vab1c0UmNHUHBmZ1ZFTmhFaGs?oc=5",
           "source": "malaymail.com",
-          "date": "2026-12-31T02:00:45.000Z",
-          "lang": "English"
-        },
-        {
-          "title": "Zambry apologises, thanks PM Anwar after Cabinet exit",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQLXB2M0s1eDluanBucUEyOUZERko3d0dkNlV0Q1BiLU1rSjN2SVpGeEtORWs2UzNSY0tvRFZNanpFR3IyQlBtWkxjX0ZzNWhZUlEtNEQ5WkMwNnN3elVEZU9FNHlmVlRTMU1CVkh3ajFJcHktZG1XendwcWtKM1hvLW9uLVdKZ05uR2U3c3Vrcw?oc=5",
-          "source": "scoop.my",
-          "date": "2026-12-30T02:19:19.000Z",
-          "lang": "English"
-        },
-        {
-          "title": "Umno Youth: Cabinet reshuffle not in line with King's decree",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMzFJTUZWRTJFb0kzcjlSQ2xIRWMyVUtPMGRXazVPdE1SOFhhelVfMDNEdFlwM2lOZi1lSUNTaXRfQzRaSUVfejBxem9ZRVBSWGhVYnlyWWFkX2RYTnNhdUNKN3hiOXAyRVhlOS1jREhRemRyZVl3a0JtTVJDUURRWTJkeFU2UU9WSmZkbHUxV3IxWDBzUXhBb2ZrZk11X21aYTRJ0gGoAUFVX3lxTE9FU2tmODJaeS1HOUVITFZkWWVTaEFqY1ZNUHhLREF2YVlhSVpZVW9YeHpjV0VPSjBsdGcxWGdnVVZ0RURwbFVCNnoyZUc0Q0hzbFRrSEUwSEFIV1lLeGE4ZGhVSmZGU2pubmp3czBwdEtXSF9falhuRVlsY2Y3cmtwLURVNkVvYWJ4ZC1oYldiMVJ5TEhKVVgxU1Rhdkl4aGRfVWN6a3VXbg?oc=5",
-          "source": "nst.com.my",
-          "date": "2026-12-30T13:16:19.000Z",
+          "date": "2026-12-30T06:14:30.000Z",
           "lang": "English"
         },
         {
@@ -499,6 +492,13 @@
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSUktUzIteDRST0F6QkN0SjhQaXFkS0VYUVhyTFZFYVozNUJQUHBQQlVsblBKRTZfZmNuQWJGQy1lSC1jTzFIbGtCT1FDaHZHY0c5ajk4U3I2WkxsYjVuSU5aSldRVzdWNjJfaFFRTlNBTHZGZUExWVFfeGdhMmZ5amM3aw?oc=5",
           "source": "thestar.com.my",
           "date": "2026-12-29T23:03:18.000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Textile tycoon jailed, fined for abetting attack on former judge",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSkY0ZEZHeXhSQ3NfMXk1T2xLdG81Q0hwQVN5RHlMLXFhTjBGSTJqZ3pBYW9TZFRRT0toUFBGcnBkb1RodXRzNUJKdy15Qk9aMmQ4dkQwTVVLTzBxeG9SMXBWNUtoSjF6aFk5bHh6OVNDWkpReEpOM2ZUTEpXanpETnhvVEVIdHl3aDQ3RU90YVZpX3FQdlZ3MnV1aTFBWG96Qm1hbE9Oc1VBekUtWWJaX0R3TElkc0VYaU4yNmE1VmttQQ?oc=5",
+          "source": "freemalaysiatoday.com",
+          "date": "2026-12-31T04:55:00.000Z",
           "lang": "English"
         }
       ]
