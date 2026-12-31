@@ -34,3 +34,15 @@ export const ready = (async () => {
   plugin.appInfo().then((r) => (api.version = `${r.version} (${r.build})`)).catch(() => {});
   plugin.coffeePrice().then((r) => { if (r.price) shop.price = r.price; }).catch(() => {});
 })();
+
+// Android's back button or gesture: without a handler it closes the app from any screen. Close what's open
+// first, then go back a screen, and only then leave (Android keeps the app in the background).
+if (globalThis.Capacitor?.getPlatform?.() === 'android') {
+  const sys = registerPlugin('App'); // @capacitor/app
+  sys.addListener('backButton', () => {
+    const at = location.hash.replace(/^#/, '') || '/';
+    if (at.startsWith('/day/')) { location.hash = '#/past'; return; }
+    if (at !== '/') { location.hash = '#/'; return; }
+    sys.minimizeApp();
+  }).catch(() => {});
+}

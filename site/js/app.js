@@ -247,16 +247,17 @@ async function showPast() {
 function coffeeLine() {
   return el('p', { className: 'coffee-line' }, el('a', { href: '#/about', textContent: '☕ Buy me a cup of coffee' }));
 }
+const ANDROID = globalThis.Capacitor?.getPlatform?.() === 'android'; // the coffee is sold by Google Play there
 function coffeeCard() {
   const r = record();
   const btn = el('button', { type: 'button', className: 'btn primary', textContent: DG.shop.price ? `Buy me a cup of coffee · ${DG.shop.price}` : 'Buy me a cup of coffee' });
   const msg = el('p', { className: 'note', role: 'status', textContent: r.coffees ? `Thank you for ${r.coffees === 1 ? 'the coffee' : `${r.coffees} coffees`}! ☕` : '' });
   btn.addEventListener('click', async () => {
-    btn.disabled = true; msg.textContent = 'Opening the App Store…';
+    btn.disabled = true; msg.textContent = `Opening ${ANDROID ? 'Google Play' : 'the App Store'}…`;
     const res = await DG.shop.buy();
     btn.disabled = false;
     if (res.ok) { const x = save((y) => { y.coffees += 1; }); msg.textContent = `Thank you so much! ${x.coffees > 1 ? `That's ${x.coffees} coffees. ` : ''}☕`; }
-    else msg.textContent = res.cancelled ? '' : res.pending ? 'Waiting for approval. Thank you!' : 'The App Store is not answering right now. Please try again later.';
+    else msg.textContent = res.cancelled ? '' : res.pending ? 'Waiting for approval. Thank you!' : `${ANDROID ? 'Google Play' : 'The App Store'} is not answering right now. Please try again later.`;
   });
   return el('section', { className: 'card coffee' },
     el('h2', { textContent: 'Buy me a cup of coffee' }),
