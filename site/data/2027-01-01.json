@@ -1,0 +1,447 @@
+{
+  "date": "2027-01-01",
+  "updated": "2026-12-31T23:44:13.189Z",
+  "qid": "Q1009",
+  "name": "Cameroon",
+  "status": "UN member state",
+  "officialName": "Republic of Cameroon",
+  "code": "CM",
+  "flag": {
+    "svg": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag%20of%20Cameroon.svg",
+    "alt": "Flag of Cameroon"
+  },
+  "facts": {
+    "Capital": "Yaoundé",
+    "Continent": "Africa",
+    "Population": "28,372,687",
+    "Area": "475,442 km²",
+    "Languages": "English, French",
+    "Currency": "Central African CFA franc",
+    "Time zones": "Africa/Douala, UTC+01:00, West Africa Time",
+    "Calling code": "+237"
+  },
+  "map": "https://www.openstreetmap.org/?mlat=5.133333333&mlon=12.65#map=5/5.133333333/12.65",
+  "center": [
+    5.133333333,
+    12.65
+  ],
+  "neighbours": [
+    {
+      "code": "CF",
+      "name": "Central African Republic"
+    },
+    {
+      "code": "TD",
+      "name": "Chad"
+    },
+    {
+      "code": "GQ",
+      "name": "Equatorial Guinea"
+    },
+    {
+      "code": "GA",
+      "name": "Gabon"
+    },
+    {
+      "code": "NG",
+      "name": "Nigeria"
+    },
+    {
+      "code": "CG",
+      "name": "Republic of the Congo"
+    }
+  ],
+  "capital": {
+    "name": "Yaoundé",
+    "lat": 3.857777777,
+    "lon": 11.518055555,
+    "tz": "Africa/Douala"
+  },
+  "hello": {
+    "text": "Bonjour",
+    "lang": "French"
+  },
+  "weather": {
+    "source": "MET Norway",
+    "hours": [
+      [
+        "2026-12-31T23",
+        22,
+        "cloudy"
+      ],
+      [
+        "2027-01-01T00",
+        22,
+        "cloudy"
+      ],
+      [
+        "2027-01-01T01",
+        22,
+        "cloudy"
+      ],
+      [
+        "2027-01-01T02",
+        22,
+        "cloudy"
+      ],
+      [
+        "2027-01-01T03",
+        22,
+        "cloudy"
+      ],
+      [
+        "2027-01-01T04",
+        22,
+        "cloudy"
+      ],
+      [
+        "2027-01-01T05",
+        22,
+        "cloudy"
+      ],
+      [
+        "2027-01-01T06",
+        22,
+        "cloudy"
+      ],
+      [
+        "2027-01-01T07",
+        23,
+        "cloudy"
+      ],
+      [
+        "2027-01-01T08",
+        25,
+        "cloudy"
+      ],
+      [
+        "2027-01-01T09",
+        26,
+        "cloudy"
+      ],
+      [
+        "2027-01-01T10",
+        27,
+        "cloudy"
+      ],
+      [
+        "2027-01-01T11",
+        27,
+        "lightrain"
+      ],
+      [
+        "2027-01-01T12",
+        29,
+        "partlycloudy_day"
+      ],
+      [
+        "2027-01-01T13",
+        29,
+        "partlycloudy_day"
+      ],
+      [
+        "2027-01-01T14",
+        30,
+        "partlycloudy_day"
+      ],
+      [
+        "2027-01-01T15",
+        29,
+        "lightrainshowers_day"
+      ],
+      [
+        "2027-01-01T16",
+        28,
+        "rainshowers_day"
+      ],
+      [
+        "2027-01-01T17",
+        26,
+        "partlycloudy_night"
+      ],
+      [
+        "2027-01-01T18",
+        25,
+        "partlycloudy_night"
+      ],
+      [
+        "2027-01-01T19",
+        25,
+        "fair_night"
+      ],
+      [
+        "2027-01-01T20",
+        24,
+        "clearsky_night"
+      ],
+      [
+        "2027-01-01T21",
+        22,
+        "partlycloudy_night"
+      ],
+      [
+        "2027-01-01T22",
+        22,
+        "cloudy"
+      ],
+      [
+        "2027-01-01T23",
+        22,
+        "cloudy"
+      ],
+      [
+        "2027-01-02T00",
+        22,
+        "partlycloudy_night"
+      ],
+      [
+        "2027-01-02T01",
+        22,
+        "cloudy"
+      ],
+      [
+        "2027-01-02T02",
+        22,
+        "cloudy"
+      ],
+      [
+        "2027-01-02T03",
+        22,
+        "cloudy"
+      ],
+      [
+        "2027-01-02T04",
+        22,
+        "cloudy"
+      ],
+      [
+        "2027-01-02T05",
+        22,
+        "cloudy"
+      ],
+      [
+        "2027-01-02T06",
+        22,
+        "cloudy"
+      ],
+      [
+        "2027-01-02T07",
+        23,
+        "cloudy"
+      ],
+      [
+        "2027-01-02T08",
+        25,
+        "cloudy"
+      ],
+      [
+        "2027-01-02T09",
+        26,
+        "partlycloudy_day"
+      ],
+      [
+        "2027-01-02T10",
+        27,
+        "partlycloudy_day"
+      ],
+      [
+        "2027-01-02T11",
+        29,
+        "partlycloudy_day"
+      ],
+      [
+        "2027-01-02T12",
+        29,
+        "partlycloudy_day"
+      ],
+      [
+        "2027-01-02T13",
+        30,
+        "partlycloudy_day"
+      ],
+      [
+        "2027-01-02T14",
+        30,
+        "partlycloudy_day"
+      ],
+      [
+        "2027-01-02T15",
+        30,
+        "partlycloudy_day"
+      ],
+      [
+        "2027-01-02T16",
+        29,
+        "partlycloudy_day"
+      ],
+      [
+        "2027-01-02T17",
+        27,
+        "partlycloudy_night"
+      ],
+      [
+        "2027-01-02T18",
+        26,
+        "partlycloudy_night"
+      ],
+      [
+        "2027-01-02T19",
+        25,
+        "partlycloudy_night"
+      ],
+      [
+        "2027-01-02T20",
+        24,
+        "partlycloudy_night"
+      ],
+      [
+        "2027-01-02T21",
+        22,
+        "cloudy"
+      ],
+      [
+        "2027-01-02T22",
+        22,
+        "cloudy"
+      ]
+    ]
+  },
+  "summary": {
+    "extract": "Cameroon, officially the Republic of Cameroon, is a country in Central Africa. It shares boundaries with Nigeria to the west and north, Chad to the northeast, the Central African Republic to the east, and Equatorial Guinea, Gabon, and the Republic of the Congo to the south. Its coastline lies on the Bight of Biafra, part of the Gulf of Guinea, and the Atlantic Ocean. Due to its strategic position at the crossroads between West Africa and Central Africa, it has been categorized as being in both geostrategic locations. Cameroon's population of nearly 31 million people speak 250 native languages, in addition to the national tongues of English and French. The capital city of the country is Yaoundé, and the largest city in the country is Douala.",
+    "url": "https://en.wikipedia.org/wiki/Cameroon"
+  },
+  "history": {
+    "title": "History of Cameroon",
+    "paragraphs": [
+      "At the crossroads of West Africa and Central Africa, the territory of what is now Cameroon has seen human habitation since some time in the Middle Paleolithic, likely no later than 130,000 years ago. The earliest discovered archaeological evidence of humans dates from around 30,000 years ago at Shum Laka. The Bamenda highlands in western Cameroon near the border with Nigeria are one of the most likely origin for the Bantu peoples, whose language and culture came to dominate most of central and southern Africa between 1000 BCE and 1000 CE.",
+      "European traders arrived in the fifteenth century and Cameroon was the exonym given by the Portuguese to the Wouri River, which they called Rio dos Camarões—\"river of shrimps\" or \"shrimp river\", referring to the then-abundant Cameroon ghost shrimp. Cameroon was a source of slaves for the slave trade. While the northern part of Cameroon was subject to influence from the Islamic kingdoms in the Chad basin and the Sahel, the south was largely ruled by small kings, chieftains, and fons.",
+      "Cameroon as a political entity emerged from the colonization of Africa by Europeans. From 1884, Cameroon was a German colony, German Kamerun, with its borders drawn through negotiations between the Germans, British, and French. After the First World War, the League of Nations mandated France to administer most of the territory, with the United Kingdom administering a small portion in the west. Following World War II, the League of Nations' successor, the United Nations, instituted a Trusteeship system, leaving France and Britain in control of their respective regions, French Cameroon and British Cameroon. In 1960, Cameroon became independent with part of British Cameroons voting to join former French Cameroon. Cameroon has had only two presidents since independence and while opposition parties were legalized in 1990 only one party has ever governed. Cameroon has maintained close relations with France and allied itself largely with Western political and economic interests throughout the Cold War and into the twenty-first century. This consistency gave Cameroon a reputation as one of the most stable countries in the region. In 2017, tensions between Anglophone Cameroonians in former British territory and the Francophone-dominated government led to an ongoing civil war known as the Anglophone Crisis in the west of the country, while Islamist insurgents Boko Haram continue to carry out military and terror attacks in the north of the country.",
+      "In January 2024, Cameroon launched the world's first routine malaria vaccine program, using the World Health Organization (WHO)-approved RTS,S vaccine developed by British drugmaker GSK. The initiative aims to save thousands of African children's lives annually. Despite some skepticism, health experts emphasize careful community outreach to combat vaccine hesitancy and stress the importance of using existing preventive measures alongside vaccines."
+    ],
+    "url": "https://en.wikipedia.org/wiki/History_of_Cameroon"
+  },
+  "news": {
+    "local": {
+      "label": "Last 24 hours",
+      "items": [
+        {
+          "title": "Cabinet Reshuffle To Follow February 7, 2027 Elections",
+          "url": "http://www.cameroon-tribune.cm/article.html/84131/fr.html/cabinet-reshuffle-follow-february-7-",
+          "source": "cameroon-tribune.cm",
+          "date": "20261231T221500Z",
+          "lang": "English"
+        },
+        {
+          "title": "Sangmelima Operation Tentacule: 15kg of Coins Seized",
+          "url": "https://www.cameroon-concord.com/society/sangmelima-operation-tentacule-15kg-coins-suspects-motorbikes",
+          "source": "cameroon-concord.com",
+          "date": "20261231T193000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Biya Year - End Address 2026: Boycott Call, Unkept Pledges",
+          "url": "https://www.cameroon-concord.com/politics/biya-year-end-address-31-december-2026-boycott-unfulfilled-pledges",
+          "source": "cameroon-concord.com",
+          "date": "20261231T193000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Cameroun: un an après lannonce dun nouveau gouvernement, le président Paul Biya va sadresser à la nation",
+          "url": "https://fr.journalducameroun.com/cameroun-un-an-apres-lannonce-dun-nouveau-gouvernement-le-president-paul-biya-va-sadresser-a-la-nation/",
+          "source": "fr.journalducameroun.com",
+          "date": "20261231T150000Z",
+          "lang": "French"
+        },
+        {
+          "title": "NBA: Boston signe une 13e victoire de suite, Booker brille et Detroit enfonce les Pelicans  - Cameroun24 . net infos actus news",
+          "url": "https://cameroun24.net/article/77582-nba-boston-signe-une-13e-victoire-de-suite-booker-brille-et-detroit-enfonce-les-pelicans.html",
+          "source": "cameroun24.net",
+          "date": "20261231T140000Z",
+          "lang": "French"
+        },
+        {
+          "title": "Une réunion de la direction du PCC souligne limportance dagir concrètement pour préparer la tenue du Congrès du Parti",
+          "url": "http://www.cameroon-tribune.cm/article.html/84129/fr.html/une-reunion-de-la-direction-du-pcc-souligne-l-importance-d-agir-concretement-pour-preparer-la-tenue-du-congres-du-parti",
+          "source": "cameroon-tribune.cm",
+          "date": "20261231T140000Z",
+          "lang": "French"
+        },
+        {
+          "title": "Premier League: Arsenal senvole avec six points davance, Liverpool revient dans le top 4, Manchester United remonte à la 15e place - Cameroun24 . net infos actus news",
+          "url": "https://cameroun24.net/article/77584-premier-league-arsenal-s-envole-avec-six-points-d-avance-liverpool-revient-dans-le-top-4-manchester-united-remonte-a-la-15e-place.html",
+          "source": "cameroun24.net",
+          "date": "20261231T140000Z",
+          "lang": "French"
+        },
+        {
+          "title": "Cameroun: le fichier électoral national contient 8, 130 millions d  électeurs",
+          "url": "https://fr.journalducameroun.com/cameroun-le-fichier-electoral-national-contient-8-130-millions-delecteurs/",
+          "source": "fr.journalducameroun.com",
+          "date": "20261231T123000Z",
+          "lang": "French"
+        }
+      ]
+    },
+    "international": {
+      "label": "Last 24 hours",
+      "items": [
+        {
+          "title": "A Bad Shot on a Buffalo Hunt Nearly Cost Me My Life",
+          "url": "https://www.outdoorlife.com/hunting/bad-shot-on-a-cape-buffalo-hunt-nearly-cost-me-my-life/",
+          "source": "outdoorlife.com",
+          "date": "20261231T210000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Nearly 11, 500 Gang Members Are Gone, and Trump ICE Isnt Finished Yet – RedState",
+          "url": "https://redstate.com/wardclark/2026/12/31/nearly-11500-gang-members-are-gone-and-trumps-ice-isnt-finished-yet-n2211100",
+          "source": "redstate.com",
+          "date": "20261231T200000Z",
+          "lang": "English"
+        },
+        {
+          "title": "The Generation War In Politics: Who Should Lead Modern Politics?",
+          "url": "https://www.ghanamma.com/2026/12/31/the-generation-war-in-politics-who-should-lead-modern-politics-2/",
+          "source": "ghanamma.com",
+          "date": "20261231T200000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Maravi Post 2026 Year Ender Review: Malawi wept, celebrated, survived",
+          "url": "https://www.maravipost.com/maravi-post-2026-year-ender-review-malawi-wept-celebrated-survived/",
+          "source": "maravipost.com",
+          "date": "20261231T183000Z",
+          "lang": "English"
+        },
+        {
+          "title": "A plan to end the war through a neutral Donbas - Monadnock Ledger - Transcript",
+          "url": "https://ledgertranscript.com/2026/12/31/proposal-neutral-donbas-peace/",
+          "source": "ledgertranscript.com",
+          "date": "20261231T183000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Tiakola Concert Promoter Denies Overselling Tickets After Deadly Crowd Crush",
+          "url": "https://allhiphop.com/news/tiakola-concert-promoter-denies-overselling-tickets/",
+          "source": "allhiphop.com",
+          "date": "20261231T183000Z",
+          "lang": "English"
+        },
+        {
+          "title": "DGMA withdraws restrictions on appointment of Indian seafarers in Gulf of Guinea after seven years",
+          "url": "https://www.prokerala.com/news/articles/a1855947.html",
+          "source": "prokerala.com",
+          "date": "20261231T181500Z",
+          "lang": "English"
+        },
+        {
+          "title": "Tom Saintfiet Set For Ghana Coaching Job",
+          "url": "https://www.ghanamma.com/2026/12/31/tom-saintfiet-set-for-ghana-coaching-job-74/",
+          "source": "ghanamma.com",
+          "date": "20261231T171500Z",
+          "lang": "English"
+        }
+      ]
+    }
+  }
+}

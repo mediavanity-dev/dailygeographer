@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "updated": "2026-12-31T14:29:09.112Z",
+  "updated": "2026-12-31T23:37:44.007Z",
   "qid": "Q833",
   "name": "Malaysia",
   "status": "UN member state",
@@ -62,51 +62,6 @@
     "source": "MET Norway",
     "hours": [
       [
-        "2026-12-31T14",
-        25,
-        "rain"
-      ],
-      [
-        "2026-12-31T15",
-        25,
-        "rain"
-      ],
-      [
-        "2026-12-31T16",
-        25,
-        "lightrain"
-      ],
-      [
-        "2026-12-31T17",
-        25,
-        "lightrain"
-      ],
-      [
-        "2026-12-31T18",
-        25,
-        "lightrain"
-      ],
-      [
-        "2026-12-31T19",
-        25,
-        "cloudy"
-      ],
-      [
-        "2026-12-31T20",
-        25,
-        "partlycloudy_night"
-      ],
-      [
-        "2026-12-31T21",
-        25,
-        "cloudy"
-      ],
-      [
-        "2026-12-31T22",
-        24,
-        "cloudy"
-      ],
-      [
         "2026-12-31T23",
         24,
         "cloudy"
@@ -124,7 +79,7 @@
       [
         "2027-01-01T02",
         27,
-        "partlycloudy_day"
+        "cloudy"
       ],
       [
         "2027-01-01T03",
@@ -133,58 +88,58 @@
       ],
       [
         "2027-01-01T04",
-        31,
-        "cloudy"
+        30,
+        "partlycloudy_day"
       ],
       [
         "2027-01-01T05",
-        32,
+        31,
         "heavyrain"
       ],
       [
         "2027-01-01T06",
-        30,
+        31,
         "heavyrain"
       ],
       [
         "2027-01-01T07",
-        27,
+        29,
         "lightrain"
       ],
       [
         "2027-01-01T08",
-        28,
+        29,
         "cloudy"
       ],
       [
         "2027-01-01T09",
-        29,
+        30,
         "partlycloudy_day"
       ],
       [
         "2027-01-01T10",
-        29,
+        30,
         "partlycloudy_day"
       ],
       [
         "2027-01-01T11",
-        28,
+        29,
         "partlycloudy_night"
       ],
       [
         "2027-01-01T12",
-        27,
-        "partlycloudy_night"
+        28,
+        "cloudy"
       ],
       [
         "2027-01-01T13",
         27,
-        "partlycloudy_night"
+        "lightrain"
       ],
       [
         "2027-01-01T14",
         26,
-        "partlycloudy_night"
+        "cloudy"
       ],
       [
         "2027-01-01T15",
@@ -193,13 +148,13 @@
       ],
       [
         "2027-01-01T16",
-        26,
-        "partlycloudy_night"
+        25,
+        "cloudy"
       ],
       [
         "2027-01-01T17",
-        26,
-        "partlycloudy_night"
+        25,
+        "cloudy"
       ],
       [
         "2027-01-01T18",
@@ -214,47 +169,47 @@
       [
         "2027-01-01T20",
         25,
-        "cloudy"
+        "partlycloudy_night"
       ],
       [
         "2027-01-01T21",
-        25,
-        "fair_night"
+        24,
+        "partlycloudy_night"
       ],
       [
         "2027-01-01T22",
         24,
-        "clearsky_night"
+        "cloudy"
       ],
       [
         "2027-01-01T23",
         24,
-        "clearsky_day"
+        "partlycloudy_day"
       ],
       [
         "2027-01-02T00",
         25,
-        "clearsky_day"
+        "partlycloudy_day"
       ],
       [
         "2027-01-02T01",
-        27,
-        "clearsky_day"
+        26,
+        "partlycloudy_day"
       ],
       [
         "2027-01-02T02",
         28,
-        "clearsky_day"
+        "partlycloudy_day"
       ],
       [
         "2027-01-02T03",
         30,
-        "clearsky_day"
+        "fair_day"
       ],
       [
         "2027-01-02T04",
         32,
-        "clearsky_day"
+        "fair_day"
       ],
       [
         "2027-01-02T05",
@@ -264,42 +219,87 @@
       [
         "2027-01-02T06",
         33,
-        "partlycloudy_day"
+        "clearsky_day"
       ],
       [
         "2027-01-02T07",
-        33,
-        "cloudy"
-      ],
-      [
-        "2027-01-02T08",
-        33,
+        34,
         "lightrainshowers_day"
       ],
       [
+        "2027-01-02T08",
+        34,
+        "rainshowers_day"
+      ],
+      [
         "2027-01-02T09",
-        33,
+        32,
         "lightrainshowers_day"
       ],
       [
         "2027-01-02T10",
-        31,
-        "partlycloudy_day"
+        30,
+        "heavyrainshowers_day"
       ],
       [
         "2027-01-02T11",
-        29,
-        "partlycloudy_night"
+        27,
+        "heavyrain"
       ],
       [
         "2027-01-02T12",
-        28,
+        27,
         "lightrainshowers_night"
       ],
       [
         "2027-01-02T13",
-        27,
-        "heavyrainshowers_night"
+        26,
+        "partlycloudy_night"
+      ],
+      [
+        "2027-01-02T14",
+        26,
+        "partlycloudy_night"
+      ],
+      [
+        "2027-01-02T15",
+        25,
+        "partlycloudy_night"
+      ],
+      [
+        "2027-01-02T16",
+        25,
+        "fair_night"
+      ],
+      [
+        "2027-01-02T17",
+        25,
+        "fair_night"
+      ],
+      [
+        "2027-01-02T18",
+        25,
+        "fair_night"
+      ],
+      [
+        "2027-01-02T19",
+        24,
+        "fair_night"
+      ],
+      [
+        "2027-01-02T20",
+        24,
+        "partlycloudy_night"
+      ],
+      [
+        "2027-01-02T21",
+        24,
+        "cloudy"
+      ],
+      [
+        "2027-01-02T22",
+        24,
+        "cloudy"
       ]
     ]
   },
@@ -324,60 +324,60 @@
       "label": "Last 24 hours",
       "items": [
         {
-          "title": "8 juta rakyat terima SARA bulanan mulai 8 Januari 2027 - MOF",
-          "url": "https://www.sinarharian.com.my/article/810680/berita/nasional/8-juta-rakyat-terima-sara-bulanan-mulai-8-januari-2027---mof",
-          "source": "sinarharian.com.my",
-          "date": "20261231T140000Z",
-          "lang": "Malay"
-        },
-        {
-          "title": "Empat daerah di Johor berisiko banjir",
-          "url": "https://www.sinarharian.com.my/article/810693/edisi/johor/empat-daerah-di-johor-berisiko-banjir",
-          "source": "sinarharian.com.my",
-          "date": "20261231T140000Z",
-          "lang": "Malay"
-        },
-        {
-          "title": "Dua lagi pegawai TUDM ditahan",
-          "url": "https://www.utusan.com.my/nasional/2026/12/dua-lagi-pegawai-tudm-ditahan/",
-          "source": "utusan.com.my",
-          "date": "20261231T134500Z",
-          "lang": "Malay"
-        },
-        {
-          "title": "King, Queen extend New Year greetings to all Malaysians, urging unity and harmony",
-          "url": "https://www.thestar.com.my/news/nation/2026/12/31/king-queen-extend-new-year-greetings-to-all-malaysians-urging-unity-and-harmony",
+          "title": "Chin Hin targets RM2 . 9bil new property launches this year",
+          "url": "https://www.thestar.com.my/business/business-news/2027/01/01/chin-hin-targets-rm29bil-new-property-launches-this-year",
           "source": "thestar.com.my",
-          "date": "20261231T134500Z",
+          "date": "20261231T230000Z",
           "lang": "English"
         },
         {
-          "title": "Kestabilan politik mesti diterjemah kepada hasil nyata untuk rakyat - Hajiji",
-          "url": "https://www.astroawani.com/berita-malaysia/kestabilan-politik-mesti-diterjemah-kepada-hasil-nyata-untuk-rakyat-hajiji",
+          "title": "U . S . dollar ticks up",
+          "url": "https://www.thestar.com.my/news/world/2027/01/01/us-dollar-ticks-up",
+          "source": "thestar.com.my",
+          "date": "20261231T221500Z",
+          "lang": "English"
+        },
+        {
+          "title": "US stocks fall on final trading day of 2026 as oil prices surge amid Iran tensions",
+          "url": "http://www.bruneinews.net/news/279535894/us-stocks-fall-on-final-trading-day-of-2026-as-oil-prices-surge-amid-iran-tensions",
+          "source": "bruneinews.net",
+          "date": "20261231T193000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Our nation has set new benchmarks for progress: Union Minister Shivraj Chouhan hails PM Modi leadership as 2026 draws to a close",
+          "url": "http://www.bruneinews.net/news/279535629/our-nation-has-set-new-benchmarks-for-progress-union-minister-shivraj-chouhan-hails-pm-modi-leadership-as-2026-draws-to-a-close",
+          "source": "bruneinews.net",
+          "date": "20261231T193000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Dua lagi pegawai TUDM ditahan kes seludup dadah guna aset tentera",
+          "url": "https://www.sinarharian.com.my/article/810684/berita/semasa/dua-lagi-pegawai-tudm-ditahan-kes-seludup-dadah-guna-aset-tentera",
+          "source": "sinarharian.com.my",
+          "date": "20261231T183000Z",
+          "lang": "Malay"
+        },
+        {
+          "title": "DOSM laksana Survei Pendapatan, Perbelanjaan Isi Rumah, ukur realiti kos sara hidup rakyat",
+          "url": "https://www.astroawani.com/berita-malaysia/dosm-laksana-survei-pendapatan-perbelanjaan-isi-rumah-ukur-realiti-kos-sara-hidup-rakyat",
           "source": "astroawani.com",
-          "date": "20261231T134500Z",
+          "date": "20261231T183000Z",
           "lang": "Malay"
         },
         {
-          "title": "Pengguna wajar biasakan ketidakselesaan, kerumitan demi tangkis ancaman siber - NACSA",
-          "url": "https://www.astroawani.com/berita-teknologi/pengguna-wajar-biasakan-ketidakselesaan-kerumitan-demi-tangkis-ancaman-siber-nacsa",
+          "title": "P . Pinang permudah pendaftaran TTPJ, 80 . 6 peratus pengusaha sudah tampil",
+          "url": "https://www.astroawani.com/berita-malaysia/ppinang-permudah-pendaftaran-ttpj-806-peratus-pengusaha-sudah-tampil",
           "source": "astroawani.com",
-          "date": "20261231T134500Z",
+          "date": "20261231T183000Z",
           "lang": "Malay"
         },
         {
-          "title": "Salah guna kuasa boleh runtuhkan sesebuah negara",
-          "url": "https://www.utusan.com.my/nasional/2026/12/salah-guna-kuasa-boleh-runtuhkan-sesebuah-negara-anwar/",
-          "source": "utusan.com.my",
-          "date": "20261231T134500Z",
+          "title": "Semua menteri UMNO kembali jalankan tugas kecuali Ahmad Zahid - Anwar",
+          "url": "https://www.sinarharian.com.my/article/810694/berita/politik/semua-menteri-umno-kembali-jalankan-tugas-kecuali-ahmad-zahid---anwar",
+          "source": "sinarharian.com.my",
+          "date": "20261231T183000Z",
           "lang": "Malay"
-        },
-        {
-          "title": "慕尤丁吁以积极态度迎接2027年 为国家繁荣安定祈福 | 国内",
-          "url": "https://www.orientaldaily.com.my/news/nation/2026/12/31/874177",
-          "source": "orientaldaily.com.my",
-          "date": "20261231T134500Z",
-          "lang": "Chinese"
         }
       ]
     },
@@ -385,59 +385,59 @@
       "label": "Last 24 hours",
       "items": [
         {
-          "title": "Study reveals clue that could have found MH370 weeks after it vanished",
-          "url": "https://www.dailymail.com/vertical-galleries/article-16357081/Study-reveals-clue-MH370-weeks-vanished.html",
-          "source": "dailymail.com",
-          "date": "20261231T140000Z",
+          "title": "U . S . stocks lose ground on last trading day of year",
+          "url": "http://www.cincinnatisun.com/news/279536172/u-s-stocks-lose-ground-on-last-trading-day-of-year",
+          "source": "cincinnatisun.com",
+          "date": "20261231T233000Z",
           "lang": "English"
         },
         {
-          "title": "Monument Non - Binding Indicative Proposal to Acquire Odyssey 80% Interest in the Tuckanarra Gold Project for A$50 . 0 million",
-          "url": "https://torontosun.com/press-releases/globe-newswire/monument-non-binding-indicative-proposal-to-acquire-odysseys-80-interest-in-the-tuckanarra-gold-project-for-a50-0-million/",
-          "source": "torontosun.com",
-          "date": "20261231T140000Z",
+          "title": "International Petroleum Corporation Updated Share Capital",
+          "url": "https://theprovince.com/press-releases/globe-newswire/international-petroleum-corporation-updated-share-capital/",
+          "source": "theprovince.com",
+          "date": "20261231T230000Z",
           "lang": "English"
         },
         {
-          "title": "No change to Malaysia unsubsidised fuel prices for Dec 31 – Jan 6",
-          "url": "https://www.asiaone.com/malaysia/malaysia-unsubsidised-petrol-diesel-prices-30-december",
-          "source": "asiaone.com",
-          "date": "20261231T140000Z",
+          "title": "10 economic, business developments to watch in 2027",
+          "url": "https://www.thedailystar.net/business/economy/news/10-economic-business-developments-watch-2027-4374846",
+          "source": "thedailystar.net",
+          "date": "20261231T230000Z",
           "lang": "English"
         },
         {
-          "title": "Asia Pacific poised for resilient growth, but gains remain uneven: Mastercard Economics Institute 2027 Outlook",
-          "url": "https://en.antaranews.com/news/452227/asia-pacific-poised-for-resilient-growth-but-gains-remain-uneven-mastercard-economics-institute-2027-outlook",
-          "source": "en.antaranews.com",
-          "date": "20261231T140000Z",
+          "title": "Bangladeshi industries | Why Bangladesh industries thrive at home but struggle abroad | The Daily Star",
+          "url": "https://www.thedailystar.net/slow-reads/big-picture/news/why-bangladeshs-industries-thrive-home-struggle-abroad-4374791",
+          "source": "thedailystar.net",
+          "date": "20261231T230000Z",
           "lang": "English"
         },
         {
-          "title": "India VKC aims to bring world - class footwear to the Indian masses",
-          "url": "https://www.newsx.com/bl-news/indias-vkc-aims-to-bring-world-class-footwear-to-the-indian-masses-301850/",
-          "source": "newsx.com",
-          "date": "20261231T133000Z",
+          "title": "Fears plan to stop 9 / 11 - style attack on MCG would fail",
+          "url": "https://www.gloucesteradvocate.com.au/story/9415918/fears-plan-to-stop-911-style-attack-on-mcg-would-fail/",
+          "source": "gloucesteradvocate.com.au",
+          "date": "20261231T230000Z",
           "lang": "English"
         },
         {
-          "title": "World leaves behind 2026: Year of war, AI fears, climate disasters",
-          "url": "https://www.dailysabah.com/world/world-leaves-behind-2026-year-of-war-ai-fears-climate-disasters/news",
-          "source": "dailysabah.com",
-          "date": "20261231T133000Z",
+          "title": "Wall Street accumulates more losses in dismal New Year Eve trading",
+          "url": "http://www.bignewsnetwork.com/news/279536172/wall-street-accumulates-more-losses-in-dismal-new-years-eve-trading",
+          "source": "bignewsnetwork.com",
+          "date": "20261231T224500Z",
           "lang": "English"
         },
         {
-          "title": "JB - Singapore RTS Link trial runs and system tests complete, next stage is safety certification, licences",
-          "url": "https://www.businesstimes.com.sg/international/asean/jb-singapore-rts-link-trial-runs-and-system-tests-complete-next-stage-safety-certification-licences",
-          "source": "businesstimes.com.sg",
-          "date": "20261231T133000Z",
+          "title": "Tuesday is the deadline to submit comments on latest tariff proposal",
+          "url": "https://www.bicycleretailer.com/industry-news/2026/12/31/tuesday-deadline-submit-comments-latest-tariff-proposal",
+          "source": "bicycleretailer.com",
+          "date": "20261231T223000Z",
           "lang": "English"
         },
         {
-          "title": "Daily Debrief: What Happened Today ( Dec 31, 2026 )",
-          "url": "https://www.businesstimes.com.sg/singapore/daily-debrief-what-happened-today-dec-31-2026",
-          "source": "businesstimes.com.sg",
-          "date": "20261231T133000Z",
+          "title": "Humanitarian Aid Sails on Final Leg of its Journey to Gaza, Palestine",
+          "url": "https://www.milligazette.com/news/8-international/292-humanitarian-aid-sails-on-final-leg-of-its-journey-to-gaza-palestine/",
+          "source": "milligazette.com",
+          "date": "20261231T223000Z",
           "lang": "English"
         }
       ]
@@ -446,45 +446,38 @@
       "label": "Top stories, MY:en edition",
       "items": [
         {
-          "title": "Anwar need not wait for Umno assembly to appoint ministers, says aide",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVDRGWlFYa3ZDZWV4eUdvazQtMldrRmR4M2FZcjlHMHpvTjJFTFJ0SHZvdGNzRnVKMmZUNWQwU3FqQkhXLVhuZnFxcEFaTFZraVNyTHlocENZaHN1cm5NYWtSV3Y3dkM4QVF3a2ZiVDljOXpvQkZjNW1YU3hiNkc1THhmQ3FLNUM3Z1NPdHVJLVJWTkxKaGR4NVVQc01jOHhsNEhHQ3ExVDFQVzBiRHc?oc=5",
-          "source": "malaysiakini.com",
-          "date": "2026-12-31T08:01:00.000Z",
-          "lang": "English"
-        },
-        {
-          "title": "RMAF lieutenant-colonel remanded six days over alleged bribes to let drug smugglers use military assets",
-          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPUVdnU0huRFFEVmppOWwzWjJzamMzNTZmSDVuV1J6OXFaSW14QndyR2F0amk5UmVfdGNNZXppekw2eDFLMjlNVXhrYTVWdmpfRVFNdWt3VkxUeC1JQ2E2dUN1U2RxVmRGLVZJbTktdzdmYVVWUUJZMWEyRzgteVBrNzNuOFlJcmhDanYyZHNUTm9URFBCSXVRVkltaFN2dVc4d1RJb1RXaXlKbmR6cmMyaG8zV1M4anh2Z3VESnVaUHcwZ2tTcUhlRGh1VUF0N1JjZVFnZFl6dm5Felk4dm5fTFlEQzk1czhDYVg3aUhfQ2xIX03SAfgBQVVfeXFMUGxhYlVUZ01adV9IWEhYNWtUZ2JnTGN2bVd3NGxuWDVaYzdlUkxwU25tVzFtNmsxdVpsZnBTQVFzTjlxNmhDNlFmZXpFOU5YME9QcG1oMXJGdzNIOHIwRDUzM1ZQRDMxVVFUU29ERG5JMGJGeWM3RVVxQTVxM3JVT0FYZE1tbVA0UWp6RC1pTHdpbV81MFB5QTVJYUtGa0RBQzR3alBDejVIV2RlWUxVMjJQSUhFWGRJU3psa1JqellHeGl0OUZwMUNrNlliUjRWR00tNWZGSS02a1RoUTBzOXh6eU1ySUJVRFlQcDNJV25rc3ZpQ2hSRDk?oc=5",
+          "title": "King’s ‘status quo’ decree does not guarantee Umno ministers their old portfolios, says PKR’s Hassan Karim",
+          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOWWYtaFE0NFI2dFVLZy1nTE80c3NJVk95WEt1U19EYnIwdDlPY2c5NFFZeUhhSjR5UVoxNnItQ1RRM3dVV3pfVXpseWhvelN4dTZvS2cwY25PRXNCemlwSTg1Z2lxaW5PV2owekNCdHd1MHY4MmFIZnlIYXRYR1JlazBqRXZnLVJjNWpEVkdqNFhfOEpMOXY3UENORDdpUWlOY3JCbzR6OHNnQ1RZUkxTZm1Kd0hMWmVUUU84bUk1b2JNU1JESDBXNWQwLWRVQlBaeWdPQjJnNVNRNkdNdHEteXVmOU9tSlN6WXNFV3oyU23SAfYBQVVfeXFMTmFFaVZLLTcza2M0b09DZ1JzV2tUd3h0N0NCcVpzODhtak1RVmZWQ1lRVGxPdXQyVmRiVlpIYjJMR3NqRkJiMnZrMlJrNmt1cktLOFNsWGc2bWpTYW1uWFJCU0VmdUM4ZTNLZjVNQ2ZRazJub1FGc3NoQ252NkdEN0FEQUZPblFuX1E0aGdLeHM4WVFaX215RGExNUhLZEMzQnBCdkxLUnFuZ0JPS1gxMENVMDlXU2MyN3hOT2MwWVc2eVdTbElLLW8wb1NGV1VHcW1ZdVZEc2RkWXZXVHZTbUtUekRobEExdnVqY2UwV1d2ajRmb19n?oc=5",
           "source": "malaymail.com",
-          "date": "2026-12-31T05:26:07.000Z",
+          "date": "2026-12-31T03:29:51.000Z",
           "lang": "English"
         },
         {
-          "title": "Four Umno ministers to attend cabinet meeting days before party's Jan 9 assembly",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQb1hmOXFTWEFrM2RCN2RVNXg5TTlpaHlSMXMwQ3R0aUhKbmwtN0Z1Vk93Y0NHTHJLNUNLbkdkM2RiNVpwU3JJcHZLVkdrWU03d19aOXpRQ2lCV2U5eXU3TU9reHdLLVRoOXpNc082TDRaMGJINVpXWkM4ZGJMMEtKS2RjdTE0Mm9SeG9ObW1CeFVITjd3MTNhenROdFJqYmJTYnVSbDI4YnVYdXJCQkc2SGhxUjd6QjVtNy1KUA?oc=5",
-          "source": "malaysiakini.com",
-          "date": "2026-12-31T11:50:00.000Z",
-          "lang": "English"
-        },
-        {
-          "title": "Umno Youth: Cabinet reshuffle not in line with King's decree",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMzFJTUZWRTJFb0kzcjlSQ2xIRWMyVUtPMGRXazVPdE1SOFhhelVfMDNEdFlwM2lOZi1lSUNTaXRfQzRaSUVfejBxem9ZRVBSWGhVYnlyWWFkX2RYTnNhdUNKN3hiOXAyRVhlOS1jREhRemRyZVl3a0JtTVJDUURRWTJkeFU2UU9WSmZkbHUxV3IxWDBzUXhBb2ZrZk11X21aYTRJ0gGoAUFVX3lxTE9FU2tmODJaeS1HOUVITFZkWWVTaEFqY1ZNUHhLREF2YVlhSVpZVW9YeHpjV0VPSjBsdGcxWGdnVVZ0RURwbFVCNnoyZUc0Q0hzbFRrSEUwSEFIV1lLeGE4ZGhVSmZGU2pubmp3czBwdEtXSF9falhuRVlsY2Y3cmtwLURVNkVvYWJ4ZC1oYldiMVJ5TEhKVVgxU1Rhdkl4aGRfVWN6a3VXbg?oc=5",
-          "source": "nst.com.my",
-          "date": "2026-12-30T13:16:19.000Z",
-          "lang": "English"
-        },
-        {
-          "title": "All eyes on Zahid’s decision",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSUktUzIteDRST0F6QkN0SjhQaXFkS0VYUVhyTFZFYVozNUJQUHBQQlVsblBKRTZfZmNuQWJGQy1lSC1jTzFIbGtCT1FDaHZHY0c5ajk4U3I2WkxsYjVuSU5aSldRVzdWNjJfaFFRTlNBTHZGZUExWVFfeGdhMmZ5amM3aw?oc=5",
+          "title": "Couples urged to plan tax savings",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSmtGdWZiUzhfdlUza0taUkdlR0dKNGQxc1hVa0RvZU94ME9ORllqY1Fuell5UUtDcDkyVGxyNm1JbzAtREo3azVCSnNKNFVuV0JHMkRHbW5wS0lBZWl4ZkFueVMwWS1lTkx6M25sVjBKcHBYX1otNXlpOTl0YWM2MWFlOWlxc3BWdTNV?oc=5",
           "source": "thestar.com.my",
-          "date": "2026-12-29T23:03:18.000Z",
+          "date": "2026-12-30T23:20:41.000Z",
           "lang": "English"
         },
         {
-          "title": "Tuanku Muhriz orders revocation of honours, medals conferred on nine",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeFlOckotWl93LUhsclFyZ3ROck1Ud052clZfbWE5YU5TRlpqTmhWNWd1WS1HbVlEMTJqZTFHYWRmZEdieVdVQnNBSXBBU3ZvUVVRcVVOcFV2RmNBd3VkOVpxdTEwOW41NklvV2hMbVVrQXBSMnhqS2JkQTdKYjhUS2hERnNEbjROejlaUDBIZUVvazVPd3lvdTNXUHM3WE9GY0F1N1BmMXNZdmhlaXh6cjFB0gG3AUFVX3lxTFBDX0NjeHA3Q3BvUDZwZWxDYWotc0lOcWVLX1J5ZXZEZE9GVGJPeVBsR1QxMFVtUEdIaXhDUGhnb1BqNTdhSjlzMkNaNWg0QS1TRmRBdnMybXl2YWl2SXpSWXl4aExtcEVjVnhHazBxSkZkZDF3TWdHMTR5OXVTYnZkTHNMVnp2T19NOFR4LW1temRSVFp0Uk9PYm1sZnNnbTYxNXlKaDc4RmtxR0c0aUJQQ3dzZ0EtRQ?oc=5",
-          "source": "nst.com.my",
-          "date": "2026-12-31T03:07:05.000Z",
+          "title": "US strike an attack on Cuba’s self-determination, says envoy",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQeFZxb3FEUG1weHlPaENMN1JHV3ZQZnB2ajRza3QxemJBMllZTzhnRDdkaXBEb05YYmlab1BRZE00MGo4SnpWSDZNUng4b2VLWnJ0UXB0LU13b2JJM3RWS0hsUFZTM255aWZRTlZOZ2tmbnB0eFZUR3VIbWdDRGtoMHRSMjFNUEUwNjFlYkl1eHhQWnREaktzaEU4cUlVWmc5dG90UXcwUjV5RVhOemhUdkVwMXVzYkFuYXJhRw?oc=5",
+          "source": "freemalaysiatoday.com",
+          "date": "2026-12-30T22:30:00.000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Zahid hopes for peace and unity in New Year message to Malaysians",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNLVotV3ZVOWJwdVdld1MwdWY4UTNFbVNNYkVhWHVWYXM4S0FPM3lTeU1YNWlIV2ZwS3NsQVh6QXJDLVJDWE9Zdjhxb3hZN0pXYXY2cUt3cTF6UTNrV29NWm1ndG9YcW1lRXhsR3hhMFRobDJzaDY2VkU2OTJZR2JNSmFVM0hEclQ1MjdrbkhhUi14U1c0VG0zbVFhSFNyRTUzQm5qRVJhVVNIbkhwSDUyRFdEdVh0dw?oc=5",
+          "source": "thestar.com.my",
+          "date": "2026-12-31T13:17:00.000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Air force lt-colonel remanded for 6 days over alleged drug syndicate bribes",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTFJuZW1CWDhaTnhuUkN6QlBNdk1CS3hJaHR0M083anVMd055aHRVN2xUZ2dtZXdlM0t3ZTJxNWxaM1JiOWl4MzZzcEVXTzRrSTV1UWptUmlzaWdRWWloMjNpeUZJNTFnZFU0QTJZcHRoaW9CTnp5WW1YYkhBaTlyRHNrUXpiQnAxTkNRcjBxY3ZSZm1wZm9FTUJsNkwzN29ZSUJ5MlVncGkxUS04amZXS0ZBRGs2cmc?oc=5",
+          "source": "malaysiakini.com",
+          "date": "2026-12-31T06:54:00.000Z",
           "lang": "English"
         },
         {
@@ -495,10 +488,17 @@
           "lang": "English"
         },
         {
-          "title": "Eight million Malaysians set for monthly SARA payments from Jan 8, says Finance Ministry",
-          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxObkxfeGxuTW90UGRfcUZRbUQ0WHllcEVfcnVHLUg4VUNZcnNwUE9pQWdQR2hpdG5ucWNvZmV4MnZYQVgwTUlwc1dPalUwR2l3cnlYWjltWVhpNUsySTZ3QktrbFlYY2Jnd3g5QmhVMnhHeHB2WGNiRkczd1NTNXdDa1lnWUxQTWg2a3BlNmtVNUliVGU0YV9QUExBX21tYlY2Z2lqR0ZJOWgyRTE0czhSdjlqOFZVUWtNVE1UeGxfVjFWTUt3bDU2bFVyOTN3LWdtRWYycFZEY1U2MVU0MUE?oc=5",
+          "title": "Tuanku Muhriz orders revocation of honours, medals conferred on nine",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeFlOckotWl93LUhsclFyZ3ROck1Ud052clZfbWE5YU5TRlpqTmhWNWd1WS1HbVlEMTJqZTFHYWRmZEdieVdVQnNBSXBBU3ZvUVVRcVVOcFV2RmNBd3VkOVpxdTEwOW41NklvV2hMbVVrQXBSMnhqS2JkQTdKYjhUS2hERnNEbjROejlaUDBIZUVvazVPd3lvdTNXUHM3WE9GY0F1N1BmMXNZdmhlaXh6cjFB0gG3AUFVX3lxTFBDX0NjeHA3Q3BvUDZwZWxDYWotc0lOcWVLX1J5ZXZEZE9GVGJPeVBsR1QxMFVtUEdIaXhDUGhnb1BqNTdhSjlzMkNaNWg0QS1TRmRBdnMybXl2YWl2SXpSWXl4aExtcEVjVnhHazBxSkZkZDF3TWdHMTR5OXVTYnZkTHNMVnp2T19NOFR4LW1temRSVFp0Uk9PYm1sZnNnbTYxNXlKaDc4RmtxR0c0aUJQQ3dzZ0EtRQ?oc=5",
+          "source": "nst.com.my",
+          "date": "2026-12-31T03:07:05.000Z",
+          "lang": "English"
+        },
+        {
+          "title": "New Year’s Eve or any night, KL’s selling tourists life after dark",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRWt4dk0yYllnVXpzVGkzUlRvMTdtYnNwVDBJT2VvOHlxaElkYWZUZjExcEFvTG5VeURud1dZZ3U3ZFNDcUIwTUdPbHFiTDJsMGdWQk5hMWdrU3g5Ukt3ZDZfNW9rSkdPcThNWEFOTS1SVTVJc1FPd2ZTSDg5c3h1dVNzemphbFVZR0ducm50VS1OVW4yX01UdzRqTEwwUng4amZiMURZd2xjZi0wNDVMa1BfbHNVVHZyZFBFbGtR0gHDAUFVX3lxTE9jaUp1VzhTcGxmMzlxTm1hQzdIenNQSmRlQnlrN3FoVHBvMzVzVWxvLWJGb0R3RXJsbXAwbmF2cG1leU9hZHJvRlpxMFRDYU5PWmhkcFJHVGxoY0laampJNWVLQXhFYm02M1hZbXV4cDJ3eXFXOHpWNUtXN0ZqazU2SmhzUmpiTHdDenJJNTNPRndOblE2TFQzRW5jUXdZRDd2TVBuaTBlaHZnN3YyVXc2bWlOQ21wQXViYXBoVGNDOEhhcw?oc=5",
           "source": "malaymail.com",
-          "date": "2026-12-31T12:05:34.000Z",
+          "date": "2026-12-31T01:19:37.000Z",
           "lang": "English"
         }
       ]
