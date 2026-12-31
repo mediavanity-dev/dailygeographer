@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "updated": "2026-12-30T23:39:13.543Z",
+  "updated": "2026-12-31T03:16:49.518Z",
   "qid": "Q833",
   "name": "Malaysia",
   "status": "UN member state",
@@ -62,69 +62,49 @@
     "source": "MET Norway",
     "hours": [
       [
-        "2026-12-30T23",
-        25,
-        "heavyrain"
-      ],
-      [
-        "2026-12-31T00",
-        25,
-        "heavyrain"
-      ],
-      [
-        "2026-12-31T01",
-        25,
-        "rain"
-      ],
-      [
-        "2026-12-31T02",
-        25,
-        "rain"
-      ],
-      [
         "2026-12-31T03",
-        25,
-        "lightrain"
+        26,
+        "cloudy"
       ],
       [
         "2026-12-31T04",
-        26,
-        "rainshowers_day"
+        27,
+        "lightrain"
       ],
       [
         "2026-12-31T05",
         27,
-        "rain"
-      ],
-      [
-        "2026-12-31T06",
-        26,
-        "rainshowers_day"
-      ],
-      [
-        "2026-12-31T07",
-        28,
-        "lightrainshowers_day"
-      ],
-      [
-        "2026-12-31T08",
-        28,
         "lightrain"
       ],
       [
+        "2026-12-31T06",
+        27,
+        "rain"
+      ],
+      [
+        "2026-12-31T07",
+        27,
+        "rain"
+      ],
+      [
+        "2026-12-31T08",
+        27,
+        "rain"
+      ],
+      [
         "2026-12-31T09",
-        28,
-        "heavyrain"
+        27,
+        "lightrain"
       ],
       [
         "2026-12-31T10",
-        26,
-        "rain"
+        27,
+        "lightrain"
       ],
       [
         "2026-12-31T11",
         26,
-        "rain"
+        "lightrain"
       ],
       [
         "2026-12-31T12",
@@ -133,48 +113,48 @@
       ],
       [
         "2026-12-31T13",
-        25,
-        "cloudy"
+        26,
+        "lightrainshowers_night"
       ],
       [
         "2026-12-31T14",
-        25,
-        "cloudy"
+        26,
+        "lightrain"
       ],
       [
         "2026-12-31T15",
-        25,
-        "cloudy"
+        26,
+        "rain"
       ],
       [
         "2026-12-31T16",
-        25,
-        "cloudy"
+        26,
+        "rain"
       ],
       [
         "2026-12-31T17",
-        25,
-        "cloudy"
+        26,
+        "rain"
       ],
       [
         "2026-12-31T18",
-        25,
-        "lightrain"
+        26,
+        "rain"
       ],
       [
         "2026-12-31T19",
         25,
-        "cloudy"
+        "lightrain"
       ],
       [
         "2026-12-31T20",
         25,
-        "cloudy"
+        "partlycloudy_night"
       ],
       [
         "2026-12-31T21",
         25,
-        "cloudy"
+        "partlycloudy_night"
       ],
       [
         "2026-12-31T22",
@@ -183,27 +163,27 @@
       ],
       [
         "2026-12-31T23",
-        24,
+        25,
         "cloudy"
       ],
       [
         "2027-01-01T00",
         25,
-        "cloudy"
+        "partlycloudy_day"
       ],
       [
         "2027-01-01T01",
-        25,
-        "cloudy"
+        26,
+        "lightrain"
       ],
       [
         "2027-01-01T02",
-        27,
+        28,
         "lightrain"
       ],
       [
         "2027-01-01T03",
-        29,
+        28,
         "lightrain"
       ],
       [
@@ -223,83 +203,103 @@
       ],
       [
         "2027-01-01T07",
-        31,
-        "lightrain"
+        32,
+        "lightrainshowers_day"
       ],
       [
         "2027-01-01T08",
-        29,
-        "heavyrain"
+        30,
+        "lightrain"
       ],
       [
         "2027-01-01T09",
-        27,
-        "rain"
+        28,
+        "heavyrain"
       ],
       [
         "2027-01-01T10",
         27,
-        "cloudy"
+        "lightrain"
       ],
       [
         "2027-01-01T11",
         26,
-        "cloudy"
+        "heavyrain"
       ],
       [
         "2027-01-01T12",
-        26,
+        25,
         "lightrain"
       ],
       [
         "2027-01-01T13",
-        26,
+        25,
         "cloudy"
       ],
       [
         "2027-01-01T14",
-        26,
+        25,
         "cloudy"
       ],
       [
         "2027-01-01T15",
-        26,
+        25,
         "cloudy"
       ],
       [
         "2027-01-01T16",
-        25,
-        "cloudy"
+        24,
+        "partlycloudy_night"
       ],
       [
         "2027-01-01T17",
-        25,
+        24,
         "cloudy"
       ],
       [
         "2027-01-01T18",
-        25,
-        "cloudy"
+        24,
+        "partlycloudy_night"
       ],
       [
         "2027-01-01T19",
-        25,
-        "cloudy"
+        24,
+        "partlycloudy_night"
       ],
       [
         "2027-01-01T20",
-        25,
+        24,
         "partlycloudy_night"
       ],
       [
         "2027-01-01T21",
         24,
-        "partlycloudy_night"
+        "fair_night"
       ],
       [
         "2027-01-01T22",
         24,
-        "cloudy"
+        "partlycloudy_night"
+      ],
+      [
+        "2027-01-01T23",
+        24,
+        "partlycloudy_day"
+      ],
+      [
+        "2027-01-02T00",
+        24,
+        "fair_day"
+      ],
+      [
+        "2027-01-02T01",
+        26,
+        "clearsky_day"
+      ],
+      [
+        "2027-01-02T02",
+        28,
+        "fair_day"
       ]
     ]
   },
@@ -324,59 +324,59 @@
       "label": "Last 24 hours",
       "items": [
         {
-          "title": "Duopharma, Biocon seal 10 - year insulin supply deal",
-          "url": "https://www.thestar.com.my/business/business-news/2026/12/31/duopharma-biocon-seal-10-year-insulin-supply-deal",
-          "source": "thestar.com.my",
-          "date": "20261230T230000Z",
+          "title": "Trump vetoes infrastructure amendment ahead of Democratic takeover of Congress",
+          "url": "https://www.freemalaysiatoday.com/category/world/2026/12/31/trump-vetoes-infrastructure-amendment-ahead-of-democratic-takeover-of-congress",
+          "source": "freemalaysiatoday.com",
+          "date": "20261231T030000Z",
           "lang": "English"
         },
         {
-          "title": "Treasuries fall as Cuba attack stirs fiscal angst",
-          "url": "https://www.thestar.com.my/business/business-news/2026/12/31/treasuries-fall-as-cuba-attack-stirs-fiscal-angst",
-          "source": "thestar.com.my",
-          "date": "20261230T230000Z",
-          "lang": "English"
-        },
-        {
-          "title": "Russian President Putin extends Christmas, New Year greetings to President Murmu, PM Modi, other world leaders",
-          "url": "http://www.malaysiasun.com/news/279534403/russian-president-putin-extends-christmas-new-year-greetings-to-president-murmu-pm-modi-other-world-leaders",
-          "source": "malaysiasun.com",
-          "date": "20261230T213000Z",
-          "lang": "English"
-        },
-        {
-          "title": "Former US NSA John Bolton says Trump good personal relationship with PM Modi",
-          "url": "http://www.malaysiasun.com/news/279534148/former-us-nsa-john-bolton-says-trump-good-personal-relationship-with-pm-modi-has-benefited-india",
-          "source": "malaysiasun.com",
-          "date": "20261230T213000Z",
-          "lang": "English"
-        },
-        {
-          "title": "AI热潮退烧? 单季暴跌34% 三星股价创26年来最差表现",
-          "url": "https://www.enanyang.my/news/20261231/Finance/1501844",
-          "source": "enanyang.my",
-          "date": "20261230T203000Z",
-          "lang": "Chinese"
-        },
-        {
-          "title": "Umno Says Cabinet Reshuffle Goes Against King  Status Quo  Decree",
-          "url": "https://www.therakyatpost.com/news/2026/12/31/umno-ministers-to-stay-until-party-decides-on-jan-9/",
-          "source": "therakyatpost.com",
-          "date": "20261230T200000Z",
-          "lang": "English"
-        },
-        {
-          "title": "Penyampai radio, podcaster adalah dua kerja yang berbeza - Keanu",
-          "url": "https://www.kosmo.com.my/2026/12/31/penyampai-radio-podcaster-adalah-dua-kerja-yang-berbeza-keanu/",
-          "source": "kosmo.com.my",
-          "date": "20261230T194500Z",
+          "title": "Jumlah mangsa banjir 4 negeri turun kepada 1, 931 orang",
+          "url": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/31/jumlah-mangsa-banjir-4-negeri-turun-kepada-1-931-orang",
+          "source": "freemalaysiatoday.com",
+          "date": "20261231T030000Z",
           "lang": "Malay"
         },
         {
-          "title": "Kenapa perlu peduli kata orang, saya hanya nak hidup dengan Nabila",
-          "url": "https://www.kosmo.com.my/2026/12/31/kenapa-perlu-peduli-kata-orang-saya-hanya-nak-hidup-dengan-nabila/",
-          "source": "kosmo.com.my",
-          "date": "20261230T194500Z",
+          "title": "Sambutan Ambang Tahun Baharu 2027, 18 Laluan Di Kuala Lumpur Ditutup Secara Berperingkat Seawal 10 Malam",
+          "url": "https://beautifulnara.com/sambutan-ambang-tahun-baharu-2027-18-laluan-di-kuala-lumpur-ditutup-secara-berperingkat-seawal-10-malam/",
+          "source": "beautifulnara.com",
+          "date": "20261231T030000Z",
+          "lang": "Malay"
+        },
+        {
+          "title": "A parcel is marked delivered at 8 . 04pm – whose clock was it?",
+          "url": "https://www.thestar.com.my/opinion/letters/2026/12/31/a-parcel-is-marked-delivered-at-804pm---whose-clock-was-it",
+          "source": "thestar.com.my",
+          "date": "20261231T020000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Safer schools, consumer protection and unity among Malaysian hopes for 2027",
+          "url": "https://www.thestar.com.my/news/nation/2026/12/31/safer-schools-consumer-protection-and-unity-among-malaysians039-hopes-for-2027",
+          "source": "thestar.com.my",
+          "date": "20261231T020000Z",
+          "lang": "English"
+        },
+        {
+          "title": "法国蝉联全球最悲观国家 95% 民众叹2026年难熬",
+          "url": "https://www.enanyang.my/news/20261231/International/1501862",
+          "source": "enanyang.my",
+          "date": "20261231T013000Z",
+          "lang": "Chinese"
+        },
+        {
+          "title": "Persefahaman baharu bawa harapan kepada Selatan Thai",
+          "url": "https://www.utusan.com.my/nasional/2026/12/persefahaman-baharu-bawa-harapan-kepada-selatan-thai/",
+          "source": "utusan.com.my",
+          "date": "20261231T001500Z",
+          "lang": "Malay"
+        },
+        {
+          "title": "Tiada gerakan jatuhkan Presiden",
+          "url": "https://www.utusan.com.my/berita/2026/12/tiada-gerakan-jatuhkan-presiden/",
+          "source": "utusan.com.my",
+          "date": "20261231T001500Z",
           "lang": "Malay"
         }
       ]
@@ -446,17 +446,17 @@
       "label": "Top stories, MY:en edition",
       "items": [
         {
-          "title": "Umno Youth tells Anwar to govern without BN in Cabinet",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVndmckMyaEF2cTZaZ1lQaW1XVF9ELVpPUDlLTTdfX21yVDI3R0lBOFc3Q2hJSklkcXdGUkNfbm5rVzBRMnZBMEk4NS01X0ZPSzlBX1dpOFlwUW5EdlRxLWI2dVF3aVl3N1JiZGgxN0hKNHdkNVJoRUUxaHlLMGJMRVBsQnRkRWNRNVVJTC1zV3NXcWdqTVJ6Y0QyWkFIQzk1bGpXcEptdw?oc=5",
-          "source": "thestar.com.my",
-          "date": "2026-12-30T13:15:00.000Z",
+          "title": "With 128 MPs, Anwar can govern without BN in Cabinet, says Umno Youth as it challenges reshuffle",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPTUdhVV9Wb19vaU1fbEpHR1ZHR3QtbzJkdFl1cXhoZmRUUkFxa3oySXpfdjJzZ2hhYTdxeUpwSHY4bWxuUDB6Y3VHZTNaZVgtQkZkMXJFbDNCS1pXb2FEUGN4V0tqOVdyVDBkbUFIcTZBVXh2QzVBZ2JDZVJJVFFLNjNGNHFrNWZwU3hlZGdQUzhPTVFaN2kySGo2VlM5RzB2MlIwa2tkd0JCMjVPRUV3dDJEeEJSNVlnRFVlTGhQMnlURS1DSGQ4a2k1c3BRZ2xNX1dtUzYyVDA3Z0UxVXBiNXBRbHFqU2PSAewBQVVfeXFMUFZLaGxITGdlczRGUGhKcFdxQXp1VmdKdWFVVlJ6MGJnYXltYUVHUU1DUWxyRmVIb0F0RXAxTW5INDBndWJOTXVjcm1uSXlrUVpzUEhmMUgwRHRMZlRRUjBhczdVMnJNZ2VxNm1oQmUxZjA5Xy04bDU4cUtTSzNvTTF2UTFVNlpTalp2bE1rYW9wRFJzU01UbUpKUjlybjVIRVNKQlhJUjNFR1o4VjQtQnd2YjdBS0lhRDQ0QlpmX0hDSkFMYjNsdEVZRjFsRnotaWZEUEZFTjlhdFF5S2gyYjJJN2xUUzR3c3J1MEM?oc=5",
+          "source": "malaymail.com",
+          "date": "2026-12-30T13:39:33.000Z",
           "lang": "English"
         },
         {
-          "title": "New finance minister to continue policies, Madani economy framework",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOOWZva2FIb29ScTNKVWhRbGxNeVU2bFF1Q1VsbXYzbTA2cnF4SXJSWVNxYTJ6Wm53MGxHNjdjREFFRGhhRHluVk05eDU0WTFwXzFPekFidE9zZ0lubktjdFByRHFWOGVCOGY5LUJjQTdHU2tPMUQyMXNiZ05uNXRGVWJMZU13R1FYRXFVLTN4T0oyNUJaa0JBSHNaY1BsUFV0RVN6dF9rakllRF8yVFFzVEtVeV96dENYQmhLT3oyYVczUGdaeGc?oc=5",
-          "source": "freemalaysiatoday.com",
-          "date": "2026-12-30T11:20:00.000Z",
+          "title": "PKR leader urges police probe into Akmal's Jalur Gemilang blunder",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVnFKbjZHekFEdXNuWHZjUGk0Zi1BVkZDUUU3NThDd0dqXzBUTWx5cy1oeVI4Y0hfN1RHT3dKMTJLc3dadHBnNFgwU1paeGRvZkJLblhTdkN2YkdWRG55Nl9FdG5CS0I0M0RUemFhZVBlUXplZUFMeElnQmtMSFp3cHZWaU9BOWdLSlZMWWtjbnNzR1REcjhyMkJGRDNXX3l6alJZdGlCQUs?oc=5",
+          "source": "malaysiakini.com",
+          "date": "2026-12-30T15:04:00.000Z",
           "lang": "English"
         },
         {
@@ -467,17 +467,17 @@
           "lang": "English"
         },
         {
-          "title": "Six-year-olds in Year One: Same syllabus as seven-year-olds, no separate classes, says education DG",
-          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOVDZaWFI3dlRrUUxlNEl3ZFZTbkVCUzdiUzJqZzk1WDlOdWRXZHJtN1dXTmY3WUNQeFIyemlMTHVkWTR2a3d5aV9jRjE3emFPSXRsT0RleEctWFB0NDN4b29lX3Nlak92bVltYUpmaHFxa1A1RVBYOFM2TTRDSmFCNnlZMXNHNzdqZ2YzRkZyaFowS1MwWXdnMzRRUFVMSHFmWENQQ0ZvRHRULVNVZlczUWFJOFhaaXFxTFJKcGNLdWdjY2w3V1JHdTZEY09pZlByNVNEVFhuaHFaQWxRdmd0WjBhNldXQTRDOVHSAe8BQVVfeXFMUHlUa25TeGNhRUFxN1Fzc29MampHbnI0ejR6ODZVUDBBZ1VrSHdZdWtiWC0yWU9remxIaTdPbG5lQnBwNWprYjA2RVV5dkc3RVFDNElBZzRHMVBNUFZqUVlwYTBPcWt4UlJfSHduTHh2OUdzVF9kSTQ5cVAzc1ZnWUNnQTZ0dUVfX3ItUi1uXzVjdHdwME90YnV6M05tVUhlZlVKTWJOZlNDU0owRHFuMGtpdkhMZldsXzRHNFZaS3RIV19BZ2RuZ0RvOFViMnd3em94QzZaOHZPU3JqdU94N2lIUnVrUVhrc1Q0TmUydm8?oc=5",
-          "source": "malaymail.com",
-          "date": "2026-12-30T04:19:34.000Z",
+          "title": "More Cabinet clout for GPS, but no quick wins on MA63",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQ0J1d2psSko4MUhkZkkxNjV3bkJEcWRra1hPbUZreEZDNEw0SG9YRmRrd01HWllYMy1tTkRMeVhxd1R3MkNVWXhNYXdJZnpRQVpLay0xcy1GckhZOUl6Y0FuajFDQ285UTlOUFZjTW80WUlMWVBiQXZURzI2SHgycHBTaW04RHBabjNmZVBsb1FzcEZnQy1NOTI5bEFHRXFleFNRNjJURmRTSWdGVkRDRTF5NA?oc=5",
+          "source": "freemalaysiatoday.com",
+          "date": "2026-12-31T01:00:00.000Z",
           "lang": "English"
         },
         {
-          "title": "Minister calls for careful study of female circumcision in Islam, with focus on safety and preventing harm",
-          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPbVlMVWNpNlNCZFI0M0ZYOGo4V1VIU1M1TXdzU2xjbUkyd2FSU2NtenhMeWIteW1IUnItcjdGaDZSZEZXOHpfSmJTVUdDVWk1X05EQjJiZFFRR3o1N29RMEl2Q3BEb1pvczZwM0NMcnF5WGxnckk5X3N0QjlVLW5CUjJ4ekR4Nm52aVVhV2IxRW9mMkZGV3FibkpqcHJ6ZjNENnVRd1ZiU2ZIZ0tBdkkzbUNxc0V4eFNvcFhkZ25wcFVVU1BadTczbTJOQk5KRlkxTnZLVUxWVWFSQVRvOTYzSlhZbGJvUHVSbzVkR3ZUSy1Vb0UtVHfSAfsBQVVfeXFMTkczTEdZT3hsZ2lESTZWcjBjMXJuNWpEUThQQlgyLTlNVndjRHQ5SnJjbmw2dkw2Y1M4T2hkTHZnU1JOY2EwN1M5aXR0LXRlbHdIYWFsY2NET253NnJwOW5PMTJ1NTNHWWs4YW15bVkwUTVkM1AyWW42Und1d3Znby02THpMZFM5djVEWW1pLUVabzRZalZZbHl3Mi1fd0RWUmk1NmIwdTZnb3BSN1dGQnI5a0E4dk5JUTBJVVhOWU5oQkhRLW5aSlhGUlZDbnJDOGNLMmVuc29lTGhTbUhMYlBlVmdacUptX1Vab1c0UmNHUHBmZ1ZFTmhFaGs?oc=5",
+          "title": "Umno may still be deciding, but Johari’s staying in the Cabinet, says King’s order comes first",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPMldzU1ByNXp6LTcxZHM4dy1GM3hZdUtlUlg4ZUp6bWxmUUZLZEpZSXJWMC1FbjFPcUNabUNoYmRISjl5MHVIMDBSVDFSNk0tdlF0ekVUa0tpQTJOOUlXTGxpN2w1Z2E0ZTItLXcwNEpUdFV1S2dUYmlFRWdzSzRqRGR3RzZ6X1RYMXJJZFFyNEptM3FacmdoNDlZbWQ0TGR1YWJSWmNSSnhCcTRkYzNPUlA4RmkyVjhXUVg3d2JQbENGSzNPSndMalRHVnI0SC0wSE1qSXVFQUt0VExmMm84RTdB0gHnAUFVX3lxTE41ekJ5ZF9UcENId2NFVy1SZ0ppdWdLQ3NPOTJiV3lYRDlOTVBHVWE3amJoTlJKem9FTFF5UU1iVDNYMXllMjR4UWloQ09nSGxpYmxUMjJjSGd4YlVHYVRDaEtCLTRXcUwtbUh0aFR0d0wxVElIVGxvWlhtSXo1VkN5U0RrUV81dDlRVGw2LTV5b3BDLWJVUk52eXJYQ19MNlRXNVdydzJsdmpPUWtNZndaVUlkZ0x6d2hDNzZIU3N1dVZFM3JZU0ZYMlR5SXBqTHhCQ1hPVlliZ3ozeV9xcGVzakFFemFoSQ?oc=5",
           "source": "malaymail.com",
-          "date": "2026-12-30T06:14:30.000Z",
+          "date": "2026-12-31T02:00:45.000Z",
           "lang": "English"
         },
         {
