@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "updated": "2027-01-01T06:47:46.070Z",
+  "updated": "2027-01-01T19:54:54.931Z",
   "qid": "Q1009",
   "name": "Cameroon",
   "status": "UN member state",
@@ -65,99 +65,34 @@
     "source": "MET Norway",
     "hours": [
       [
-        "2027-01-01T06",
-        22,
-        "cloudy"
-      ],
-      [
-        "2027-01-01T07",
-        23,
-        "cloudy"
-      ],
-      [
-        "2027-01-01T08",
-        25,
-        "cloudy"
-      ],
-      [
-        "2027-01-01T09",
-        25,
-        "cloudy"
-      ],
-      [
-        "2027-01-01T10",
-        26,
-        "lightrain"
-      ],
-      [
-        "2027-01-01T11",
-        27,
-        "partlycloudy_day"
-      ],
-      [
-        "2027-01-01T12",
-        28,
-        "fair_day"
-      ],
-      [
-        "2027-01-01T13",
-        29,
-        "partlycloudy_day"
-      ],
-      [
-        "2027-01-01T14",
-        29,
-        "partlycloudy_day"
-      ],
-      [
-        "2027-01-01T15",
-        29,
-        "partlycloudy_day"
-      ],
-      [
-        "2027-01-01T16",
-        28,
-        "heavyrainshowers_day"
-      ],
-      [
-        "2027-01-01T17",
-        24,
-        "partlycloudy_night"
-      ],
-      [
-        "2027-01-01T18",
-        24,
-        "partlycloudy_night"
-      ],
-      [
         "2027-01-01T19",
-        24,
-        "partlycloudy_night"
+        25,
+        "clearsky_night"
       ],
       [
         "2027-01-01T20",
-        23,
-        "fair_night"
+        24,
+        "clearsky_night"
       ],
       [
         "2027-01-01T21",
-        22,
-        "partlycloudy_night"
+        23,
+        "clearsky_night"
       ],
       [
         "2027-01-01T22",
         22,
-        "fog"
+        "fair_night"
       ],
       [
         "2027-01-01T23",
         22,
-        "cloudy"
+        "fog"
       ],
       [
         "2027-01-02T00",
         22,
-        "partlycloudy_night"
+        "cloudy"
       ],
       [
         "2027-01-02T01",
@@ -166,8 +101,8 @@
       ],
       [
         "2027-01-02T02",
-        21,
-        "cloudy"
+        22,
+        "partlycloudy_night"
       ],
       [
         "2027-01-02T03",
@@ -182,7 +117,7 @@
       [
         "2027-01-02T05",
         22,
-        "cloudy"
+        "partlycloudy_day"
       ],
       [
         "2027-01-02T06",
@@ -196,7 +131,7 @@
       ],
       [
         "2027-01-02T08",
-        24,
+        25,
         "cloudy"
       ],
       [
@@ -206,7 +141,7 @@
       ],
       [
         "2027-01-02T10",
-        27,
+        28,
         "partlycloudy_day"
       ],
       [
@@ -236,7 +171,7 @@
       ],
       [
         "2027-01-02T16",
-        28,
+        29,
         "partlycloudy_day"
       ],
       [
@@ -246,17 +181,17 @@
       ],
       [
         "2027-01-02T18",
-        25,
+        26,
         "partlycloudy_night"
       ],
       [
         "2027-01-02T19",
-        24,
+        25,
         "partlycloudy_night"
       ],
       [
         "2027-01-02T20",
-        23,
+        24,
         "partlycloudy_night"
       ],
       [
@@ -271,8 +206,8 @@
       ],
       [
         "2027-01-02T23",
-        22,
-        "cloudy"
+        21,
+        "fog"
       ],
       [
         "2027-01-03T00",
@@ -301,8 +236,73 @@
       ],
       [
         "2027-01-03T05",
-        21,
+        22,
+        "partlycloudy_day"
+      ],
+      [
+        "2027-01-03T06",
+        22,
+        "partlycloudy_day"
+      ],
+      [
+        "2027-01-03T07",
+        23,
         "cloudy"
+      ],
+      [
+        "2027-01-03T08",
+        24,
+        "partlycloudy_day"
+      ],
+      [
+        "2027-01-03T09",
+        26,
+        "cloudy"
+      ],
+      [
+        "2027-01-03T10",
+        27,
+        "cloudy"
+      ],
+      [
+        "2027-01-03T11",
+        28,
+        "partlycloudy_day"
+      ],
+      [
+        "2027-01-03T12",
+        30,
+        "partlycloudy_day"
+      ],
+      [
+        "2027-01-03T13",
+        30,
+        "fair_day"
+      ],
+      [
+        "2027-01-03T14",
+        30,
+        "fair_day"
+      ],
+      [
+        "2027-01-03T15",
+        29,
+        "clearsky_day"
+      ],
+      [
+        "2027-01-03T16",
+        29,
+        "clearsky_day"
+      ],
+      [
+        "2027-01-03T17",
+        27,
+        "fair_night"
+      ],
+      [
+        "2027-01-03T18",
+        26,
+        "fair_night"
       ]
     ]
   },
@@ -386,59 +386,59 @@
       "label": "Last 24 hours",
       "items": [
         {
-          "title": "Expelled Arabs: DHQ bolsters troops, raises border alert",
-          "url": "https://punchng.com/expelled-arabs-dhq-bolsters-troop-presence-raises-border-alert/",
-          "source": "punchng.com",
-          "date": "20270101T004500Z",
+          "title": "No shortage of countries for old people",
+          "url": "https://www.taipeitimes.com/News/editorials/archives/2027/01/02/2003870482",
+          "source": "taipeitimes.com",
+          "date": "20270101T193000Z",
           "lang": "English"
         },
         {
-          "title": "A Bad Shot on a Buffalo Hunt Nearly Cost Me My Life",
-          "url": "https://www.outdoorlife.com/hunting/bad-shot-on-a-cape-buffalo-hunt-nearly-cost-me-my-life/",
-          "source": "outdoorlife.com",
-          "date": "20261231T210000Z",
+          "title": "UND doctoral student receives international lab leadership award",
+          "url": "https://www.grandforksherald.com/news/local/und-doctoral-student-receives-international-lab-leadership-award",
+          "source": "grandforksherald.com",
+          "date": "20270101T161500Z",
           "lang": "English"
         },
         {
-          "title": "Nearly 11, 500 Gang Members Are Gone, and Trump ICE Isnt Finished Yet – RedState",
-          "url": "https://redstate.com/wardclark/2026/12/31/nearly-11500-gang-members-are-gone-and-trumps-ice-isnt-finished-yet-n2211100",
-          "source": "redstate.com",
-          "date": "20261231T200000Z",
+          "title": "Meet the Host",
+          "url": "https://www.afropop.org/page/meet-the-host",
+          "source": "afropop.org",
+          "date": "20270101T154500Z",
           "lang": "English"
         },
         {
-          "title": "The Generation War In Politics: Who Should Lead Modern Politics?",
-          "url": "https://www.ghanamma.com/2026/12/31/the-generation-war-in-politics-who-should-lead-modern-politics-2/",
-          "source": "ghanamma.com",
-          "date": "20261231T200000Z",
+          "title": "Militants kill 12 soldiers in northern Cameroon",
+          "url": "http://www.nigeriasun.com/news/279533931/militants-kill-12-soldiers-in-northern-cameroon",
+          "source": "nigeriasun.com",
+          "date": "20270101T141500Z",
           "lang": "English"
         },
         {
-          "title": "Maravi Post 2026 Year Ender Review: Malawi wept, celebrated, survived",
-          "url": "https://www.maravipost.com/maravi-post-2026-year-ender-review-malawi-wept-celebrated-survived/",
-          "source": "maravipost.com",
-          "date": "20261231T183000Z",
+          "title": "25 Visionaries Who Are Changing Your World 2011 – Utne",
+          "url": "https://www.utne.com/politics/25-visionaries-changing-your-world-2011/",
+          "source": "utne.com",
+          "date": "20270101T123000Z",
           "lang": "English"
         },
         {
-          "title": "A plan to end the war through a neutral Donbas - Monadnock Ledger - Transcript",
-          "url": "https://ledgertranscript.com/2026/12/31/proposal-neutral-donbas-peace/",
-          "source": "ledgertranscript.com",
-          "date": "20261231T183000Z",
+          "title": "Military intensified troops deployment, wonâ€™t interfere in 2027 polls â€  DHQ",
+          "url": "https://blueprint.ng/military-intensified-troops-deployment-wont-interfere-in-2027-polls-dhq/",
+          "source": "blueprint.ng",
+          "date": "20270101T093000Z",
           "lang": "English"
         },
         {
-          "title": "Tiakola Concert Promoter Denies Overselling Tickets After Deadly Crowd Crush",
-          "url": "https://allhiphop.com/news/tiakola-concert-promoter-denies-overselling-tickets/",
-          "source": "allhiphop.com",
-          "date": "20261231T183000Z",
+          "title": "Mahamid Arabs arrivals treated as refugees inline with international laws – DHQ",
+          "url": "https://nigerianobservernews.com/2027/01/mahamid-arabs-arrivals-treated-as-refugees-inline-with-international-laws-dhq/",
+          "source": "nigerianobservernews.com",
+          "date": "20270101T091500Z",
           "lang": "English"
         },
         {
-          "title": "DGMA withdraws restrictions on appointment of Indian seafarers in Gulf of Guinea after seven years",
-          "url": "https://www.prokerala.com/news/articles/a1855947.html",
-          "source": "prokerala.com",
-          "date": "20261231T181500Z",
+          "title": "Guest editorial: The aging political class in the U . S ., wider world",
+          "url": "https://www.wvgazettemail.com/opinion/editorial/guest-editorial-the-aging-political-class-in-the-u-s-wider-world/article_944e2edc-a0d3-4893-95db-653d63381dad.html",
+          "source": "wvgazettemail.com",
+          "date": "20270101T083000Z",
           "lang": "English"
         }
       ]
