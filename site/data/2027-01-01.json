@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "updated": "2027-01-01T03:22:48.503Z",
+  "updated": "2027-01-01T06:47:46.070Z",
   "qid": "Q1009",
   "name": "Cameroon",
   "status": "UN member state",
@@ -64,21 +64,6 @@
   "weather": {
     "source": "MET Norway",
     "hours": [
-      [
-        "2027-01-01T03",
-        22,
-        "cloudy"
-      ],
-      [
-        "2027-01-01T04",
-        22,
-        "cloudy"
-      ],
-      [
-        "2027-01-01T05",
-        22,
-        "cloudy"
-      ],
       [
         "2027-01-01T06",
         22,
@@ -303,6 +288,21 @@
         "2027-01-03T02",
         22,
         "cloudy"
+      ],
+      [
+        "2027-01-03T03",
+        22,
+        "cloudy"
+      ],
+      [
+        "2027-01-03T04",
+        22,
+        "cloudy"
+      ],
+      [
+        "2027-01-03T05",
+        21,
+        "cloudy"
       ]
     ]
   },
@@ -324,6 +324,13 @@
     "local": {
       "label": "Last 24 hours",
       "items": [
+        {
+          "title": "ZOOM AFRIQUE: la Chine et lAfrique, proches par le cœur malgré la distance",
+          "url": "http://www.cameroon-tribune.cm/article.html/84132/fr.html/zoom-afrique-la-chine-l-afrique-proches-par-le-coeur-malgre-la-distance",
+          "source": "cameroon-tribune.cm",
+          "date": "20270101T063000Z",
+          "lang": "French"
+        },
         {
           "title": "South Africa and Rwanda Lose AGOA From 1 January",
           "url": "https://www.cameroon-concord.com/business/trump-terminates-south-africa-rwanda-agoa-proclamation-2028-extension",
@@ -370,13 +377,6 @@
           "title": "NBA: Boston signe une 13e victoire de suite, Booker brille et Detroit enfonce les Pelicans  - Cameroun24 . net infos actus news",
           "url": "https://cameroun24.net/article/77582-nba-boston-signe-une-13e-victoire-de-suite-booker-brille-et-detroit-enfonce-les-pelicans.html",
           "source": "cameroun24.net",
-          "date": "20261231T140000Z",
-          "lang": "French"
-        },
-        {
-          "title": "Une réunion de la direction du PCC souligne limportance dagir concrètement pour préparer la tenue du Congrès du Parti",
-          "url": "http://www.cameroon-tribune.cm/article.html/84129/fr.html/une-reunion-de-la-direction-du-pcc-souligne-l-importance-d-agir-concretement-pour-preparer-la-tenue-du-congres-du-parti",
-          "source": "cameroon-tribune.cm",
           "date": "20261231T140000Z",
           "lang": "French"
         }
