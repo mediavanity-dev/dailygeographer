@@ -1,6 +1,6 @@
 {
   "date": "2027-01-02",
-  "updated": "2027-01-02T06:07:57.610Z",
+  "updated": "2027-01-02T13:37:40.098Z",
   "qid": "Q1050",
   "name": "Eswatini",
   "status": "UN member state",
@@ -49,48 +49,13 @@
     "source": "MET Norway",
     "hours": [
       [
-        "2027-01-02T06",
-        15,
-        "lightrain"
-      ],
-      [
-        "2027-01-02T07",
-        16,
-        "lightrain"
-      ],
-      [
-        "2027-01-02T08",
-        17,
-        "lightrain"
-      ],
-      [
-        "2027-01-02T09",
-        18,
-        "lightrain"
-      ],
-      [
-        "2027-01-02T10",
-        19,
-        "lightrain"
-      ],
-      [
-        "2027-01-02T11",
-        19,
-        "lightrain"
-      ],
-      [
-        "2027-01-02T12",
-        20,
-        "lightrain"
-      ],
-      [
         "2027-01-02T13",
         19,
         "lightrain"
       ],
       [
         "2027-01-02T14",
-        18,
+        19,
         "lightrain"
       ],
       [
@@ -111,7 +76,7 @@
       [
         "2027-01-02T18",
         17,
-        "fog"
+        "cloudy"
       ],
       [
         "2027-01-02T19",
@@ -121,12 +86,12 @@
       [
         "2027-01-02T20",
         17,
-        "fog"
+        "cloudy"
       ],
       [
         "2027-01-02T21",
         17,
-        "fog"
+        "cloudy"
       ],
       [
         "2027-01-02T22",
@@ -166,21 +131,21 @@
       [
         "2027-01-03T05",
         18,
-        "fog"
+        "cloudy"
       ],
       [
         "2027-01-03T06",
         20,
-        "partlycloudy_day"
+        "cloudy"
       ],
       [
         "2027-01-03T07",
         22,
-        "cloudy"
+        "rainshowers_day"
       ],
       [
         "2027-01-03T08",
-        23,
+        22,
         "lightrainshowers_day"
       ],
       [
@@ -190,43 +155,43 @@
       ],
       [
         "2027-01-03T10",
-        23,
-        "rainshowers_day"
-      ],
-      [
-        "2027-01-03T11",
         24,
         "heavyrain"
       ],
       [
-        "2027-01-03T12",
+        "2027-01-03T11",
         23,
-        "heavyrain"
+        "rainshowers_day"
+      ],
+      [
+        "2027-01-03T12",
+        24,
+        "rain"
       ],
       [
         "2027-01-03T13",
-        22,
-        "rainshowers_day"
+        24,
+        "rain"
       ],
       [
         "2027-01-03T14",
         23,
-        "rain"
+        "heavyrain"
       ],
       [
         "2027-01-03T15",
         22,
-        "lightrainshowers_day"
+        "rainshowers_day"
       ],
       [
         "2027-01-03T16",
         21,
-        "lightrainshowers_day"
+        "partlycloudy_day"
       ],
       [
         "2027-01-03T17",
         20,
-        "partlycloudy_night"
+        "lightrain"
       ],
       [
         "2027-01-03T18",
@@ -241,32 +206,32 @@
       [
         "2027-01-03T20",
         19,
-        "lightrain"
+        "fog"
       ],
       [
         "2027-01-03T21",
-        18,
+        19,
         "lightrain"
       ],
       [
         "2027-01-03T22",
-        18,
-        "fog"
+        19,
+        "lightrain"
       ],
       [
         "2027-01-03T23",
-        18,
-        "fog"
+        19,
+        "lightrain"
       ],
       [
         "2027-01-04T00",
-        18,
-        "fog"
+        19,
+        "lightrain"
       ],
       [
         "2027-01-04T01",
         18,
-        "fog"
+        "lightrain"
       ],
       [
         "2027-01-04T02",
@@ -285,8 +250,43 @@
       ],
       [
         "2027-01-04T05",
-        18,
+        19,
         "fog"
+      ],
+      [
+        "2027-01-04T06",
+        20,
+        "cloudy"
+      ],
+      [
+        "2027-01-04T07",
+        21,
+        "cloudy"
+      ],
+      [
+        "2027-01-04T08",
+        23,
+        "partlycloudy_day"
+      ],
+      [
+        "2027-01-04T09",
+        25,
+        "fair_day"
+      ],
+      [
+        "2027-01-04T10",
+        25,
+        "rainshowers_day"
+      ],
+      [
+        "2027-01-04T11",
+        26,
+        "lightrainshowers_day"
+      ],
+      [
+        "2027-01-04T12",
+        27,
+        "heavyrain"
       ]
     ]
   },
