@@ -1,0 +1,314 @@
+{
+  "date": "2027-01-02",
+  "updated": "2027-01-02T03:04:49.634Z",
+  "qid": "Q1050",
+  "name": "Eswatini",
+  "status": "UN member state",
+  "officialName": "Kingdom of Eswatini",
+  "code": "SZ",
+  "flag": {
+    "svg": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag%20of%20Eswatini.svg",
+    "alt": "Flag of Eswatini"
+  },
+  "facts": {
+    "Capital": "Lobamba, Mbabane",
+    "Continent": "Africa",
+    "Population": "1,230,506",
+    "Area": "17,364 km²",
+    "Languages": "English, Swazi",
+    "Currency": "lilangeni",
+    "Time zones": "Africa/Mbabane, South Africa Standard Time, UTC+02:00",
+    "Calling code": "+268"
+  },
+  "map": "https://www.openstreetmap.org/?mlat=-26.483333&mlon=31.433333#map=5/-26.483333/31.433333",
+  "center": [
+    -26.483333,
+    31.433333
+  ],
+  "neighbours": [
+    {
+      "code": "MZ",
+      "name": "Mozambique"
+    },
+    {
+      "code": "ZA",
+      "name": "South Africa"
+    }
+  ],
+  "capital": {
+    "name": "Lobamba",
+    "lat": -26.44648,
+    "lon": 31.206411,
+    "tz": "Africa/Mbabane"
+  },
+  "hello": {
+    "text": "Sawubona",
+    "lang": "siSwati"
+  },
+  "weather": {
+    "source": "MET Norway",
+    "hours": [
+      [
+        "2027-01-02T03",
+        18,
+        "rain"
+      ],
+      [
+        "2027-01-02T04",
+        18,
+        "cloudy"
+      ],
+      [
+        "2027-01-02T05",
+        18,
+        "cloudy"
+      ],
+      [
+        "2027-01-02T06",
+        18,
+        "lightrain"
+      ],
+      [
+        "2027-01-02T07",
+        20,
+        "lightrain"
+      ],
+      [
+        "2027-01-02T08",
+        21,
+        "lightrain"
+      ],
+      [
+        "2027-01-02T09",
+        21,
+        "lightrain"
+      ],
+      [
+        "2027-01-02T10",
+        22,
+        "lightrain"
+      ],
+      [
+        "2027-01-02T11",
+        22,
+        "lightrain"
+      ],
+      [
+        "2027-01-02T12",
+        22,
+        "lightrain"
+      ],
+      [
+        "2027-01-02T13",
+        22,
+        "lightrain"
+      ],
+      [
+        "2027-01-02T14",
+        22,
+        "lightrain"
+      ],
+      [
+        "2027-01-02T15",
+        21,
+        "lightrain"
+      ],
+      [
+        "2027-01-02T16",
+        21,
+        "cloudy"
+      ],
+      [
+        "2027-01-02T17",
+        20,
+        "lightrain"
+      ],
+      [
+        "2027-01-02T18",
+        20,
+        "lightrain"
+      ],
+      [
+        "2027-01-02T19",
+        20,
+        "lightrain"
+      ],
+      [
+        "2027-01-02T20",
+        20,
+        "lightrain"
+      ],
+      [
+        "2027-01-02T21",
+        20,
+        "cloudy"
+      ],
+      [
+        "2027-01-02T22",
+        19,
+        "cloudy"
+      ],
+      [
+        "2027-01-02T23",
+        19,
+        "cloudy"
+      ],
+      [
+        "2027-01-03T00",
+        18,
+        "fog"
+      ],
+      [
+        "2027-01-03T01",
+        18,
+        "fog"
+      ],
+      [
+        "2027-01-03T02",
+        18,
+        "fog"
+      ],
+      [
+        "2027-01-03T03",
+        18,
+        "fog"
+      ],
+      [
+        "2027-01-03T04",
+        18,
+        "fog"
+      ],
+      [
+        "2027-01-03T05",
+        19,
+        "fog"
+      ],
+      [
+        "2027-01-03T06",
+        20,
+        "cloudy"
+      ],
+      [
+        "2027-01-03T07",
+        22,
+        "cloudy"
+      ],
+      [
+        "2027-01-03T08",
+        22,
+        "cloudy"
+      ],
+      [
+        "2027-01-03T09",
+        23,
+        "partlycloudy_day"
+      ],
+      [
+        "2027-01-03T10",
+        24,
+        "cloudy"
+      ],
+      [
+        "2027-01-03T11",
+        25,
+        "lightrain"
+      ],
+      [
+        "2027-01-03T12",
+        26,
+        "rain"
+      ],
+      [
+        "2027-01-03T13",
+        25,
+        "rain"
+      ],
+      [
+        "2027-01-03T14",
+        25,
+        "rainshowers_day"
+      ],
+      [
+        "2027-01-03T15",
+        24,
+        "rain"
+      ],
+      [
+        "2027-01-03T16",
+        23,
+        "lightrain"
+      ],
+      [
+        "2027-01-03T17",
+        22,
+        "rain"
+      ],
+      [
+        "2027-01-03T18",
+        22,
+        "rain"
+      ],
+      [
+        "2027-01-03T19",
+        21,
+        "lightrain"
+      ],
+      [
+        "2027-01-03T20",
+        21,
+        "lightrain"
+      ],
+      [
+        "2027-01-03T21",
+        20,
+        "cloudy"
+      ],
+      [
+        "2027-01-03T22",
+        20,
+        "cloudy"
+      ],
+      [
+        "2027-01-03T23",
+        20,
+        "lightrain"
+      ],
+      [
+        "2027-01-04T00",
+        20,
+        "fog"
+      ],
+      [
+        "2027-01-04T01",
+        19,
+        "fog"
+      ],
+      [
+        "2027-01-04T02",
+        19,
+        "fog"
+      ]
+    ]
+  },
+  "summary": {
+    "extract": "Eswatini, formally the Kingdom of Eswatini, also known by its former official names Swaziland and the Kingdom of Swaziland, is a landlocked country in Southern Africa. It is bordered by South Africa on all sides except the east, where it shares a border with Mozambique. At no more than 200 km (120 mi) north to south and 130 km (81 mi) east to west, Eswatini is the second smallest country in continental Africa. However, its climate and topography are diverse, ranging from a cool and mountainous highveld to a hot and dry lowveld. The executive capital is Mbabane, and the legislative capital is Lobamba.",
+    "url": "https://en.wikipedia.org/wiki/Eswatini"
+  },
+  "history": {
+    "title": "History of Eswatini",
+    "paragraphs": [
+      "Artifacts indicating human activity dating back to the early Stone Age have been found in the Kingdom of Eswatini. The earliest known inhabitants of the region were Khoisan hunter-gatherers. Later, the population became predominantly Nguni during and after the great Bantu migrations. People speaking languages ancestral to the current Sotho and Nguni languages began settling no later than the 11th century. The country now derives its name from a 19th century king named Mswati II. Mswati II was the greatest of the fighting kings of Eswatini, and he greatly extended the area of the country to twice its current size. The people of Eswatini largely belong to a number of clans that can be categorized as Emakhandzambili , Bemdzabuko and Emafikamuva, depending on when and how they settled in Eswatini."
+    ],
+    "url": "https://en.wikipedia.org/wiki/History_of_Eswatini"
+  },
+  "news": {
+    "local": {
+      "label": "No recent headlines found",
+      "items": []
+    },
+    "international": {
+      "label": "No recent headlines found",
+      "items": []
+    }
+  }
+}
